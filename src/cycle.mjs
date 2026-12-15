@@ -349,7 +349,11 @@ async function main() {
   let cfg = await loadPilot()
 
   if (mode === 'inbox' || mode === 'preopen' || mode === 'all') {
-    await processInbox(cfg)
+    // a broken mailbox must never stop trading, exits or the report
+    try { await processInbox(cfg) } catch (e) {
+      log('inbox', `inbox unavailable, continuing without it: ${e.message}`)
+      await activity({ step: 'inbox-failed', error: String(e.message) })
+    }
     await applyPendingChanges(cfg)
     cfg = await loadPilot()
   }

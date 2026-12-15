@@ -53,7 +53,11 @@ export async function fetchInbound({ sinceDays = 3, allowlist = [], seenUids = [
     secure: true,
     auth: { user: process.env.IMAP_USER, pass: process.env.IMAP_PASS },
     logger: false,
+    connectionTimeout: 20000,
+    socketTimeout: 30000,
   })
+  // an 'error' event with no listener kills the process after a long hang
+  client.on('error', (e) => log('email', `imap error: ${e.message}`))
   const messages = []
   await client.connect()
   try {
