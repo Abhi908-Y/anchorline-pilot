@@ -470,7 +470,8 @@ async function main() {
 
   if (wantReport) {
     const { subject, text, html } = composeReport(state, { session: today, dryRun: dry })
-    const res = await sendEmail({ to: cfg.report_to, subject, text, html })
+    // a mail failure must not lose the day's record: log it and carry on
+    const res = await sendEmail({ to: cfg.report_to, subject, text, html }).catch((e) => ({ sent: false, reason: `send-failed: ${e.message.split('\n')[0]}` }))
     await appendJsonl(paths.reports, { at: nowIso(), session: today, to: cfg.report_to, subject, sent: res.sent, reason: res.reason || null, message_id: res.messageId || null })
     if (res.sent) await bumpUsage({ emails_sent: 1 })
     log('report', res.sent ? `sent to ${cfg.report_to}` : `not sent (${res.reason}); content written to data/last-report.txt`)
