@@ -1,0 +1,76 @@
+{
+  "session": "2026-12-14",
+  "at": "2026-12-15T04:57:43.025Z",
+  "decisions": [
+    {
+      "symbol": "ORCL",
+      "headline": "Oracle Q2 FY27 slides: cloud infrastructure surges 146%, beats estimates",
+      "confidence": 0.727,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "CMI",
+      "headline": "Cummins board approves $3B share repurchase program By Investing.com",
+      "confidence": 0.694,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "AAPL",
+      "headline": "Deadline approaching to claim money from Apple's $250 million Siri lawsuit settlement",
+      "confidence": 0.625,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "META",
+      "headline": "Instagram, Facebook face new Texas teen limits in $1.05B Meta settlement",
+      "confidence": 0.619,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "ABNB",
+      "headline": "VIDEO: Charleston County looks to turn Airbnb settlement funds into affordable homeownership opportunities",
+      "confidence": 0.619,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "HAL",
+      "headline": "Halliburton Fourth Quarter 2026 Earnings Conference Call",
+      "confidence": 0.611,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "SKYD",
+      "headline": "Skydance Hires Antitrust Attorney to Oversee Litigation, IP",
+      "confidence": 0.567,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "PKG",
+      "headline": "Packaging Corporation of America Declares Quarterly Dividend",
+      "confidence": 0.565,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "BA",
+      "headline": "Uzbekistan's My Freighter plans to acquire five Boeing 777-8 Freighters",
+      "confidence": 0.503,
+      "action": "skip",
+      "reason": "too close to the close"
+    },
+    {
+      "symbol": "ABBV",
+      "headline": "AbbVie announces Period 1 of Phase 3 Step-Up HS study met primary endpoint",
+      "confidence": 0.497,
+      "action": "skip",
+      "reason": "too close to the close"
+    }
+  ]
+}

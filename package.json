@@ -1,0 +1,29 @@
+{
+  "name": "anchorline-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "News-driven autonomous paper-trading pilot for Anchorline Capital (Alpaca paper API)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "cycle": "node src/cycle.mjs --mode=all",
+    "preopen": "node src/cycle.mjs --mode=preopen",
+    "intraday": "node src/cycle.mjs --mode=intraday",
+    "close": "node src/cycle.mjs --mode=close",
+    "report": "node src/cycle.mjs --mode=report",
+    "inbox": "node src/cycle.mjs --mode=inbox",
+    "dry": "node src/cycle.mjs --mode=all --dry-run",
+    "rehearse": "node scripts/rehearse.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.2.5",
+    "imapflow": "^1.0.171",
+    "libsodium-wrappers": "^0.8.4",
+    "mailparser": "^3.15.5",
+    "nodemailer": "^7.0.5"
+  }
+}

@@ -1,0 +1,20 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/*.local.json
+*.log
+.DS_Store
+
+# screenshots and local artefacts
+*.png
+dashboard.html
+anchorline-pilot.zip
+msg.txt
+
+dashboard-*.html
+dashboard.pdf
+anchorline-pilot.zip.txt
+SUBMISSION.md
+out/
+.claude/

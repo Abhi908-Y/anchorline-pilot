@@ -1,0 +1,78 @@
+{
+  "cash": 62276.36,
+  "starting_cash": 100000,
+  "positions": {
+    "BKR": {
+      "qty": 204,
+      "avg_entry_price": 46.39,
+      "entry_session": null,
+      "last_price": 46.39
+    },
+    "COST": {
+      "qty": 9,
+      "avg_entry_price": 1048.88,
+      "entry_session": null,
+      "last_price": 1048.88
+    },
+    "DELL": {
+      "qty": 31,
+      "avg_entry_price": 300.8,
+      "entry_session": null,
+      "last_price": 300.8
+    },
+    "BSX": {
+      "qty": 216,
+      "avg_entry_price": 43.96,
+      "entry_session": null,
+      "last_price": 43.96
+    }
+  },
+  "orders": [
+    {
+      "id": "dry-aac6f95f0ee2462c",
+      "symbol": "BSX",
+      "qty": 216,
+      "side": "buy",
+      "status": "filled",
+      "filled_avg_price": 43.96,
+      "filled_at": "2026-12-14T12:56:29.758Z",
+      "client_order_id": "alp-b3f137bdb8d3efa0-2026-12-14",
+      "dry_run": true
+    },
+    {
+      "id": "dry-da561951172b643b",
+      "symbol": "DELL",
+      "qty": 31,
+      "side": "buy",
+      "status": "filled",
+      "filled_avg_price": 300.8,
+      "filled_at": "2026-12-14T12:56:29.757Z",
+      "client_order_id": "alp-a18db3af45b64c43-2026-12-14",
+      "dry_run": true
+    },
+    {
+      "id": "dry-5de1f1726846edb5",
+      "symbol": "COST",
+      "qty": 9,
+      "side": "buy",
+      "status": "filled",
+      "filled_avg_price": 1048.88,
+      "filled_at": "2026-12-14T12:56:29.755Z",
+      "client_order_id": "alp-bc0b945b9d028e00-2026-12-14",
+      "dry_run": true
+    },
+    {
+      "id": "dry-927a47f1fa79a036",
+      "symbol": "BKR",
+      "qty": 204,
+      "side": "buy",
+      "status": "filled",
+      "filled_avg_price": 46.39,
+      "filled_at": "2026-12-14T12:56:29.751Z",
+      "client_order_id": "alp-df384dcf13d2403f-2026-12-14",
+      "dry_run": true
+    }
+  ],
+  "created_at": "2026-12-14T12:56:29.751Z",
+  "updated_at": "2026-12-14T12:56:29.759Z"
+}

@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anchorline Capital — News-Driven Pilot</title>
+<style>
+  :root{
+    --ink:#101828; --ink-2:#344054; --muted:#667085; --line:#e4e7ec; --bg:#f7f7f4; --card:#ffffff;
+    --brand:#123a2f; --brand-2:#1d5c4a; --accent:#b8863b; --good:#12715b; --bad:#b42318; --warn:#b54708;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --serif:Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:var(--brand-2);text-decoration:none;border-bottom:1px solid rgba(29,92,74,.28)}
+  a:hover{border-bottom-color:var(--brand-2)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px 72px}
+  header.top{border-bottom:1px solid var(--line);background:var(--card)}
+  .top-in{max-width:1120px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .mark{display:flex;align-items:center;gap:10px}
+  .mark .glyph{width:30px;height:30px;border-radius:8px;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:16px}
+  .mark .name{font-family:var(--serif);font-size:19px;letter-spacing:.2px}
+  .mark .sub{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em}
+  .top-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .pill{font-size:11px;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);background:#fafafa;letter-spacing:.03em}
+  .pill.live{border-color:#a6d3c5;background:#eefaf5;color:var(--good)}
+  .pill.dry{border-color:#f0d9a8;background:#fdf7e8;color:var(--warn)}
+  nav.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
+  nav.tabs button{border:0;background:transparent;padding:8px 14px;border-radius:9px;font:600 13px var(--sans);color:var(--ink-2);cursor:pointer}
+  nav.tabs button[aria-selected="true"]{background:var(--brand);color:#fff}
+  h1{font-family:var(--serif);font-weight:500;font-size:30px;margin:28px 0 4px;letter-spacing:-.01em}
+  h2{font-family:var(--serif);font-weight:500;font-size:19px;margin:0 0 12px}
+  h3{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 10px;font-weight:600}
+  .lede{color:var(--ink-2);font-size:14px;max-width:70ch;line-height:1.55}
+  .grid{display:grid;gap:14px}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  @media(max-width:860px){.cards{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+  .stat .k{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+  .stat .v{font-family:var(--mono);font-size:24px;margin-top:6px;letter-spacing:-.02em}
+  .stat .s{font-size:12px;color:var(--muted);margin-top:4px}
+  .pos{color:var(--good)} .neg{color:var(--bad)}
+  section{margin-top:22px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:10px;border-bottom:1px solid #f1f2f4;vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .sym{font-weight:600}
+  .small{font-size:12px;color:var(--muted)}
+  .why{font-size:12.5px;color:var(--ink-2);line-height:1.5;max-width:52ch}
+  .tag{display:inline-block;font-size:10.5px;padding:2px 7px;border-radius:6px;background:#f2f4f7;color:var(--ink-2);margin-right:6px;white-space:nowrap}
+  .tag.good{background:#e7f6f1;color:var(--good)} .tag.bad{background:#fdecea;color:var(--bad)}
+  .tag.warn{background:#fdf3e3;color:var(--warn)}
+  .scroll{overflow-x:auto}
+  .bar{height:6px;background:#eef0f2;border-radius:99px;overflow:hidden;margin-top:8px}
+  .bar > i{display:block;height:100%;background:var(--brand-2)}
+  footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:11.5px;color:var(--muted);line-height:1.6}
+  .kv{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed #eef0f2;font-size:13px}
+  .kv:last-child{border-bottom:0}
+  .kv .v{font-family:var(--mono)}
+  .note{background:#fbfaf6;border:1px solid #efe9da;border-radius:12px;padding:14px 16px;font-size:13px;color:var(--ink-2);line-height:1.6}
+  .empty{padding:22px;text-align:center;color:var(--muted);font-size:13px}
+  .flexrow{display:flex;gap:18px;flex-wrap:wrap}
+  .col{flex:1 1 320px;min-width:0}
+  .legend{font-size:11.5px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  select{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+  .big{font-family:var(--mono);font-size:38px;letter-spacing:-.02em}
+  .hidden{display:none!important}
+  @media(max-width:900px){
+    #kRow2,#kRow3,#aRow2{grid-template-columns:1fr!important}
+    #view-anand .cards{grid-template-columns:1fr!important}
+    nav.tabs{width:100%;overflow-x:auto}
+    nav.tabs button{padding:8px 10px;font-size:12px;white-space:nowrap}
+    .wrap{padding:0 14px 56px}
+    h1{font-size:25px}
+  }
+  @media(max-width:560px){
+    .cards{grid-template-columns:1fr!important}
+    .stat .v{font-size:21px}
+  }
+  .refresh{font-size:11.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="mark">
+      <div class="glyph">A</div>
+      <div>
+        <div class="name">Anchorline Capital</div>
+        <div class="sub">News-driven pilot · paper account</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="modePill">loading</span>
+      <span class="pill" id="sessionPill">—</span>
+      <span class="pill" id="countdown">—</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div style="display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-top:22px">
+    <div>
+      <h1 id="pageTitle">The news-driven pilot</h1>
+      <p class="lede" id="pageLede">An autonomous system that reads company announcements, regulator filings and market news, opens a paper position only when a specific event justifies it, writes down why, and closes within three trading days.</p>
+    </div>
+    <nav class="tabs" role="tablist" style="margin-left:auto">
+      <button role="tab" data-view="karthik" aria-selected="true">Karthik · full picture</button>
+      <button role="tab" data-view="family" aria-selected="false">Family view</button>
+      <button role="tab" data-view="anand" aria-selected="false">Anand · summary</button>
+    </nav>
+  </div>
+
+  <!-- KARTHIK -->
+  <div id="view-karthik">
+    <section class="grid cards" id="kStats"></section>
+
+    <section class="grid" style="grid-template-columns:1.45fr 1fr" id="kRow2">
+      <div class="card">
+        <h3>Portfolio value</h3>
+        <div id="curve"></div>
+        <div class="legend"><span><i class="dot" style="background:var(--brand-2)"></i>equity, end of session</span><span id="curveRange" class="small"></span></div>
+      </div>
+      <div class="card">
+        <h3>Rules in force</h3>
+        <div id="rules"></div>
+        <div class="small" style="margin-top:10px" id="rulesNote"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Open positions</h3>
+      <div class="scroll"><table id="positions"></table></div>
+    </section>
+
+    <section class="card">
+      <h3>What the system did in the last cycle</h3>
+      <div class="scroll"><table id="decisions"></table></div>
+    </section>
+
+    <section class="card">
+      <h3>Every trade, with its reason</h3>
+      <div class="scroll"><table id="trades"></table></div>
+    </section>
+
+    <section class="grid" style="grid-template-columns:1.2fr 1fr" id="kRow3">
+      <div class="card">
+        <h3>Source scorecard — which sources mislead us</h3>
+        <div class="scroll"><table id="sources" style="min-width:560px"></table></div>
+        <div class="small" style="margin-top:10px">A source's weight starts at 1.00. After each closed trade the return is scored against the benchmark, and a source that keeps producing losing trades is down-weighted, so its news needs more corroboration to clear the confidence gate.</div>
+      </div>
+      <div class="card">
+        <h3>Cost of running the system</h3>
+        <div id="cost"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Condition changes received by email</h3>
+      <div id="condlog"></div>
+    </section>
+  </div>
+
+  <!-- FAMILY -->
+  <div id="view-family" class="hidden">
+    <section class="grid" style="grid-template-columns:1fr 1fr">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+          <h3 style="margin:0">Your family's share</h3>
+          <select id="familyPick" aria-label="Family"></select>
+        </div>
+        <div style="margin-top:14px" id="familyStats"></div>
+      </div>
+      <div class="card">
+        <h3>What this means</h3>
+        <div id="familyWords" class="note"></div>
+      </div>
+    </section>
+    <section class="card">
+      <h3>How your share has moved</h3>
+      <div id="familyCurve"></div>
+    </section>
+    <section class="card">
+      <h3>The fund's activity this week, in plain words</h3>
+      <div id="familyTrades" class="scroll"></div>
+    </section>
+  </div>
+
+  <!-- ANAND -->
+  <div id="view-anand" class="hidden">
+    <section class="grid" style="grid-template-columns:1fr 1fr 1fr" id="aStats"></section>
+    <section class="card" style="margin-top:14px">
+      <h3>The picture in one paragraph</h3>
+      <div id="anandWords" style="font-family:var(--serif);font-size:17px;line-height:1.65;color:var(--ink)"></div>
+    </section>
+    <section class="grid" style="grid-template-columns:1fr 1fr" id="aRow2">
+      <div class="card">
+        <h3>How the pilot is doing</h3>
+        <div id="anandStats"></div>
+      </div>
+      <div class="card">
+        <h3>Risk, in plain numbers</h3>
+        <div id="anandRisk"></div>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <div id="footNote">Paper account. No real money is involved anywhere in this pilot.</div>
+    <div class="refresh" id="footRefresh"></div>
+  </footer>
+</div>
+
+<script>
+const fmtUSD = (v, d = 2) => (v < 0 ? "-$" : "$") + Math.abs(Number(v)).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const fmtPct = (v, d = 2) => (v > 0 ? "+" : "") + (Number(v) * 100).toFixed(d) + "%";
+const cls = (v) => (v > 0 ? "pos" : v < 0 ? "neg" : "");
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const day = (s) => (s ? new Date(s + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "—");
+
+let STATE = null;
+
+async function load() {
+  // A standalone copy of this page ships with its state inlined; nothing to fetch.
+  if (window.ANCHORLINE_STATE) return window.ANCHORLINE_STATE;
+  const sources = ["./data/state.json", "data/state.json", window.ANCHORLINE_STATE_URL].filter(Boolean);
+  for (const url of sources) {
+    try {
+      const res = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
+      if (!res.ok) continue;
+      const json = await res.json();
+      if (json && json.portfolio) return json;
+    } catch (e) { /* try the next source */ }
+  }
+  return window.ANCHORLINE_STATE || null;
+}
+
+function statCard(k, v, s, klass = "") {
+  return `<div class="card stat"><div class="k">${esc(k)}</div><div class="v ${klass}">${v}</div><div class="s">${s}</div></div>`;
+}
+
+function curveSVG(points, { width = 640, height = 170, color = "#1d5c4a" } = {}) {
+  if (!points || points.length === 0) return `<div class="empty">No sessions recorded yet.</div>`;
+  if (points.length === 1) {
+    const v = points[0].value ?? points[0].equity;
+    return `<div style="padding:18px 0 6px"><div class="big">${fmtUSD(v)}</div>
+      <div class="small">First session recorded (${day(points[0].session || points[0].date)}). The curve fills in as sessions complete.</div></div>`;
+  }
+  const vals = points.map((p) => p.value ?? p.equity);
+  const min = Math.min(...vals), max = Math.max(...vals);
+  const span = max - min || Math.max(1, max * 0.002);
+  const pad = 8;
+  const x = (i) => (points.length === 1 ? width / 2 : pad + (i * (width - pad * 2)) / (points.length - 1));
+  const y = (v) => height - pad - ((v - min) / span) * (height - pad * 2);
+  const line = points.map((p, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(p.value ?? p.equity).toFixed(1)}`).join(" ");
+  const area = `${line} L${x(points.length - 1).toFixed(1)},${height - pad} L${x(0).toFixed(1)},${height - pad} Z`;
+  const last = points[points.length - 1];
+  return `<svg viewBox="0 0 ${width} ${height}" width="100%" height="${height}" role="img" aria-label="Equity curve">
+    <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${color}" stop-opacity=".18"/><stop offset="100%" stop-color="${color}" stop-opacity="0"/>
+    </linearGradient></defs>
+    <path d="${area}" fill="url(#g1)"/>
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    ${points.map((p, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(p.value ?? p.equity).toFixed(1)}" r="2.6" fill="#fff" stroke="${color}" stroke-width="1.6"/>`).join("")}
+    <text x="${pad}" y="14" font-size="10" fill="#667085">${fmtUSD(max, 0)}</text>
+    <text x="${pad}" y="${height - 2}" font-size="10" fill="#667085">${fmtUSD(min, 0)}</text>
+    <text x="${width - pad}" y="${height - 2}" text-anchor="end" font-size="10" fill="#667085">${day(last.session || last.date)}</text>
+  </svg>`;
+}
+
+function renderKarthik(s) {
+  const p = s.portfolio, st = s.stats || {};
+  const target = 20;
+  document.getElementById("kStats").innerHTML = [
+    statCard("Portfolio value", fmtUSD(p.equity), `${p.open_positions} open · ${fmtUSD(p.invested)} invested`),
+    statCard("Return since " + day(s.pilot.start), fmtPct(p.return_pct), `${fmtUSD(p.total_pnl)} on ${fmtUSD(p.starting_equity)}`, cls(p.return_pct)),
+    statCard("Cash", fmtUSD(p.cash), `${(p.cash_pct * 100).toFixed(1)}% · floor ${(s.conditions.min_cash_pct * 100).toFixed(0)}%`),
+    statCard("Completed trades", `${st.completed || 0}`, `target ${target} · win rate ${st.win_rate == null ? "—" : (st.win_rate * 100).toFixed(0) + "%"}<div class="bar"><i style="width:${Math.min(100, ((st.completed || 0) / target) * 100)}%"></i></div>`),
+  ].join("");
+
+  document.getElementById("curve").innerHTML = curveSVG(s.equity_curve || []);
+  document.getElementById("curveRange").textContent = s.equity_curve?.length ? `${s.equity_curve.length} session${s.equity_curve.length === 1 ? "" : "s"} · day ${s.pilot.day_number} of ${s.pilot.days_total}` : "";
+
+  const c = s.conditions;
+  const rules = [
+    ["Largest single position", (c.max_position_pct * 100).toFixed(1) + "% of portfolio"],
+    ["Cash floor", (c.min_cash_pct * 100).toFixed(0) + "%"],
+    ["Open positions allowed", String(c.max_open_positions)],
+    ["New positions per session", String(c.max_new_positions_per_day)],
+    ["Rule: closed within", c.max_hold_trading_days + " trading days"],
+    ["Pilot exits on", "session " + (c.exit_after_trading_days || c.max_hold_trading_days)],
+    ["Confidence gate", (c.min_confidence * 100).toFixed(0) + "%"],
+    ["Stop-loss / take-profit", `${(c.stop_loss_pct * 100).toFixed(0)}% / ${(c.take_profit_pct * 100).toFixed(0)}%`],
+    ["Trading", c.trading_enabled ? "enabled" : "PAUSED by a condition change"],
+    ["Excluded symbols", (c.excluded_symbols && c.excluded_symbols.length) ? c.excluded_symbols.join(", ") : "none"],
+    ["Sectors allowed", (c.allowed_sectors && c.allowed_sectors.length) ? c.allowed_sectors.join(", ") : "all"],
+  ];
+  document.getElementById("rules").innerHTML = rules.map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join("");
+  document.getElementById("rulesNote").textContent = `Condition version ${c.version}. Any change Karthik emails is applied and recorded below.`;
+
+  const pendingTrades = (s.trades || []).filter((t) => t.status === "open" && !p.positions.some((x) => x.symbol === t.symbol));
+  document.getElementById("positions").innerHTML = p.positions.length
+    ? `<thead><tr><th>Symbol</th><th>Shares</th><th>Entry</th><th>Now</th><th>Value</th><th>% of book</th><th>P&amp;L</th><th>Holding clock</th><th>Why it was bought</th></tr></thead><tbody>${
+      p.positions.map((x) => `<tr>
+        <td><span class="sym">${esc(x.symbol)}</span><div class="small">${esc(x.name)}</div></td>
+        <td class="num">${x.qty}</td>
+        <td class="num">${fmtUSD(x.entry_price)}</td>
+        <td class="num">${fmtUSD(x.current_price)}</td>
+        <td class="num">${fmtUSD(x.value)}</td>
+        <td class="num">${(x.pct_of_equity * 100).toFixed(1)}%</td>
+        <td class="num ${cls(x.unrealized_pl)}">${fmtUSD(x.unrealized_pl)}<div class="small ${cls(x.pnl_pct)}">${fmtPct(x.pnl_pct)}</div></td>
+        <td class="num">day ${x.held_trading_days ?? "?"} of ${x.max_hold}<div class="small">exit by ${day(x.exit_due_session)}</div></td>
+        <td class="why">${x.reason_url ? `<a href="${esc(x.reason_url)}" target="_blank" rel="noopener">${esc(x.reason_headline || "source")}</a>` : esc(x.reason_headline || "—")}</td>
+      </tr>`).join("")}</tbody>`
+    : pendingTrades.length
+      ? `<thead><tr><th>Symbol</th><th>Shares</th><th>Entry</th><th>Status</th><th>Value</th><th>% of book</th><th>Holding clock</th><th>Why it was bought</th></tr></thead><tbody>${
+          pendingTrades.map((t) => `<tr>
+            <td><span class="sym">${esc(t.symbol)}</span><div class="small">${esc(t.name || "")}</div></td>
+            <td class="num">${t.qty}</td>
+            <td class="num">${fmtUSD(t.entry.price)}</td>
+            <td><span class="tag warn">queued for the open</span></td>
+            <td class="num">${fmtUSD(t.qty * t.entry.price)}</td>
+            <td class="num">${((t.qty * t.entry.price) / p.equity * 100).toFixed(1)}%</td>
+            <td class="num">starts on fill</td>
+            <td class="why">${t.reason.url ? `<a href="${esc(t.reason.url)}" target="_blank" rel="noopener">${esc(t.reason.headline)}</a>` : esc(t.reason.headline)}</td>
+          </tr>`).join("")}</tbody>`
+      : `<tbody><tr><td class="empty">No open positions.</td></tr></tbody>`;
+
+  const decisions = (s.today?.decisions || []).slice(0, 14);
+  document.getElementById("decisions").innerHTML = `<thead><tr><th>Action</th><th>Name</th><th>Event</th><th>Confidence</th><th>Decision and reason</th></tr></thead><tbody>${
+    decisions.length ? decisions.map((d) => `<tr>
+      <td><span class="tag ${d.action === "buy" ? "good" : d.action === "error" ? "bad" : ""}">${esc(d.action)}</span></td>
+      <td class="sym">${esc(d.symbol)}</td>
+      <td class="why">${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.headline)}</a>` : esc(d.headline || "")}</td>
+      <td class="num">${d.confidence != null ? (d.confidence * 100).toFixed(0) + "%" : "—"}</td>
+      <td class="why">${esc(d.reason || "")}</td>
+    </tr>`).join("") : `<tr><td colspan="5" class="empty">The system has not run a news cycle yet.</td></tr>`
+  }</tbody>`;
+
+  const trades = s.trades || [];
+  document.getElementById("trades").innerHTML = `<thead><tr><th>Symbol</th><th>Opened</th><th>Closed</th><th>Result</th><th>Reason (the news behind it)</th><th>Source</th></tr></thead><tbody>${
+    trades.length ? trades.map((t) => `<tr>
+      <td><span class="sym">${esc(t.symbol)}</span><div class="small">${t.qty} sh</div></td>
+      <td class="num">${day(t.entry.session)}<div class="small">${fmtUSD(t.entry.price)}</div></td>
+      <td class="num">${t.status === "closed" ? day(t.exit.session) : t.status === "rejected" ? '<span class="tag bad">not filled</span>' : '<span class="tag">open</span>'}<div class="small">${t.status === "closed" ? fmtUSD(t.exit.price) : ""}</div></td>
+      <td class="num ${t.status === "closed" ? cls(t.pnl) : ""}">${t.status === "closed" ? fmtUSD(t.pnl) + `<div class="small ${cls(t.pnl_pct)}">${fmtPct(t.pnl_pct)} · ${t.hold_days ?? "?"}d</div>` : t.status === "rejected" ? `<span class="small">${esc(t.rejected?.reason || "order not filled")}</span>` : "—"}</td>
+      <td class="why">${t.reason.url ? `<a href="${esc(t.reason.url)}" target="_blank" rel="noopener">${esc(t.reason.headline)}</a>` : esc(t.reason.headline)}
+        <div class="small" style="margin-top:4px">${esc(t.reason.event_label || "")} · confidence ${(t.reason.confidence * 100).toFixed(0)}%</div>
+        ${t.status === "closed" && t.exit?.reason ? `<div class="small" style="margin-top:4px">Exit: ${esc(t.exit.reason)}</div>` : ""}</td>
+      <td class="small">${esc(t.reason.source_name || t.reason.source)}</td>
+    </tr>`).join("") : `<tr><td colspan="6" class="empty">No trades yet.</td></tr>`
+  }</tbody>`;
+
+  document.getElementById("sources").innerHTML = `<thead><tr><th>Source</th><th>Weight</th><th>Trades</th><th>Good calls</th><th>Avg excess return</th><th>Status</th></tr></thead><tbody>${
+    (s.sources || []).map((x) => `<tr>
+      <td style="min-width:190px">${esc(x.name)}<div class="small">${esc(x.category)} · prior ${x.trust_prior}</div></td>
+      <td class="num">${x.weight.toFixed(2)}<div class="bar"><i style="width:${Math.min(100, (x.weight / 1.35) * 100)}%"></i></div></td>
+      <td class="num">${x.trades}</td>
+      <td class="num">${x.wins}</td>
+      <td class="num ${x.avg_excess == null ? "" : cls(x.avg_excess)}">${x.avg_excess == null ? "—" : fmtPct(x.avg_excess)}</td>
+      <td><span class="tag ${x.status === "down-weighted" ? "bad" : x.status === "up-weighted" ? "good" : ""}">${esc(x.status)}</span></td>
+    </tr>`).join("")
+  }</tbody>`;
+
+  const cost = s.cost || { per_day: 0, total: 0, breakdown: [] };
+  document.getElementById("cost").innerHTML = `
+    <div class="kv"><span>Today</span><span class="v">${fmtUSD(cost.per_day, 4)}</span></div>
+    <div class="kv"><span>To date</span><span class="v">${fmtUSD(cost.total, 4)}</span></div>
+    ${(cost.breakdown || []).map((b) => `<div class="kv"><span>${esc(b.item)}<div class="small">${esc(b.note)}</div></span><span class="v">${fmtUSD(b.usd, 4)}</span></div>`).join("")}`;
+
+  const log = (s.conditions_log || []).slice().reverse();
+  document.getElementById("condlog").innerHTML = log.length
+    ? log.map((c) => `<div class="note" style="margin-bottom:10px">
+        <div class="small">${esc(new Date(c.at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }))} · from ${esc(c.from || c.source)}${c.subject ? ` · "${esc(c.subject)}"` : ""}</div>
+        <div style="margin-top:6px">${c.applied.map((a) => `<span class="tag good">${esc(a.key)}</span> ${esc(JSON.stringify(a.before))} → ${esc(JSON.stringify(a.after))}`).join("<br>")}</div>
+        ${c.quote ? `<div class="small" style="margin-top:6px">Quoted from the email: “${esc(c.quote)}”</div>` : ""}
+        ${(c.rejected || []).length ? `<div class="small" style="margin-top:6px;color:var(--bad)">Rejected: ${c.rejected.map((r) => esc(r.error)).join("; ")}</div>` : ""}
+      </div>`).join("")
+    : `<div class="empty">No emailed condition changes yet. The baseline rules from the brief are in force.</div>`;
+}
+
+function renderFamily(s, familyIndex) {
+  const p = s.portfolio;
+  const n = s.families?.count || 14;
+  const start = p.starting_equity / n;
+  const now = p.equity / n;
+  const gain = now - start;
+  const pct = gain / start;
+  document.getElementById("familyStats").innerHTML = `
+    <div class="big ${cls(gain)}">${fmtUSD(now)}</div>
+    <div class="small">Family ${familyIndex} of ${n} · an equal share of the pilot portfolio</div>
+    <div class="kv" style="margin-top:14px"><span>Started at</span><span class="v">${fmtUSD(start)}</span></div>
+    <div class="kv"><span>Change since ${day(s.pilot.start)}</span><span class="v ${cls(gain)}">${fmtUSD(gain)} (${fmtPct(pct)})</span></div>
+    <div class="kv"><span>What it is invested in</span><span class="v">${p.open_positions} position${p.open_positions === 1 ? "" : "s"}</span></div>
+    <div class="kv"><span>Held in cash</span><span class="v">${fmtUSD(p.cash / n)}</span></div>`;
+
+  const closed = (s.trades || []).filter((t) => t.status === "closed");
+  const wins = closed.filter((t) => t.pnl > 0).length;
+  const words = [];
+  words.push(`The pilot is running on pretend money: ${fmtUSD(p.starting_equity)} in a practice account at a US broker, divided equally between ${n} families. Your share is ${fmtUSD(now)} today.`);
+  if (closed.length) {
+    words.push(`It has completed ${closed.length} trade${closed.length === 1 ? "" : "s"} so far, ${wins} of which made money. Your share of the result is ${fmtUSD(gain)}.`);
+  } else {
+    words.push("It has not closed a trade yet, so nothing has been won or lost.");
+  }
+  if (p.open_positions) {
+    words.push(`It currently holds ${p.open_positions} US stock${p.open_positions === 1 ? "" : "s"}, each one bought because of a specific piece of news, and each one is sold again within ${s.conditions.max_hold_trading_days} trading days.`);
+  }
+  words.push(`No real money is involved, and nothing here is advice. The pilot exists so the committee can see whether the machine's reasons hold up.`);
+  document.getElementById("familyWords").innerHTML = words.map((w) => `<p style="margin:0 0 10px">${esc(w)}</p>`).join("");
+
+  const points = (s.equity_curve || []).map((c) => ({ session: c.session, value: c.equity / n }));
+  document.getElementById("familyCurve").innerHTML = curveSVG(points, { color: "#b8863b" });
+
+  document.getElementById("familyTrades").innerHTML = closed.length || p.positions.length
+    ? `<table><thead><tr><th>Company</th><th>Status</th><th>Your share of the result</th><th>Why</th></tr></thead><tbody>${
+      (s.trades || []).slice(0, 25).map((t) => `<tr>
+        <td class="sym">${esc(t.symbol)}<div class="small">${esc(t.name || "")}</div></td>
+        <td>${t.status === "closed" ? `<span class="tag">sold ${day(t.exit.session)}</span>` : '<span class="tag warn">held</span>'}</td>
+        <td class="num ${t.status === "closed" ? cls(t.pnl) : ""}">${t.status === "closed" ? fmtUSD(t.pnl / n) : "—"}</td>
+        <td class="why">${esc((t.reason.headline || "").slice(0, 110))}</td>
+      </tr>`).join("")}</tbody></table>`
+    : `<div class="empty">No activity yet.</div>`;
+}
+
+function renderAnand(s) {
+  const p = s.portfolio, st = s.stats || {};
+  const closed = (s.trades || []).filter((t) => t.status === "closed");
+  const best = closed.slice().sort((a, b) => b.pnl - a.pnl)[0];
+  const worst = closed.slice().sort((a, b) => a.pnl - b.pnl)[0];
+  const biggest = (p.positions || []).slice().sort((a, b) => b.pct_of_equity - a.pct_of_equity)[0];
+
+  document.getElementById("aStats").innerHTML = [
+    statCard("Portfolio", fmtUSD(p.equity), `from ${fmtUSD(p.starting_equity)} on ${day(s.pilot.start)}`),
+    statCard("Return", fmtPct(p.return_pct), `${fmtUSD(p.total_pnl)} ${p.total_pnl >= 0 ? "ahead" : "behind"}`, cls(p.return_pct)),
+    statCard("Trades completed", String(st.completed || 0), `win rate ${st.win_rate == null ? "—" : (st.win_rate * 100).toFixed(0) + "%"}`),
+  ].join("");
+
+  const parts = [];
+  parts.push(`The pilot ${p.return_pct >= 0 ? "is ahead" : "is behind"} by ${fmtUSD(Math.abs(p.total_pnl))}, ${fmtPct(p.return_pct)}, on ${fmtUSD(p.starting_equity)} of pretend money.`);
+  parts.push(`It has completed ${st.completed || 0} trades and holds ${p.open_positions} position${p.open_positions === 1 ? "" : "s"}, with ${(p.cash_pct * 100).toFixed(0)}% still in cash.`);
+  if (best && best.pnl > 0) parts.push(`The best was ${best.symbol} at ${fmtUSD(best.pnl)}; the worst was ${worst.symbol} at ${fmtUSD(worst.pnl)}.`);
+  parts.push(`Every position was opened because of a specific news event that is written down with a link, and every position is sold within ${s.conditions.max_hold_trading_days} trading days, so nothing is left running unattended.`);
+  document.getElementById("anandWords").textContent = parts.join(" ");
+
+  document.getElementById("anandStats").innerHTML = [
+    ["Trades completed", `${st.completed || 0}`],
+    ["Win rate", st.win_rate == null ? "—" : (st.win_rate * 100).toFixed(0) + "%"],
+    ["Average winner", fmtUSD(st.avg_win || 0)],
+    ["Average loser", fmtUSD(st.avg_loss || 0)],
+    ["Average holding period", st.avg_hold_days == null ? "—" : st.avg_hold_days + " days"],
+    ["Open positions", `${p.open_positions} of ${s.conditions.max_open_positions}`],
+  ].map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join("");
+
+  document.getElementById("anandRisk").innerHTML = [
+    ["Largest single holding", biggest ? `${biggest.symbol} at ${(biggest.pct_of_equity * 100).toFixed(1)}% of the portfolio` : "none"],
+    ["Cap on any one stock", (s.conditions.max_position_pct * 100).toFixed(1) + "%"],
+    ["Cash buffer", `${(p.cash_pct * 100).toFixed(0)}% (floor ${(s.conditions.min_cash_pct * 100).toFixed(0)}%)`],
+    ["Worst trade so far", worst ? `${worst.symbol}, ${fmtUSD(worst.pnl)}` : "none closed yet"],
+    ["Real money at risk", "none — paper account only"],
+  ].map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><span class="v">${esc(v)}</span></div>`).join("");
+}
+
+function renderAll() {
+  const s = STATE;
+  if (!s) {
+    document.getElementById("pageTitle").textContent = "Waiting for the first cycle";
+    document.getElementById("pageLede").textContent = "The dashboard reads data/state.json, which the trading loop writes after every cycle. No state file was found next to this page yet.";
+    return;
+  }
+  const dry = s.mode !== "live";
+  const pill = document.getElementById("modePill");
+  pill.className = "pill " + (dry ? "dry" : "live");
+  pill.textContent = dry ? "REHEARSAL · simulated fills" : "PAPER ACCOUNT · live prices";
+  document.getElementById("sessionPill").textContent = "Session " + day(s.session);
+  const clock = s.clock;
+  if (clock) {
+    if (clock.is_open) document.getElementById("countdown").textContent = "US market open now";
+    else {
+      const d = new Date(clock.next_open);
+      const t = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).format(d);
+      document.getElementById("countdown").textContent = "Next open " + t + " IST";
+    }
+  }
+  document.getElementById("pageTitle").textContent = dry ? "Rehearsal: the pilot on simulated fills" : "The pilot, live on a paper account";
+  document.getElementById("footRefresh").textContent = `State written ${new Date(s.generated_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })} · refreshes every 60 seconds`;
+  document.getElementById("footNote").textContent = dry
+    ? "Rehearsal mode: news and prices are real, fills are simulated locally. No broker account is connected."
+    : "Alpaca paper account. Real prices, pretend money, no live trading anywhere in this system.";
+
+  renderKarthik(s);
+  renderFamily(s, Number(document.getElementById("familyPick").value || 1));
+  renderAnand(s);
+}
+
+document.querySelectorAll("nav.tabs button").forEach((b) => {
+  b.addEventListener("click", () => {
+    document.querySelectorAll("nav.tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
+    for (const v of ["karthik", "family", "anand"]) document.getElementById("view-" + v).classList.toggle("hidden", v !== b.dataset.view);
+  });
+});
+
+const pick = document.getElementById("familyPick");
+pick.innerHTML = Array.from({ length: 14 }, (_, i) => `<option value="${i + 1}">Family ${i + 1}</option>`).join("");
+pick.addEventListener("change", () => STATE && renderFamily(STATE, Number(pick.value)));
+
+function showView(name) {
+  const btn = document.querySelector(`nav.tabs button[data-view="${name}"]`);
+  if (btn) btn.click();
+}
+
+load().then((s) => {
+  STATE = s;
+  renderAll();
+  const wanted = new URLSearchParams(location.search).get("view") || window.ANCHORLINE_INITIAL_VIEW;
+  if (wanted) showView(wanted);
+});
+setInterval(() => load().then((s) => { if (s) { STATE = s; renderAll(); } }), 60000);
+</script>
+</body>
+</html>

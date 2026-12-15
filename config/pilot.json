@@ -1,0 +1,40 @@
+{
+  "version": 3,
+  "pilot_start": "2026-12-14",
+  "pilot_end": "2026-12-18",
+  "trading_enabled": true,
+  "max_position_pct": 0.095,
+  "min_cash_pct": 0.2,
+  "max_open_positions": 8,
+  "max_hold_trading_days": 3,
+  "max_new_positions_per_day": 8,
+  "min_confidence": 0.55,
+  "stop_loss_pct": 0.06,
+  "take_profit_pct": 0.1,
+  "allowed_event_types": [
+    "merger",
+    "fda_approval",
+    "clinical_failure",
+    "earnings_surprise",
+    "guidance_raise",
+    "guidance_cut",
+    "contract_award",
+    "buyback",
+    "offering",
+    "regulatory_action",
+    "legal",
+    "executive_change",
+    "dividend",
+    "macro"
+  ],
+  "excluded_symbols": [],
+  "allowed_sectors": [],
+  "source_weight_floor": 0.35,
+  "families": 14,
+  "report_to": "squad_1@pg27.mesaschool.co",
+  "inbox_allowlist": [
+    "squad_1@pg27.mesaschool.co"
+  ],
+  "note": "Baseline conditions from the brief. max_hold_trading_days is the rule (three trading days); exit_after_trading_days is the pilot's own policy, one session earlier, so a halted or half session cannot push a position past the rule. Email changes are appended to config/conditions-log.jsonl and overwrite the matching key here.",
+  "exit_after_trading_days": 2
+}

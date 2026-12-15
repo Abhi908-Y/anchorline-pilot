@@ -1,0 +1,102 @@
+name: anchorline-pilot
+
+# The pilot runs itself. Nobody presses a button: these cron entries are the
+# only scheduler, and each step is idempotent, so a missed or duplicated run
+# cannot double-trade (positions are keyed by symbol and session).
+on:
+  schedule:
+    - cron: '45 13 * * 1-5'   # 19:15 IST, before the US open: inbox, news, entries, report
+    - cron: '30 15 * * 1-5'   # intraday exits
+    - cron: '30 17 * * 1-5'   # intraday exits
+    - cron: '30 19 * * 1-5'   # intraday exits, 30 min before the close
+    - cron: '15 21 * * 1-5'   # after the close: final exits, reconcile, source learning
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'cycle mode (preopen | intraday | close | all | report | inbox)'
+        required: false
+        default: 'all'
+      dry_run:
+        description: 'rehearse against the simulated book (true/false)'
+        required: false
+        default: 'false'
+
+concurrency:
+  group: anchorline-pilot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - run: npm ci --omit=dev || npm install --omit=dev
+
+      - name: Pick the mode for this cron entry
+        id: pick
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
+            echo "dry=${{ github.event.inputs.dry_run }}" >> $GITHUB_OUTPUT
+          else
+            case "${{ github.event.schedule }}" in
+              "45 13 * * 1-5") echo "mode=preopen" >> $GITHUB_OUTPUT ;;
+              "15 21 * * 1-5") echo "mode=close" >> $GITHUB_OUTPUT ;;
+              *) echo "mode=intraday" >> $GITHUB_OUTPUT ;;
+            esac
+            echo "dry=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run the cycle
+        env:
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
+          ALPACA_BASE_URL: https://paper-api.alpaca.markets
+          SMTP_HOST: smtp.gmail.com
+          SMTP_PORT: '465'
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          IMAP_HOST: imap.gmail.com
+          IMAP_PORT: '993'
+          IMAP_USER: ${{ secrets.SMTP_USER }}
+          IMAP_PASS: ${{ secrets.SMTP_PASS }}
+          PILOT_FROM: ${{ secrets.SMTP_USER }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+        run: |
+          FLAGS="--mode=${{ steps.pick.outputs.mode }}"
+          if [ "${{ steps.pick.outputs.mode }}" = "preopen" ] || [ "${{ steps.pick.outputs.mode }}" = "all" ]; then FLAGS="$FLAGS --send-report"; fi
+          if [ "${{ steps.pick.outputs.dry }}" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
+          node src/cycle.mjs $FLAGS
+
+      - name: Refresh the hosted dashboard
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then
+            curl -fsS -X POST "$HOOK" -o /dev/null && echo "vercel rebuild triggered"
+          else
+            echo "no VERCEL_DEPLOY_HOOK set: the dashboard will pick up the committed state on its next deploy"
+          fi
+
+      - name: Keep the record in the repo (dashboard reads it)
+        run: |
+          git config user.name  "anchorline-pilot"
+          git config user.email "pilot@anchorline.local"
+          git add data dashboard/data config || true
+          if git diff --cached --quiet; then echo "no state change"; else
+            git commit -m "state: $(date -u +%Y-%m-%dT%H:%MZ) ${{ steps.pick.outputs.mode }}"
+            git pull --rebase --autostash || true
+            git push
+          fi

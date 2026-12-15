@@ -1,0 +1,137 @@
+import { writeJson, nowIso, round, readJson } from './util.mjs'
+import { stats } from './ledger.mjs'
+import { sectorOf } from './universe.mjs'
+
+const CURVE = (mode) => (mode === 'live' ? 'data/equity-curve.json' : 'data/dry-run/equity-curve.json')
+const STATE = (mode) => (mode === 'live' ? 'data/state.json' : 'data/dry-run/state.json')
+
+// the pilot window ends the hold clock early; null (unknown) stays null
+const minDate = (a, b) => (a && b ? (a < b ? a : b) : a)
+
+export async function appendCurve(mode, session, equity, cash) {
+  const path = CURVE(mode)
+  const curve = (await readJson(path, { points: [] })) || { points: [] }
+  const existing = curve.points.find((p) => p.session === session)
+  if (existing) {
+    existing.equity = round(equity, 2)
+    existing.cash = round(cash, 2)
+  } else {
+    curve.points.push({ session, equity: round(equity, 2), cash: round(cash, 2) })
+    curve.points.sort((a, b) => a.session.localeCompare(b.session))
+  }
+  await writeJson(path, curve)
+  return curve.points
+}
+
+/**
+ * One public JSON document that the dashboard reads. Deliberately contains no
+ * secrets: no API keys, no account numbers, no email bodies beyond the
+ * instruction lines that changed a condition.
+ */
+export async function buildState({
+  mode, cfg, account, positions, ledger, weights, sources, conditionsLog,
+  cost, usage, emails, clock, calendar, today, events, decisions, activity, startingEquity = 100000,
+}) {
+  const curve = await appendCurve(mode, today, account.equity, account.cash)
+  const s = stats(ledger)
+  const prev = curve.filter((p) => p.session < today).slice(-1)[0]
+  const dayPnl = prev ? round(account.equity - prev.equity, 2) : 0
+  const sessions = calendar.map((c) => c.date)
+  const dayNumber = Math.max(1, sessions.filter((d) => d >= cfg.pilot_start && d <= today).length)
+
+  const positionRows = positions.map((p) => {
+    const trade = ledger.trades.find((t) => t.status === 'open' && t.symbol === p.symbol)
+    const held = sessions.indexOf(today) - sessions.indexOf(p.entry_session || p.entrySession)
+    return {
+      symbol: p.symbol,
+      name: trade?.name || p.symbol,
+      sector: sectorOf(p.symbol),
+      qty: p.qty,
+      entry_price: round(p.avg_entry_price, 4),
+      current_price: round(p.current_price, 4),
+      value: round(p.market_value, 2),
+      pct_of_equity: round(p.market_value / account.equity, 4),
+      unrealized_pl: round(p.unrealized_pl, 2),
+      pnl_pct: round((p.current_price - p.avg_entry_price) / p.avg_entry_price, 4),
+      entry_session: p.entry_session,
+      held_trading_days: Number.isFinite(held) ? held + 1 : null,
+      max_hold: cfg.exit_after_trading_days || cfg.max_hold_trading_days,
+      exit_due_session: minDate(sessions[Math.max(0, sessions.indexOf(p.entry_session) + (cfg.exit_after_trading_days || cfg.max_hold_trading_days) - 1)] || null, cfg.pilot_end),
+      reason_headline: trade?.reason?.headline || null,
+      reason_url: trade?.reason?.url || null,
+      reason_text: trade?.reason?.text || null,
+    }
+  })
+
+  const state = {
+    generated_at: nowIso(),
+    mode,
+    session: today,
+    clock: clock ? { is_open: clock.is_open, next_open: clock.next_open, next_close: clock.next_close } : null,
+    pilot: {
+      start: cfg.pilot_start,
+      end: cfg.pilot_end,
+      day_number: dayNumber,
+      days_total: sessions.filter((d) => d >= cfg.pilot_start && d <= cfg.pilot_end).length,
+    },
+    portfolio: {
+      starting_equity: startingEquity,
+      equity: round(account.equity, 2),
+      cash: round(account.cash, 2),
+      cash_pct: round(account.cash / account.equity, 4),
+      invested: round(account.equity - account.cash, 2),
+      total_pnl: round(account.equity - startingEquity, 2),
+      return_pct: round((account.equity - startingEquity) / startingEquity, 5),
+      day_pnl: dayPnl,
+      open_positions: positionRows.length,
+      positions: positionRows,
+    },
+    equity_curve: curve,
+    stats: s,
+    trades: ledger.trades,
+    sources: sources.map((src) => {
+      const w = weights.sources?.[src.id] || {}
+      return {
+        id: src.id,
+        name: src.name,
+        category: src.category,
+        trust_prior: src.trust_prior,
+        weight: w.weight ?? 1,
+        trades: w.trades || 0,
+        wins: w.wins || 0,
+        avg_excess: w.trades ? round((w.excess_sum || 0) / w.trades, 4) : null,
+        status: (w.weight ?? 1) < 0.9 ? 'down-weighted' : (w.weight ?? 1) > 1.05 ? 'up-weighted' : 'neutral',
+      }
+    }),
+    conditions: {
+      trading_enabled: cfg.trading_enabled,
+      max_position_pct: cfg.max_position_pct,
+      min_cash_pct: cfg.min_cash_pct,
+      max_open_positions: cfg.max_open_positions,
+      max_hold_trading_days: cfg.max_hold_trading_days,
+      exit_after_trading_days: cfg.exit_after_trading_days || cfg.max_hold_trading_days,
+      max_new_positions_per_day: cfg.max_new_positions_per_day,
+      min_confidence: cfg.min_confidence,
+      stop_loss_pct: cfg.stop_loss_pct,
+      take_profit_pct: cfg.take_profit_pct,
+      excluded_symbols: cfg.excluded_symbols,
+      allowed_sectors: cfg.allowed_sectors,
+      version: cfg.version,
+    },
+    conditions_log: conditionsLog.slice(-20),
+    cost,
+    usage,
+    emails,
+    families: { count: cfg.families || 14, share_pct: round(1 / (cfg.families || 14), 6) },
+    today: {
+      events_scanned: events?.length || 0,
+      decisions: decisions || [],
+    },
+    activity: (activity || []).slice(-40),
+  }
+
+  await writeJson(STATE(mode), state)
+  // a rehearsal must never replace what the live dashboard shows
+  if (mode === 'live') await writeJson('dashboard/data/state.json', state)
+  return state
+}

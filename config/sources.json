@@ -1,0 +1,193 @@
+{
+  "sources": [
+    {
+      "id": "sec-edgar-8k",
+      "name": "SEC EDGAR 8-K filings",
+      "kind": "atom",
+      "category": "filing",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&dateb=&owner=include&count=100&output=atom",
+      "trust_prior": 0.95,
+      "weight": 1.0
+    },
+    {
+      "id": "prnewswire",
+      "name": "PR Newswire",
+      "kind": "rss",
+      "category": "newswire",
+      "url": "https://www.prnewswire.com/rss/news-releases-list.rss",
+      "trust_prior": 0.72,
+      "weight": 1.0
+    },
+    {
+      "id": "businesswire",
+      "name": "Business Wire",
+      "kind": "rss",
+      "category": "newswire",
+      "url": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWw==",
+      "trust_prior": 0.75,
+      "weight": 1.0
+    },
+    {
+      "id": "fed-press",
+      "name": "Federal Reserve press releases",
+      "kind": "rss",
+      "category": "official",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "trust_prior": 0.9,
+      "weight": 1.0
+    },
+    {
+      "id": "cnbc-markets",
+      "name": "CNBC markets",
+      "kind": "rss",
+      "category": "media",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch top stories",
+      "kind": "rss",
+      "category": "media",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "trust_prior": 0.55,
+      "weight": 1.0
+    },
+    {
+      "id": "fda-press",
+      "name": "FDA press releases",
+      "kind": "rss",
+      "category": "official",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+      "trust_prior": 0.9,
+      "weight": 1.0
+    },
+    {
+      "id": "wsj-markets",
+      "name": "WSJ markets",
+      "kind": "rss",
+      "category": "media",
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "trust_prior": 0.7,
+      "weight": 1.0
+    },
+    {
+      "id": "benzinga",
+      "name": "Benzinga",
+      "kind": "rss",
+      "category": "media",
+      "url": "https://www.benzinga.com/feed",
+      "trust_prior": 0.55,
+      "weight": 1.0
+    },
+    {
+      "id": "seeking-alpha",
+      "name": "Seeking Alpha market currents",
+      "kind": "rss",
+      "category": "media",
+      "url": "https://seekingalpha.com/market_currents.xml",
+      "trust_prior": 0.5,
+      "weight": 1.0
+    },
+    {
+      "id": "sec-edgar-10q",
+      "name": "SEC EDGAR 10-Q filings",
+      "kind": "atom",
+      "category": "filing",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=10-Q&dateb=&owner=include&count=80&output=atom",
+      "trust_prior": 0.95,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-fda",
+      "name": "Google News: FDA and drug approvals",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22FDA+approval%22+OR+%22FDA+approves%22+OR+%22phase+3%22+meets%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-merger",
+      "name": "Google News: M&A",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22to+acquire%22+OR+%22merger+agreement%22+OR+%22definitive+agreement%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-guidance",
+      "name": "Google News: guidance",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22raises+guidance%22+OR+%22raises+outlook%22+OR+%22cuts+guidance%22+OR+%22cuts+outlook%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-earnings",
+      "name": "Google News: earnings",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22beats+estimates%22+OR+%22misses+estimates%22+OR+%22quarterly+results%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-contract",
+      "name": "Google News: contract wins",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22wins+contract%22+OR+%22awarded+contract%22+OR+%22selected+by%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-offering",
+      "name": "Google News: offerings",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22public+offering%22+OR+%22convertible+notes%22+OR+%22private+placement%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-capital-return",
+      "name": "Google News: buybacks and dividends",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22share+repurchase+program%22+OR+%22declares+quarterly+dividend%22+OR+%22special+dividend%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-partnership",
+      "name": "Google News: partnerships and orders",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22strategic+partnership%22+OR+%22supply+agreement%22+OR+%22multi-year+agreement%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-record",
+      "name": "Google News: record results",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22record+revenue%22+OR+%22record+quarterly%22+OR+%22raises+full-year%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    },
+    {
+      "id": "google-news-legal",
+      "name": "Google News: legal and regulatory",
+      "kind": "rss",
+      "category": "aggregator",
+      "url": "https://news.google.com/rss/search?q=%28%22settlement%22+OR+%22verdict%22+OR+%22antitrust%22+OR+%22SEC+charges%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "trust_prior": 0.6,
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"at":"2026-12-14T12:56:29.755Z","mode":"all","dry":true,"step":"buy","symbol":"BKR","qty":204,"notional":9463.56}
+{"at":"2026-12-14T12:56:29.757Z","mode":"all","dry":true,"step":"buy","symbol":"COST","qty":9,"notional":9439.92}
+{"at":"2026-12-14T12:56:29.758Z","mode":"all","dry":true,"step":"buy","symbol":"DELL","qty":31,"notional":9324.8}
+{"at":"2026-12-14T12:56:29.759Z","mode":"all","dry":true,"step":"buy","symbol":"BSX","qty":216,"notional":9495.36}
+{"at":"2026-12-14T12:56:29.761Z","mode":"all","dry":true,"step":"cycle-complete","session":"2026-12-14","equity":100000,"return_pct":0,"cash_pct":0.6228,"positions":4,"completed":0,"exits":0,"decisions":4,"events":18,"ms":5470}
+{"at":"2026-12-15T04:35:28.411Z","mode":"all","dry":true,"step":"cycle-complete","session":"2026-12-14","equity":99719.35,"return_pct":-0.00281,"cash_pct":0.6245,"positions":4,"completed":0,"exits":0,"decisions":0,"events":22,"ms":3301}
+{"at":"2026-12-15T04:44:04.528Z","mode":"all","dry":true,"step":"cycle-complete","session":"2026-12-14","equity":99719.35,"return_pct":-0.00281,"cash_pct":0.6245,"positions":4,"completed":0,"exits":0,"decisions":0,"events":22,"ms":2158}
+{"at":"2026-12-15T04:57:43.044Z","mode":"all","dry":true,"step":"cycle-complete","session":"2026-12-14","equity":99719.35,"return_pct":-0.00281,"cash_pct":0.6245,"positions":4,"completed":0,"exits":0,"decisions":0,"events":13,"ms":1958}

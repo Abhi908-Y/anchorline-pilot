@@ -1,0 +1,8 @@
+{
+  "currency": "USD",
+  "llm": { "input_per_mtok": 0.30, "output_per_mtok": 2.50, "note": "Gemini 2.5 Flash list price; only charged when BRAIN=adk" },
+  "data": { "per_day": 0.0, "note": "Alpaca paper market data, SEC EDGAR, RSS newswires: free tiers" },
+  "compute": { "per_day": 0.0, "note": "GitHub Actions free minutes on a public repo" },
+  "hosting": { "per_day": 0.0, "note": "Static dashboard on GitHub Pages / hosted file link" },
+  "email": { "per_day": 0.0, "note": "Gmail SMTP, 1-6 messages a day" }
+}
