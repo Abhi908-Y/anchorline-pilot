@@ -24,6 +24,28 @@ export async function appendCurve(mode, session, equity, cash) {
 }
 
 /**
+ * Day-by-day returns and the worst peak-to-valley fall, from the end-of-session
+ * curve measured against the opening equity. Pure: it cannot fail a cycle.
+ */
+export function performanceStats(curve, startingEquity) {
+  const points = [{ session: null, equity: startingEquity }, ...curve]
+  const daily = []
+  let peak = points[0]
+  let maxDd = 0, from = null, to = null
+  for (let i = 0; i < points.length; i++) {
+    const p = points[i]
+    if (i > 0) {
+      const prev = points[i - 1]
+      daily.push({ session: p.session, equity: p.equity, pnl: round(p.equity - prev.equity, 2), return_pct: round((p.equity - prev.equity) / prev.equity, 5) })
+    }
+    if (p.equity > peak.equity) peak = p
+    const dd = (p.equity - peak.equity) / peak.equity
+    if (dd < maxDd) { maxDd = dd; from = peak.session; to = p.session }
+  }
+  return { max_drawdown_pct: round(maxDd, 5), max_drawdown_from: from, max_drawdown_to: to, daily_returns: daily }
+}
+
+/**
  * One public JSON document that the dashboard reads. Deliberately contains no
  * secrets: no API keys, no account numbers, no email bodies beyond the
  * instruction lines that changed a condition.
@@ -33,7 +55,8 @@ export async function buildState({
   cost, usage, emails, clock, calendar, today, events, decisions, activity, startingEquity = 100000,
 }) {
   const curve = await appendCurve(mode, today, account.equity, account.cash)
-  const s = stats(ledger)
+  const perf = performanceStats(curve, startingEquity)
+  const s = { ...stats(ledger), max_drawdown_pct: perf.max_drawdown_pct, max_drawdown_from: perf.max_drawdown_from, max_drawdown_to: perf.max_drawdown_to }
   const prev = curve.filter((p) => p.session < today).slice(-1)[0]
   const dayPnl = prev ? round(account.equity - prev.equity, 2) : 0
   const sessions = calendar.map((c) => c.date)
@@ -53,6 +76,8 @@ export async function buildState({
       pct_of_equity: round(p.market_value / account.equity, 4),
       unrealized_pl: round(p.unrealized_pl, 2),
       pnl_pct: round((p.current_price - p.avg_entry_price) / p.avg_entry_price, 4),
+      stop_price: round(p.avg_entry_price * (1 - cfg.stop_loss_pct), 4),
+      target_price: round(p.avg_entry_price * (1 + cfg.take_profit_pct), 4),
       entry_session: p.entry_session,
       held_trading_days: Number.isFinite(held) ? held + 1 : null,
       max_hold: cfg.exit_after_trading_days || cfg.max_hold_trading_days,
@@ -87,6 +112,7 @@ export async function buildState({
       positions: positionRows,
     },
     equity_curve: curve,
+    daily_returns: perf.daily_returns,
     stats: s,
     trades: ledger.trades,
     sources: sources.map((src) => {
