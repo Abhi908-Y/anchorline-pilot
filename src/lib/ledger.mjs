@@ -82,13 +82,40 @@ export function applyFill(trade, order) {
   return changed
 }
 
-export async function closeTrade(id, { price, orderId, at = nowIso(), session, exitReason, benchmarkPct = 0, holdDays = null, path = PATH }) {
+/**
+ * A sell recorded before it filled carries the last known price (exit.provisional).
+ * Once the broker reports the fill, the real price replaces it. A sell that never
+ * happened reopens the trade so the next run exits it again. Returns 'filled',
+ * 'reopened' or null.
+ */
+export function applyExitFill(trade, order) {
+  if (trade.status !== 'closed' || !trade.exit?.provisional) return null
+  const fill = Number(order?.filled_avg_price)
+  if (order?.status === 'filled' && fill > 0) {
+    const benchmark = trade.pnl_pct - trade.excess_pct
+    trade.exit.price = round(fill, 4)
+    delete trade.exit.provisional
+    trade.pnl = round((trade.exit.price - trade.entry.price) * trade.qty, 2)
+    trade.pnl_pct = round((trade.exit.price - trade.entry.price) / trade.entry.price, 5)
+    trade.excess_pct = round(trade.pnl_pct - benchmark, 5)
+    return 'filled'
+  }
+  // shortcut: a sell cancelled after a partial fill stays provisional, a human must look
+  if (['canceled', 'rejected', 'expired', 'done_for_day'].includes(order?.status) && !(Number(order.filled_qty) > 0)) {
+    trade.reopened = { at: nowIso(), status: order.status, order_id: trade.exit.order_id }
+    Object.assign(trade, { status: 'open', exit: null, pnl: null, pnl_pct: null, excess_pct: null, hold_days: null })
+    return 'reopened'
+  }
+  return null
+}
+
+export async function closeTrade(id, { price, orderId, at = nowIso(), session, exitReason, benchmarkPct = 0, holdDays = null, provisional = false, path = PATH }) {
   const ledger = await loadLedger(path)
   const trade = ledger.trades.find((t) => t.id === id)
   if (!trade) throw new Error(`unknown trade ${id}`)
   if (trade.status === 'closed') return trade
   trade.status = 'closed'
-  trade.exit = { at, price: round(price, 4), order_id: orderId || null, session, reason: exitReason || 'scheduled exit' }
+  trade.exit = { at, price: round(price, 4), order_id: orderId || null, session, reason: exitReason || 'scheduled exit', ...(provisional ? { provisional: true } : {}) }
   trade.pnl = round((price - trade.entry.price) * trade.qty, 2)
   trade.pnl_pct = round((price - trade.entry.price) / trade.entry.price, 5)
   trade.excess_pct = round(trade.pnl_pct - benchmarkPct, 5)

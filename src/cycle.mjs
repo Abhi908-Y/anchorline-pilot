@@ -22,7 +22,7 @@ import { getQuotes } from './lib/prices.mjs'
 import { loadSources, fetchAllNews } from './lib/news.mjs'
 import { buildEvents } from './lib/events.mjs'
 import { sizePosition, checkCaps, dueExits, withinEntryWindow, tradingDaysHeld } from './lib/risk.mjs'
-import { loadLedger, saveLedger, openTrade, closeTrade, applyFill, stats } from './lib/ledger.mjs'
+import { loadLedger, saveLedger, openTrade, closeTrade, applyFill, applyExitFill, stats } from './lib/ledger.mjs'
 import { loadWeights, weightOf, recordOutcome } from './lib/sources.mjs'
 import { loadPricing, priceUsage, blankUsage } from './lib/cost.mjs'
 import { buildState } from './lib/state.mjs'
@@ -209,6 +209,8 @@ async function runExits({ cfg, broker, positions, ledger, today, calendar }) {
     if (!trade) continue
     try {
       const order = await broker.closePosition(x.symbol)
+      // a sell queued for the open has no fill yet: record the last price as provisional, reconcile() swaps in the real fill
+      const provisional = Boolean(order?.id) && !(Number(order?.filled_avg_price) > 0)
       const price = Number(order?.filled_avg_price) || Number(order?.price) || positions.find((p) => p.symbol === x.symbol)?.current_price
       const closed = await closeTrade(trade.id, {
         price,
@@ -216,16 +218,19 @@ async function runExits({ cfg, broker, positions, ledger, today, calendar }) {
         session: today,
         exitReason: x.reason,
         holdDays: (tradingDaysHeld(sessionDates, trade.entry.session, today) ?? 0) + 1,
+        provisional,
         path: paths.trades,
       })
-      await recordOutcome({
-        sourceId: trade.reason.source,
-        sourceName: trade.reason.source_name,
-        pnlPct: closed.pnl_pct,
-        tradeId: trade.id,
-        floor: cfg.source_weight_floor,
-        path: paths.weights,
-      })
+      if (!provisional) {
+        await recordOutcome({
+          sourceId: trade.reason.source,
+          sourceName: trade.reason.source_name,
+          pnlPct: closed.pnl_pct,
+          tradeId: trade.id,
+          floor: cfg.source_weight_floor,
+          path: paths.weights,
+        })
+      }
       await bumpUsage({ orders: 1 })
       done.push({ symbol: x.symbol, kind: x.kind, pnl: closed.pnl, pnl_pct: closed.pnl_pct, reason: x.reason })
       await activity({ step: 'exit', symbol: x.symbol, kind: x.kind, pnl: closed.pnl })
@@ -309,8 +314,19 @@ function withEntrySession(positions, ledger) {
   })
 }
 
-async function reconcile({ broker, ledger, positions }) {
+async function reconcile({ broker, ledger, positions, cfg }) {
   let changed = 0
+  // pass 0: sells recorded before they filled get the real fill price, or reopen if the sell never happened
+  for (const t of ledger.trades.filter((x) => x.status === 'closed' && x.exit?.provisional && x.exit.order_id)) {
+    if (broker.isDryRun) continue
+    try {
+      const result = applyExitFill(t, await broker.order(t.exit.order_id))
+      if (result) changed += 1
+      if (result === 'filled') {
+        await recordOutcome({ sourceId: t.reason.source, sourceName: t.reason.source_name, pnlPct: t.pnl_pct, tradeId: t.id, floor: cfg.source_weight_floor, path: paths.weights })
+      }
+    } catch { /* order lookup is best effort */ }
+  }
   const openTrades = ledger.trades.filter((t) => t.status === 'open')
   // pass 1: real fill prices; an order the broker never filled is not a trade
   for (const t of openTrades) {
@@ -408,7 +424,7 @@ async function main() {
 
   // real fill prices first, so exit P&L, the report and the dashboard use what Alpaca filled
   if (mode !== 'inbox' && broker.ready && !dry) {
-    await reconcile({ broker, ledger, positions })
+    await reconcile({ broker, ledger, positions, cfg })
     ledger = await loadLedger(paths.trades)
     positions = withEntrySession(positions, ledger)
   }
