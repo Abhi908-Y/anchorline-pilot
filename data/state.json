@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T06:38:36.832Z",
+  "generated_at": "2026-12-15T15:00:21.729Z",
   "mode": "live",
   "session": "2026-12-15",
   "clock": {
-    "is_open": false,
-    "next_open": "2026-12-15T09:30:00-05:00",
+    "is_open": true,
+    "next_open": "2026-12-16T09:30:00-05:00",
     "next_close": "2026-12-15T16:00:00-05:00"
   },
   "pilot": {
@@ -15,109 +15,77 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99958.5,
-    "cash": 53167.6,
-    "cash_pct": 0.5319,
-    "invested": 46790.9,
-    "total_pnl": -41.5,
-    "return_pct": -0.00041,
-    "day_pnl": 194.45,
-    "open_positions": 5,
+    "equity": 99884.83,
+    "cash": 71552.73,
+    "cash_pct": 0.7164,
+    "invested": 28332.1,
+    "total_pnl": -115.17,
+    "return_pct": -0.00115,
+    "day_pnl": 120.78,
+    "open_positions": 3,
     "positions": [
       {
-        "symbol": "BA",
-        "name": "Boeing",
-        "sector": "industrials",
-        "qty": "59",
-        "entry_price": 150.8525,
-        "current_price": 152.4,
-        "value": 8991.6,
-        "pct_of_equity": 0.09,
-        "unrealized_pl": 91.3,
-        "pnl_pct": 0.0103,
-        "entry_session": "2026-12-14",
-        "held_trading_days": 2,
-        "max_hold": 2,
-        "exit_due_session": "2026-12-15",
-        "reason_headline": "Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets",
-        "reason_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CRmxQRU5CSFAzOWppdUxYMHMwWUUyN1BjNjlhM2ctaU1rX0gxdmZ6WlpsVFRseGNYQVFfalRSTUZ4bVpNQ2NmOGVMbVFxZ0otdHQ5dEp1dHVnUV9ZeHI4?oc=5",
-        "reason_text": "Google News: M&A reported: \"Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:26:30.000Z."
-      },
-      {
-        "symbol": "BKR",
-        "name": "Baker Hughes",
-        "sector": "energy",
-        "qty": "204",
-        "entry_price": 46.05,
-        "current_price": 45.2,
-        "value": 9220.8,
-        "pct_of_equity": 0.0922,
-        "unrealized_pl": -173.4,
-        "pnl_pct": -0.0185,
-        "entry_session": "2026-12-14",
-        "held_trading_days": 2,
-        "max_hold": 2,
-        "exit_due_session": "2026-12-15",
-        "reason_headline": "Expro to acquire Baker Hughes’ subsea and flexibles businesses",
-        "reason_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1dVQ3pmMVJDYW1RR2NkZDluSC1ISDFLVEVQeE1hdWNpdVZfQlJVX01EYkpvYXEtaHphU09oLWg0MDZHMXNLMHFtZUc5NDFna0JDTVZZalpPTlE2SlZJRk5GYkRlYkloYWtNeHhIT3NCNDdKaU1TUWtzS2xfdGJzQXN3Yy1rMm1HcXdDVmNZYWk5UEYxYTVzN2V1UHVvN0p6c2IwbEFVeEZ5ODZYaGhF?oc=5",
-        "reason_text": "Google News: M&A reported: \"Expro to acquire Baker Hughes’ subsea and flexibles businesses\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:00:00.000Z."
-      },
-      {
-        "symbol": "BSX",
-        "name": "Boston Scientific",
-        "sector": "healthcare",
-        "qty": "216",
-        "entry_price": 44.7207,
-        "current_price": 45.5,
-        "value": 9828,
-        "pct_of_equity": 0.0983,
-        "unrealized_pl": 168.32,
-        "pnl_pct": 0.0174,
-        "entry_session": "2026-12-14",
-        "held_trading_days": 2,
-        "max_hold": 2,
-        "exit_due_session": "2026-12-15",
-        "reason_headline": "S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ",
-        "reason_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmpWYTl0WG5FZ3FqVGc5QjJZaU9naFp6akM0YURGekNKV3Y4Qk1XeFp5WHhpeHhYWHFRREl6TDdyaDlDTVBmeF9ZWnVRa1EtUWtrU2RORHdKNjBHWmZ2VEw1LVprVXJ0djM1clVEVTRERS16dTZzUTVPV0pHckVhcHFUQjNZMVRBN1J4M3VjWmVoRUVuR01KUWM3SFBzLUg3emFPT0tiSmFmWlZjdWhUZExrcmozTmEyT2R0V0hJb0E?oc=5",
-        "reason_text": "Google News: FDA and drug approvals reported: \"S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ\" Event type: FDA or regulatory approval (bullish), confidence 63%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T05:21:00.000Z."
-      },
-      {
-        "symbol": "COST",
-        "name": "Costco",
-        "sector": "consumer",
-        "qty": "9",
-        "entry_price": 1043.2,
-        "current_price": 1038,
-        "value": 9342,
-        "pct_of_equity": 0.0935,
-        "unrealized_pl": -46.8,
-        "pnl_pct": -0.005,
-        "entry_session": "2026-12-14",
-        "held_trading_days": 2,
-        "max_hold": 2,
-        "exit_due_session": "2026-12-15",
-        "reason_headline": "Costco profit beats estimates with a tariff-refund boost, Bloomberg reports",
-        "reason_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03X2VfenNfN0M5WTZLRFBYZFpDSjIxQWp1T2NhOVZoanJjS0pEem1QN2ZUUlhhcjZaa0tGdDdPb3VGSFd3Wm91aFBORnc1V0NDZVE?oc=5",
-        "reason_text": "Google News: earnings reported: \"Costco profit beats estimates with a tariff-refund boost, Bloomberg reports\" Event type: Earnings result (bullish), confidence 72%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T07:19:42.000Z."
-      },
-      {
-        "symbol": "DELL",
-        "name": "Dell Technologies",
+        "symbol": "AAPL",
+        "name": "AAPL",
         "sector": "technology",
-        "qty": "31",
-        "entry_price": 306.1103,
-        "current_price": 303.5,
-        "value": 9408.5,
-        "pct_of_equity": 0.0941,
-        "unrealized_pl": -80.92,
-        "pnl_pct": -0.0085,
-        "entry_session": "2026-12-14",
-        "held_trading_days": 2,
+        "qty": "28",
+        "entry_price": 331.1336,
+        "current_price": 330.43,
+        "value": 9252.04,
+        "pct_of_equity": 0.0926,
+        "unrealized_pl": -19.7,
+        "pnl_pct": -0.0021,
+        "stop_price": 311.2656,
+        "target_price": 364.2469,
+        "entry_session": null,
+        "held_trading_days": 15,
         "max_hold": 2,
-        "exit_due_session": "2026-12-15",
-        "reason_headline": "Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion",
-        "reason_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWFR2TE54amtIVzRpTFZyeDlHalZLMzhXVldMZWV5Yl9QRDE0VVBEZlVsSExMc0t5anBxd0huOUJIQmFtM19lTkk1c0xQbGwtUTRJbFl4Ri1mY05CQ203T1VUUVZlSElSc0RETGpaalVqYmxvNzg4S25XbFBPbVN2eGhTOGotbTRtbVVRMnYzMFluODJrOTkxYWFHNUQyZ1F2S3BRRnNldHhrZ2NrMEhzblZBN19LYzRXaUFCTW9mMjFYcFFpbGxRLVMtLTB0TFg2MUdmemkyTkFmSDQ?oc=5",
-        "reason_text": "Google News: buybacks and dividends reported: \"Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion\" Event type: Buyback or capital return (bullish), confidence 69%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T11:00:00.000Z."
+        "exit_due_session": "2026-11-25",
+        "reason_headline": null,
+        "reason_url": null,
+        "reason_text": null
+      },
+      {
+        "symbol": "ORCL",
+        "name": "ORCL",
+        "sector": "technology",
+        "qty": "91",
+        "entry_price": 105.84,
+        "current_price": 106.725,
+        "value": 9711.98,
+        "pct_of_equity": 0.0972,
+        "unrealized_pl": 80.54,
+        "pnl_pct": 0.0084,
+        "stop_price": 99.4896,
+        "target_price": 116.424,
+        "entry_session": null,
+        "held_trading_days": 15,
+        "max_hold": 2,
+        "exit_due_session": "2026-11-25",
+        "reason_headline": null,
+        "reason_url": null,
+        "reason_text": null
+      },
+      {
+        "symbol": "WM",
+        "name": "WM",
+        "sector": "industrials",
+        "qty": "39",
+        "entry_price": 239.1574,
+        "current_price": 240.2,
+        "value": 9367.8,
+        "pct_of_equity": 0.0938,
+        "unrealized_pl": 40.66,
+        "pnl_pct": 0.0044,
+        "stop_price": 224.808,
+        "target_price": 263.0732,
+        "entry_session": null,
+        "held_trading_days": 15,
+        "max_hold": 2,
+        "exit_due_session": "2026-11-25",
+        "reason_headline": null,
+        "reason_url": null,
+        "reason_text": null
       }
     ]
   },
@@ -129,21 +97,38 @@
     },
     {
       "session": "2026-12-15",
-      "equity": 99958.5,
-      "cash": 53167.6
+      "equity": 99884.83,
+      "cash": 71552.73
+    }
+  ],
+  "daily_returns": [
+    {
+      "session": "2026-12-14",
+      "equity": 99764.05,
+      "pnl": -235.95,
+      "return_pct": -0.00236
+    },
+    {
+      "session": "2026-12-15",
+      "equity": 99884.83,
+      "pnl": 120.78,
+      "return_pct": 0.00121
     }
   ],
   "stats": {
-    "completed": 0,
-    "open": 5,
+    "completed": 5,
+    "open": 0,
     "wins": 0,
-    "losses": 0,
-    "win_rate": null,
+    "losses": 5,
+    "win_rate": 0,
     "realized_pnl": 0,
     "avg_win": 0,
     "avg_loss": 0,
     "profit_factor": null,
-    "avg_hold_days": null
+    "avg_hold_days": 0,
+    "max_drawdown_pct": -0.00236,
+    "max_drawdown_from": null,
+    "max_drawdown_to": "2026-12-14"
   },
   "trades": [
     {
@@ -152,7 +137,7 @@
       "name": "Boeing",
       "qty": 59,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:58:32.568Z",
@@ -160,7 +145,13 @@
         "order_id": "95c417d0-f6c4-44d4-ad6a-ad66833cfc75",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:15.508Z",
+        "price": 150.8525,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "92fea6269a95d555",
         "headline": "Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets",
@@ -174,9 +165,10 @@
         "published_at": "2026-12-14T12:26:30.000Z",
         "text": "Google News: M&A reported: \"Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:26:30.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-5e29d87aa951ed8d",
@@ -184,7 +176,7 @@
       "name": "Boston Scientific",
       "qty": 216,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.623Z",
@@ -192,7 +184,13 @@
         "order_id": "8f04b0f9-4771-4fc8-a3fb-c98880b99af6",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:16.612Z",
+        "price": 44.7207,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "b3f137bdb8d3efa0",
         "headline": "S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ",
@@ -206,9 +204,10 @@
         "published_at": "2026-12-14T05:21:00.000Z",
         "text": "Google News: FDA and drug approvals reported: \"S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ\" Event type: FDA or regulatory approval (bullish), confidence 63%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T05:21:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-df253c25f7cdec53",
@@ -216,7 +215,7 @@
       "name": "Dell Technologies",
       "qty": 31,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.547Z",
@@ -224,7 +223,13 @@
         "order_id": "cbb8330c-be09-4928-b0a5-1a166c12b275",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:17.589Z",
+        "price": 306.1103,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "a18db3af45b64c43",
         "headline": "Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion",
@@ -238,9 +243,10 @@
         "published_at": "2026-12-14T11:00:00.000Z",
         "text": "Google News: buybacks and dividends reported: \"Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion\" Event type: Buyback or capital return (bullish), confidence 69%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T11:00:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-00755b492367e2a9",
@@ -248,7 +254,7 @@
       "name": "Costco",
       "qty": 9,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.471Z",
@@ -256,7 +262,13 @@
         "order_id": "f2e50052-9e72-48b9-89b5-aa9fc9e2ae36",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:18.497Z",
+        "price": 1043.2,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "bc0b945b9d028e00",
         "headline": "Costco profit beats estimates with a tariff-refund boost, Bloomberg reports",
@@ -270,9 +282,10 @@
         "published_at": "2026-12-14T07:19:42.000Z",
         "text": "Google News: earnings reported: \"Costco profit beats estimates with a tariff-refund boost, Bloomberg reports\" Event type: Earnings result (bullish), confidence 72%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T07:19:42.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-e9aa8be9bf11f919",
@@ -280,7 +293,7 @@
       "name": "Baker Hughes",
       "qty": 204,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.383Z",
@@ -288,7 +301,13 @@
         "order_id": "99228a79-b84b-46dd-b835-68fb88daf74c",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:19.999Z",
+        "price": 46.05,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "df384dcf13d2403f",
         "headline": "Expro to acquire Baker Hughes’ subsea and flexibles businesses",
@@ -302,9 +321,10 @@
         "published_at": "2026-12-14T12:00:00.000Z",
         "text": "Google News: M&A reported: \"Expro to acquire Baker Hughes’ subsea and flexibles businesses\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:00:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     }
   ],
   "sources": [
@@ -578,7 +598,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "20 cycles"
+        "note": "21 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -593,12 +613,12 @@
     ]
   },
   "usage": {
-    "cycles": 20,
+    "cycles": 21,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 1,
     "orders": 5,
-    "news_items": 1072,
+    "news_items": 1865,
     "sessions": 0
   },
   "emails": {
@@ -669,8 +689,163 @@
     "share_pct": 0.071429
   },
   "today": {
-    "events_scanned": 0,
-    "decisions": []
+    "events_scanned": 14,
+    "decisions": [
+      {
+        "symbol": "ORCL",
+        "headline": "Oracle Beats Estimates as Analysts Reassess Price Targets",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yWTR0LVp2cWxQUkdoeF80OGx6V0wyLVQ5bXJSVjZqTnE1dUFPdlpqYmU4anppWnI2bFl2ZldlampydWh6S1c3SmdSeVI0czRDZXRhb0ZoU2c?oc=5",
+        "source": "google-news-earnings",
+        "confidence": 0.794,
+        "event_type": "earnings_surprise",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "already holds this name"
+      },
+      {
+        "symbol": "WM",
+        "headline": "Geocycle to acquire Polish waste management company Feniks",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
+        "source": "google-news-merger",
+        "confidence": 0.751,
+        "event_type": "merger",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "already holds this name"
+      },
+      {
+        "symbol": "AAPL",
+        "headline": "Deadline To File Claim In Apple's $250M Settlement Approaches: See Who Is Eligible",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEY1X1ZIX3VRQmNWd2cyVTlnU3c2dUd2dDM4UTY1bVVsU1RhS29lbndqeUU5MVpqMjJGeGtjQ1NvWVlpMF9RMFZKMWpTQmxHQlhuYlVIVk9Oc2p5UjJFUy1XVmtaZWxrMnRSdHVNLV90cTN2UDZqWEF0X2pjRWtJc01OdU5ZM3EwWVM4ZjlyZzdneC1DZlE4a1V3TDB4TmU1Ul9SUWY5cUkwZHg4SElQZk85UdIB0AFBVV95cUxOWU5mMG1UbFYybmJtR3NIZTQ2SmlEMDhRa2xtT3FKZWJXdXlGOV9SazVCdnhybjVtcHRxYURMZ0IxYXNoQUQ3eUliSVRlNlJ4akxSbmxJVzZnTEpJY2lnVHQtWlNWUWQtRXZESHhYREZhUEJZOFZabzIwaVI5Y1psTUdRV2tVdmVvZG1XekFjbkFsTm5wcHFQN0puUVFIMENiSG15YUZ5NlFtVW1Rc195NnZ1Ri13elpwcWg4QzFXeDFJZzZVeWVYSkViOHREdWhH?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.688,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "ECL",
+        "headline": "$125K Ecolab Settlement Highlights Hiring Rules",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PdHk3NkY1bGJzZTZMQnJXOVZaWVlEc3BvWDVvTHFta0RNTXpobWZaeEdTSTkwUHhLTkRVQ1B1czREcmlMTXRMdXlQT3lkM1JaSHJSMHlsUHliY080bEU4ZGtaUEVyek1vaDZZWlItUUo0RGk5VW51RWUwUGhfUQ?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.619,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "META",
+        "headline": "Meta settlement sets two-hour daily limits for Texas teens on Facebook and Instagram",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY2djT20zSDZiY3hfTHVyNUlZT1pUY0JvTmFvXzFvMGhfWXdXNFBXQmZpaTNveVRKZ2VPZlpaNHdwbEh0cW4tMjBlY05ta3BOSzItNUNKUFY4WTM3c1NKSFQzLUN4XzhEdTVwUjNNQ2xXeWJOcFpTRDlKN1lma0hOa1VJV1ZadkR1X3N4XzB1M080T2JZVzJQemtRdm9tZmx6ZTg1dHZfZnBQYUxfbkFlbjEwei1JbjhXUnRyNzdqTzNTWnp6RU1ZNlRvd0FGQ0NlWU9JX2NSVjJlUzVGUHdMNXJYOFMzTTJLSGRfaEZtVzFqbDdhWW8zcmlITGE5ZnBS?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.619,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "CCL",
+        "headline": "What Does Carnival (CCL) Face After A $10.1 Million Clean Water Settlement?",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3dUcmx6Skd4bTZEVWVuQ1hueEZPOW1LbGFKX0dkQUhRSWR5U0tKdk9DU3JwZnNsVjdSVkl0UjF1dlp3bjZqMzRvLV83N2RaSjlxZ3pwcjE5WW9uVTVIQ1lwU1l4cE1oYzFieHNvMEktazROWnlQNkFjc2VoMC1nSkZUS25lYXhvU1dPMmxtbVFsQjVR?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.619,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "BMY",
+        "headline": "Bristol Myers Squibb’s Milvexian misses primary endpoint in Phase 3 Librexia stroke trial",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbkZDZGotWTZhZDUyNFdNbVhJel9jZ0ZEQ1BEM1FSN1R1dFMyeml5Wk91X1RKUk9XWnpCQjZqQTJFblljd3p3R0RsOXpITjRWMXNXWGVRLXIycUhYbFlBTnJMeXpGRDNubTR4NHlBVE4wQXV0TVhDMUM4TElWNXhXZDg0NEdlbTk5XzY3MVlrbGc1bTBoSEJzdXRVUV9leHBRTnBVclBGdFh5c282MnJUQXVXdUhxQUZHWFN6dHdQNlEycGRCV3A1Q2NRSm8xaTQ2S1h6cXl3dE0wb3fSAeIBQVVfeXFMTTUyUU9VQjFXT0JqYzZ6eFZzbmVpc3NYWEZpZlB5QUNUWjRadE5HX1BPUkI0ZHpTeUdTMjJ1UXF2YkVsOUs5bnpfSERZdzJSS2NfX2E2Sk9hdndfMU5Eem1aNVA5QktVZzNuZjNfLTFlSVFPSVg3NVlDMnh4MW1pNzkwbTBsOHR5bmNRd2JqT3hLaHFTUUtBWU9FQVgzNDdpRmRNaGpfajhhWFNraDBTRXRybU83T09yVVFsWDJKNzFwZGMzTGhDeVkzMmdFY1Z2Z2psOEE0ZXhySk1PYzF1ZlFXQQ?oc=5",
+        "source": "google-news-fda",
+        "confidence": 0.612,
+        "event_type": "clinical_failure",
+        "direction": "bearish",
+        "action": "skip",
+        "reason": "bearish event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "CMI",
+        "headline": "Cummins board approves $3B share repurchase program By Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFIyTUxWZ2QyemxPQ3FtaDZYZ3dlTTJOeEtIN1dUcE9ERHpGTzFudUFXMVY5UlFQQWIyYURyaXhyVGJPbDhXV1BRZUZkUjlsTnprVTZRME9IVGo1cWNlbURaRTRoV0x1bmlwbXZPdEJDaV8wOEpMM3p2dFBMRHM0bUJtXzJmMmd6UzFUVC1RSmFMNE1fX2RlUmRRVXBtbU5aQzAxNjdjei13NzlyclhZRQ?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.522,
+        "event_type": "buyback",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 52% is below the 55% gate"
+      },
+      {
+        "symbol": "HAL",
+        "headline": "Halliburton Fourth Quarter 2026 Earnings Conference Call",
+        "url": "http://www.businesswire.com/news/home/20261214436098/en/Halliburton-Fourth-Quarter-2026-Earnings-Conference-Call/?feedref=JjAwJuNHiystnCoBq_hl-SPFJfID-pbHRL5rJiXBiVXA5iVZRovl-KiT8JIL-Zuae3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_OvEIYE_LbbQPYbHnujfSSg==",
+        "source": "businesswire",
+        "confidence": 0.489,
+        "event_type": "earnings_surprise",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "ZBRA",
+        "headline": "Zebra Technologies Q2 Results: Adj. EPS $6.35 Beats Estimates",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTVTb05BZlg4T0JlY1JNX253dmVxM2xfeWwzMVR0ZVV2X05KLVQzWjNwa05zR0J5aTJReTJrWmpWNVV4QmFDRjFjUTZVdzdMeHNRcjdjZktqaU5aaXJXd0RnNWlNVHZpU2Z3UzNUOVBXMVFuZmhaM2EtaU5IaWVXUnVBMUpzcXotMXpmZzJYSVVYbDRZUjAzSHVnT3M4a25wTGFSbEhvam1aTGFTay1ZMnpyNEx2Zw?oc=5",
+        "source": "google-news-earnings",
+        "confidence": 0.479,
+        "event_type": "earnings_surprise",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 48% is below the 55% gate"
+      },
+      {
+        "symbol": "T",
+        "headline": "AT&T Declares Quarterly Dividend on Common Stock, Payable on February 1, 2027",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVdEN2hfUnVaWmR5UE14aC05ZmRkSmRjMGNUZllyakVaeEd5b2Y5akU0SHByLWZsOUdSeG1xLWRwdkVUQnU2ZHBqaTFLaGVrb1lTUUhtd2pqMjY2cUxNY29xbGJIZXk5VFhQSTBDRGk2cHZndUd6MjY4MW1VUFNObGZrQ3hhLTVrZDRKQVVtYmN5TVc1X0ZVN3owbTFXdTJfa0FwY3hPV3NUbnhodGl2RTBIc190bHRod2ttbTZTOWcyVGRlTXNj?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.377,
+        "event_type": "dividend",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 38% is below the 55% gate"
+      },
+      {
+        "symbol": "PKG",
+        "headline": "Packaging Corporation of America Declares Quarterly Dividend",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjAybWw2VEFkSjhfUE1rbU0wVjM5bWp5NTQ3dWZ4MnhrT3hVNTByLUdJY0M0V0piUEtCblFnRTdqd3h4Vy1jOTBSVEFvamE0cjV2c21RWC1fZl9zT1BTY0lOemoyZkFNTUU0TG9VTnhWUjZUZl8ycXl0SEpmYVRlVkxQd0lTaUctQ1NTS01TanNuZXh0VHhGd09zNGFCQUZCRTVsd3pR?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.377,
+        "event_type": "dividend",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 38% is below the 55% gate"
+      },
+      {
+        "symbol": "COST",
+        "headline": "Costco Q1 2027: $13.3B Dividend, $30 Special",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEJzQnhYWEVRWkRKQlRrNlVGaGVrWnlnLTZBazJ3eEI0WmROelB2TlF2U2ZtZFlERTRCd2pZV3JKeU9ja0drbGJCS0pVS29Oa29mRXZxd2doS0VQZ0NhSXE3U1Rmd0hXUmFHZkpvdFBwTmRQSUJxU2xxd2c0cmEzUFdybjBNc2ktcF93NmFNZm1rZw?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.377,
+        "event_type": "dividend",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 38% is below the 55% gate"
+      },
+      {
+        "symbol": "ABBV",
+        "headline": "AbbVie announces Period 1 of Phase 3 Step-Up HS study met primary endpoint",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmJiOGVUUHhUdU9UbGxGNmNpV21jazlVdGd0UVl2enc3VnpzN2l6djJwanRBaHROOThFWVZidlVXcDg2ai0tWm1tdml1UUxKakZvNmw5LWFpSUpGdDg0T2p4OGNlQkNwZzkycE1QYmxwVk5PS0QtNWZ0T3B0dUpHOTg2WWVJQVlWalFULU1sdzNJTTdGaEZUbkMzU05QOFZVakNEQlBjeXpUZzdIdlhLMHcybmZadkVUMjJ2YmdMdE9OQQ?oc=5",
+        "source": "google-news-fda",
+        "confidence": 0.331,
+        "event_type": "fda_approval",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 33% is below the 55% gate"
+      }
+    ]
   },
   "activity": []
 }

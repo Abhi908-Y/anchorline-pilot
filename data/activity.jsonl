@@ -23,3 +23,4 @@
 {"at":"2026-12-15T06:28:51.188Z","mode":"report","dry":false,"step":"cycle-complete","session":"2026-12-15","equity":99960.05,"return_pct":-0.0004,"cash_pct":0.5319,"positions":5,"completed":0,"exits":0,"decisions":0,"events":0,"ms":1032}
 {"at":"2026-12-15T06:30:07.407Z","mode":"inbox","dry":false,"step":"cycle-complete","session":"2026-12-15","equity":99960.05,"return_pct":-0.0004,"cash_pct":0.5319,"positions":5,"completed":0,"exits":0,"decisions":0,"events":0,"ms":6211}
 {"at":"2026-12-15T06:38:36.833Z","mode":"inbox","dry":false,"step":"cycle-complete","session":"2026-12-15","equity":99958.5,"return_pct":-0.00041,"cash_pct":0.5319,"positions":5,"completed":0,"exits":0,"decisions":0,"events":0,"ms":2149}
+{"at":"2026-12-15T15:00:22.961Z","mode":"all","dry":false,"step":"cycle-complete","session":"2026-12-15","equity":99884.83,"return_pct":-0.00115,"cash_pct":0.7164,"positions":3,"completed":5,"exits":0,"decisions":0,"events":14,"ms":19527}

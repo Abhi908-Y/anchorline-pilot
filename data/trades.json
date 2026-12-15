@@ -6,7 +6,7 @@
       "name": "Boeing",
       "qty": 59,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:58:32.568Z",
@@ -14,7 +14,13 @@
         "order_id": "95c417d0-f6c4-44d4-ad6a-ad66833cfc75",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:15.508Z",
+        "price": 150.8525,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "92fea6269a95d555",
         "headline": "Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets",
@@ -28,9 +34,10 @@
         "published_at": "2026-12-14T12:26:30.000Z",
         "text": "Google News: M&A reported: \"Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:26:30.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-5e29d87aa951ed8d",
@@ -38,7 +45,7 @@
       "name": "Boston Scientific",
       "qty": 216,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.623Z",
@@ -46,7 +53,13 @@
         "order_id": "8f04b0f9-4771-4fc8-a3fb-c98880b99af6",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:16.612Z",
+        "price": 44.7207,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "b3f137bdb8d3efa0",
         "headline": "S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ",
@@ -60,9 +73,10 @@
         "published_at": "2026-12-14T05:21:00.000Z",
         "text": "Google News: FDA and drug approvals reported: \"S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ\" Event type: FDA or regulatory approval (bullish), confidence 63%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T05:21:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-df253c25f7cdec53",
@@ -70,7 +84,7 @@
       "name": "Dell Technologies",
       "qty": 31,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.547Z",
@@ -78,7 +92,13 @@
         "order_id": "cbb8330c-be09-4928-b0a5-1a166c12b275",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:17.589Z",
+        "price": 306.1103,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "a18db3af45b64c43",
         "headline": "Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion",
@@ -92,9 +112,10 @@
         "published_at": "2026-12-14T11:00:00.000Z",
         "text": "Google News: buybacks and dividends reported: \"Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion\" Event type: Buyback or capital return (bullish), confidence 69%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T11:00:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-00755b492367e2a9",
@@ -102,7 +123,7 @@
       "name": "Costco",
       "qty": 9,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.471Z",
@@ -110,7 +131,13 @@
         "order_id": "f2e50052-9e72-48b9-89b5-aa9fc9e2ae36",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:18.497Z",
+        "price": 1043.2,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "bc0b945b9d028e00",
         "headline": "Costco profit beats estimates with a tariff-refund boost, Bloomberg reports",
@@ -124,9 +151,10 @@
         "published_at": "2026-12-14T07:19:42.000Z",
         "text": "Google News: earnings reported: \"Costco profit beats estimates with a tariff-refund boost, Bloomberg reports\" Event type: Earnings result (bullish), confidence 72%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T07:19:42.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     },
     {
       "id": "tr-e9aa8be9bf11f919",
@@ -134,7 +162,7 @@
       "name": "Baker Hughes",
       "qty": 204,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "mode": "live",
       "entry": {
         "at": "2026-12-14T12:57:39.383Z",
@@ -142,7 +170,13 @@
         "order_id": "99228a79-b84b-46dd-b835-68fb88daf74c",
         "session": "2026-12-14"
       },
-      "exit": null,
+      "exit": {
+        "at": "2026-12-15T15:00:19.999Z",
+        "price": 46.05,
+        "order_id": null,
+        "session": null,
+        "reason": "broker no longer reports this position; closed at last known price"
+      },
       "reason": {
         "event_id": "df384dcf13d2403f",
         "headline": "Expro to acquire Baker Hughes’ subsea and flexibles businesses",
@@ -156,10 +190,11 @@
         "published_at": "2026-12-14T12:00:00.000Z",
         "text": "Google News: M&A reported: \"Expro to acquire Baker Hughes’ subsea and flexibles businesses\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:00:00.000Z."
       },
-      "pnl": null,
-      "pnl_pct": null,
-      "hold_days": null
+      "pnl": 0,
+      "pnl_pct": 0,
+      "hold_days": null,
+      "excess_pct": 0
     }
   ],
-  "updated_at": "2026-12-14T12:58:32.568Z"
+  "updated_at": "2026-12-15T15:00:19.999Z"
 }
