@@ -64,9 +64,13 @@ export async function fetchInbound({ sinceDays = 3, allowlist = [], seenUids = [
     const lock = await client.getMailboxLock('INBOX')
     try {
       const since = new Date(Date.now() - sinceDays * 864e5)
-      for await (const msg of client.fetch({ since }, { envelope: true, source: true, uid: true })) {
+      // only the allowlisted senders are ever downloaded: the rest of the inbox is not ours to read
+      const uids = new Set()
+      for (const addr of allowlist) for (const u of (await client.search({ since, from: addr }, { uid: true })) || []) uids.add(u)
+      const wanted = [...uids].filter((u) => !seenUids.includes(String(u)))
+      if (!wanted.length) return { configured: true, messages }
+      for await (const msg of client.fetch(wanted, { envelope: true, source: true, uid: true }, { uid: true })) {
         const uid = String(msg.uid)
-        if (seenUids.includes(uid)) continue
         const parsed = await simpleParser(msg.source)
         const from = (parsed.from?.value?.[0]?.address || '').toLowerCase()
         messages.push({
