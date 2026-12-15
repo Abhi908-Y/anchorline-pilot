@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:28:50.471Z",
+  "generated_at": "2026-12-15T06:30:07.406Z",
   "mode": "live",
   "session": "2026-12-15",
   "clock": {
@@ -578,7 +578,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "18 cycles"
+        "note": "19 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -588,21 +588,78 @@
       {
         "item": "Email",
         "usd": 0,
-        "note": "0 sent"
+        "note": "1 sent"
       }
     ]
   },
   "usage": {
-    "cycles": 18,
+    "cycles": 19,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
-    "emails_sent": 0,
+    "emails_sent": 1,
     "orders": 5,
     "news_items": 1072,
     "sessions": 0
   },
   "emails": {
-    "inbound": [],
+    "inbound": [
+      {
+        "uid": "1806",
+        "date": "2026-12-14T18:42:09.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1807",
+        "date": "2026-12-15T01:30:33.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1808",
+        "date": "2026-12-15T02:38:11.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1809",
+        "date": "2026-12-15T03:30:27.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1810",
+        "date": "2026-12-15T04:49:57.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1811",
+        "date": "2026-12-15T05:03:52.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1812",
+        "date": "2026-12-15T05:16:40.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      },
+      {
+        "uid": "1813",
+        "date": "2026-12-15T06:25:10.000Z",
+        "allowed": false,
+        "acted": false,
+        "summary": "ignored: sender is not on the pilot allowlist"
+      }
+    ],
     "report_to": "squad_1@pg27.mesaschool.co",
     "from": "abhishek_yadav@pg27.mesaschool.co",
     "configured": true

@@ -102,8 +102,13 @@ async function activity(entry) {
 
 /* ------------------------------------------------------------------ inbox */
 
+// The repo and dashboard are public. Mail from anyone but the allowlist is somebody's
+// private inbox: keep only that it arrived, never who sent it or what it said.
+const scrub = (r) => (r.allowed ? r : { uid: r.uid, date: r.date, allowed: false, acted: false, summary: 'ignored: sender is not on the pilot allowlist' })
+
 async function processInbox(cfg) {
   const inboxState = (await readJson(paths.inbox, { seen: [], messages: [] })) || { seen: [], messages: [] }
+  inboxState.messages = (inboxState.messages || []).map(scrub)
   const { configured, messages } = await fetchInbound({
     sinceDays: 4,
     allowlist: cfg.inbox_allowlist || [],
@@ -121,8 +126,7 @@ async function processInbox(cfg) {
       allowed: msg.allowed, acted: false, summary: '', excerpt: (msg.text || '').slice(0, 600),
     }
     if (!msg.allowed) {
-      record.summary = 'ignored: sender is not on the pilot allowlist'
-      handled.push(record)
+      handled.push(scrub(record))
       continue
     }
     const parsed = await interpretEmail(msg, { apiKey: process.env.GOOGLE_API_KEY })
@@ -462,7 +466,7 @@ async function main() {
     mode: dry ? 'dry-run' : 'live',
     cfg, account, positions, ledger, weights, sources,
     conditionsLog, cost, usage,
-    emails: { inbound: (inboxState.messages || []).slice(-8), report_to: cfg.report_to, from: fromAddress(), configured: emailConfigured() },
+    emails: { inbound: (inboxState.messages || []).map(scrub).slice(-8), report_to: cfg.report_to, from: fromAddress(), configured: emailConfigured() },
     clock, calendar, today, events, decisions,
     activity: [],
     startingEquity: dry ? 100000 : 100000,

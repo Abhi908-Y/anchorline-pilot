@@ -1,0 +1,806 @@
+{
+  "seen": [
+    "1714",
+    "1715",
+    "1716",
+    "1717",
+    "1718",
+    "1719",
+    "1720",
+    "1721",
+    "1722",
+    "1723",
+    "1724",
+    "1725",
+    "1726",
+    "1727",
+    "1728",
+    "1729",
+    "1730",
+    "1731",
+    "1732",
+    "1733",
+    "1734",
+    "1735",
+    "1736",
+    "1737",
+    "1738",
+    "1739",
+    "1740",
+    "1741",
+    "1742",
+    "1743",
+    "1744",
+    "1745",
+    "1746",
+    "1747",
+    "1748",
+    "1749",
+    "1750",
+    "1751",
+    "1752",
+    "1753",
+    "1754",
+    "1755",
+    "1756",
+    "1757",
+    "1758",
+    "1759",
+    "1760",
+    "1761",
+    "1762",
+    "1763",
+    "1764",
+    "1765",
+    "1766",
+    "1767",
+    "1768",
+    "1769",
+    "1770",
+    "1771",
+    "1772",
+    "1773",
+    "1774",
+    "1775",
+    "1776",
+    "1777",
+    "1778",
+    "1779",
+    "1780",
+    "1781",
+    "1782",
+    "1783",
+    "1784",
+    "1785",
+    "1786",
+    "1787",
+    "1788",
+    "1789",
+    "1790",
+    "1791",
+    "1792",
+    "1793",
+    "1794",
+    "1795",
+    "1796",
+    "1797",
+    "1798",
+    "1799",
+    "1800",
+    "1801",
+    "1802",
+    "1803",
+    "1804",
+    "1805",
+    "1806",
+    "1807",
+    "1808",
+    "1809",
+    "1810",
+    "1811",
+    "1812",
+    "1813"
+  ],
+  "messages": [
+    {
+      "uid": "1714",
+      "date": "2026-12-10T23:05:04.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1715",
+      "date": "2026-12-11T02:38:13.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1716",
+      "date": "2026-12-11T03:59:34.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1717",
+      "date": "2026-12-11T04:14:28.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1718",
+      "date": "2026-12-11T04:14:52.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1719",
+      "date": "2026-12-11T04:14:52.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1720",
+      "date": "2026-12-11T04:16:28.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1721",
+      "date": "2026-12-11T04:16:28.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1722",
+      "date": "2026-12-11T04:16:28.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1723",
+      "date": "2026-12-11T04:16:49.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1724",
+      "date": "2026-12-11T04:16:56.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1725",
+      "date": "2026-12-11T04:17:00.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1726",
+      "date": "2026-12-11T04:17:00.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1727",
+      "date": "2026-12-11T04:17:00.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1728",
+      "date": "2026-12-11T05:03:32.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1729",
+      "date": "2026-12-11T07:23:32.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1730",
+      "date": "2026-12-11T08:33:38.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1731",
+      "date": "2026-12-11T08:36:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1732",
+      "date": "2026-12-11T08:47:42.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1733",
+      "date": "2026-12-11T09:05:39.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1734",
+      "date": "2026-12-11T09:10:48.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1735",
+      "date": "2026-12-11T09:11:07.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1736",
+      "date": "2026-12-11T09:11:49.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1737",
+      "date": "2026-12-11T09:11:49.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1738",
+      "date": "2026-12-11T09:30:21.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1739",
+      "date": "2026-12-11T09:30:21.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1740",
+      "date": "2026-12-11T09:30:21.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1741",
+      "date": "2026-12-11T09:30:38.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1742",
+      "date": "2026-12-11T09:30:45.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1743",
+      "date": "2026-12-11T09:30:51.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1744",
+      "date": "2026-12-11T09:30:51.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1745",
+      "date": "2026-12-11T09:31:28.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1746",
+      "date": "2026-12-11T09:31:29.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1747",
+      "date": "2026-12-11T09:32:17.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1748",
+      "date": "2026-12-11T09:34:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1749",
+      "date": "2026-12-11T09:34:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1750",
+      "date": "2026-12-11T09:34:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1751",
+      "date": "2026-12-11T09:34:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1752",
+      "date": "2026-12-11T09:34:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1753",
+      "date": "2026-12-11T09:34:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1754",
+      "date": "2026-12-11T09:34:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1755",
+      "date": "2026-12-11T09:34:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1756",
+      "date": "2026-12-11T09:34:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1757",
+      "date": "2026-12-11T09:34:32.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1758",
+      "date": "2026-12-11T09:34:39.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1759",
+      "date": "2026-12-11T09:34:46.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1760",
+      "date": "2026-12-11T09:34:48.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1761",
+      "date": "2026-12-11T09:34:51.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1762",
+      "date": "2026-12-11T09:34:51.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1763",
+      "date": "2026-12-11T09:34:54.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1764",
+      "date": "2026-12-11T09:35:29.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1765",
+      "date": "2026-12-11T09:35:39.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1766",
+      "date": "2026-12-11T09:35:41.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1767",
+      "date": "2026-12-11T09:35:46.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1768",
+      "date": "2026-12-11T09:35:46.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1769",
+      "date": "2026-12-11T09:39:00.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1770",
+      "date": "2026-12-11T09:44:00.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1771",
+      "date": "2026-12-11T09:51:21.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1772",
+      "date": "2026-12-11T09:53:15.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1773",
+      "date": "2026-12-11T09:57:15.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1774",
+      "date": "2026-12-11T10:09:42.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1775",
+      "date": "2026-12-11T11:36:02.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1776",
+      "date": "2026-12-11T12:56:22.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1777",
+      "date": "2026-12-11T12:58:38.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1778",
+      "date": "2026-12-11T12:58:51.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1779",
+      "date": "2026-12-11T12:59:58.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1780",
+      "date": "2026-12-11T13:54:09.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1781",
+      "date": "2026-12-11T14:19:34.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1782",
+      "date": "2026-12-11T15:24:41.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1783",
+      "date": "2026-12-11T17:00:20.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1784",
+      "date": "2026-12-11T19:15:36.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1785",
+      "date": "2026-12-11T20:01:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1786",
+      "date": "2026-12-12T01:33:44.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1787",
+      "date": "2026-12-12T06:03:37.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1788",
+      "date": "2026-12-12T15:42:20.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1789",
+      "date": "2026-12-12T20:03:32.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1790",
+      "date": "2026-12-13T04:18:16.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1791",
+      "date": "2026-12-13T04:45:45.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1792",
+      "date": "2026-12-13T05:03:37.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1793",
+      "date": "2026-12-13T09:46:46.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1794",
+      "date": "2026-12-13T13:11:38.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1795",
+      "date": "2026-12-14T01:35:41.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1796",
+      "date": "2026-12-14T02:38:08.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1797",
+      "date": "2026-12-14T03:41:45.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1798",
+      "date": "2026-12-14T05:38:05.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1799",
+      "date": "2026-12-14T09:32:21.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1800",
+      "date": "2026-12-14T12:48:09.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1801",
+      "date": "2026-12-14T12:48:55.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1802",
+      "date": "2026-12-14T12:59:23.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1803",
+      "date": "2026-12-14T14:47:58.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1804",
+      "date": "2026-12-14T14:53:23.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1805",
+      "date": "2026-12-14T16:33:05.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1806",
+      "date": "2026-12-14T18:42:09.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1807",
+      "date": "2026-12-15T01:30:33.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1808",
+      "date": "2026-12-15T02:38:11.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1809",
+      "date": "2026-12-15T03:30:27.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1810",
+      "date": "2026-12-15T04:49:57.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1811",
+      "date": "2026-12-15T05:03:52.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1812",
+      "date": "2026-12-15T05:16:40.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    },
+    {
+      "uid": "1813",
+      "date": "2026-12-15T06:25:10.000Z",
+      "allowed": false,
+      "acted": false,
+      "summary": "ignored: sender is not on the pilot allowlist"
+    }
+  ]
+}
