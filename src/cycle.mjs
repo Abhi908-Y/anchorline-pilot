@@ -29,7 +29,7 @@ import { buildState } from './lib/state.mjs'
 import { composeReport } from './lib/report.mjs'
 import { fetchInbound, sendEmail, emailConfigured, fromAddress } from './lib/email.mjs'
 import { interpretEmail, describeChanges } from './lib/conditions.mjs'
-import { readJson, writeJson, appendJsonl, nowIso, etDate, log, money, round, sha } from './lib/util.mjs'
+import { readJson, writeJson, appendJsonl, readJsonl, nowIso, etDate, log, money, round, sha } from './lib/util.mjs'
 
 loadDotEnv()
 const argv = process.argv.slice(2)
@@ -488,7 +488,10 @@ async function main() {
     startingEquity: dry ? 100000 : 100000,
   })
 
-  if (wantReport) {
+  // backup cron runs fire up to an hour after the first one: send the report once
+  const recent = mode === 'report' ? false : (await readJsonl(paths.reports)).some((r) => r.sent && Date.now() - Date.parse(r.at) < 90 * 60e3)
+  if (wantReport && recent) log('report', 'a report was already sent in the last 90 minutes; skipping the duplicate')
+  if (wantReport && !recent) {
     const { subject, text, html } = composeReport(state, { session: today, dryRun: dry })
     // a mail failure must not lose the day's record: log it and carry on
     const res = await sendEmail({ to: cfg.report_to, subject, text, html }).catch((e) => ({ sent: false, reason: `send-failed: ${e.message.split('\n')[0]}` }))

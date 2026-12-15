@@ -6,6 +6,8 @@ name: anchorline-pilot
 on:
   schedule:
     - cron: '45 13 * * 1-5'   # 19:15 IST, before the US open: inbox, news, entries, report
+    - cron: '15 14 * * 1-5'   # 19:45 IST backup for the 19:15 run (GitHub cron can be late or skipped)
+    - cron: '45 14 * * 1-5'   # 20:15 IST second backup
     - cron: '30 15 * * 1-5'   # intraday exits
     - cron: '30 17 * * 1-5'   # intraday exits
     - cron: '30 19 * * 1-5'   # intraday exits, 30 min before the close
@@ -52,7 +54,7 @@ jobs:
             echo "dry=${{ github.event.inputs.dry_run }}" >> $GITHUB_OUTPUT
           else
             case "${{ github.event.schedule }}" in
-              "45 13 * * 1-5") echo "mode=preopen" >> $GITHUB_OUTPUT ;;
+              "45 13 * * 1-5"|"15 14 * * 1-5"|"45 14 * * 1-5") echo "mode=preopen" >> $GITHUB_OUTPUT ;;
               "15 21 * * 1-5") echo "mode=close" >> $GITHUB_OUTPUT ;;
               *) echo "mode=intraday" >> $GITHUB_OUTPUT ;;
             esac
