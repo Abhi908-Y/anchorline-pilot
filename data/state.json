@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:30:07.406Z",
+  "generated_at": "2026-12-15T06:38:36.832Z",
   "mode": "live",
   "session": "2026-12-15",
   "clock": {
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99960.05,
+    "equity": 99958.5,
     "cash": 53167.6,
     "cash_pct": 0.5319,
-    "invested": 46792.45,
-    "total_pnl": -39.95,
-    "return_pct": -0.0004,
-    "day_pnl": 196,
+    "invested": 46790.9,
+    "total_pnl": -41.5,
+    "return_pct": -0.00041,
+    "day_pnl": 194.45,
     "open_positions": 5,
     "positions": [
       {
@@ -106,11 +106,11 @@
         "sector": "technology",
         "qty": "31",
         "entry_price": 306.1103,
-        "current_price": 303.55,
-        "value": 9410.05,
+        "current_price": 303.5,
+        "value": 9408.5,
         "pct_of_equity": 0.0941,
-        "unrealized_pl": -79.37,
-        "pnl_pct": -0.0084,
+        "unrealized_pl": -80.92,
+        "pnl_pct": -0.0085,
         "entry_session": "2026-12-14",
         "held_trading_days": 2,
         "max_hold": 2,
@@ -129,7 +129,7 @@
     },
     {
       "session": "2026-12-15",
-      "equity": 99960.05,
+      "equity": 99958.5,
       "cash": 53167.6
     }
   ],
@@ -578,7 +578,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "19 cycles"
+        "note": "20 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -593,7 +593,7 @@
     ]
   },
   "usage": {
-    "cycles": 19,
+    "cycles": 20,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 1,
