@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:07:21.526Z",
+  "generated_at": "2026-12-16T08:57:50.982Z",
   "mode": "live",
   "session": "2026-12-16",
   "clock": {
@@ -15,60 +15,67 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99935.31,
-    "cash": 71552.73,
-    "cash_pct": 0.716,
-    "invested": 28382.58,
-    "total_pnl": -64.69,
-    "return_pct": -0.00065,
-    "day_pnl": 50.48,
+    "equity": 99954.03,
+    "cash": 71551.75,
+    "cash_pct": 0.7158,
+    "invested": 28402.28,
+    "total_pnl": -45.97,
+    "return_pct": -0.00046,
+    "day_pnl": 69.2,
     "open_positions": 3,
     "positions": [
       {
         "symbol": "AAPL",
-        "name": "AAPL",
+        "name": "Apple Inc.",
         "sector": "technology",
         "qty": "28",
         "entry_price": 331.1336,
-        "current_price": 328.87,
-        "value": 9208.36,
+        "current_price": 328.88,
+        "value": 9208.64,
         "pct_of_equity": 0.0921,
-        "unrealized_pl": -63.38,
+        "unrealized_pl": -63.1,
         "pnl_pct": -0.0068,
         "stop_price": 311.2656,
         "target_price": 364.2469,
-        "entry_session": null,
-        "held_trading_days": 15,
+        "entry_session": "2026-12-15",
+        "held_trading_days": 2,
         "max_hold": 2,
-        "exit_due_session": "2026-11-27",
-        "reason_headline": null,
-        "reason_url": null,
-        "reason_text": null
+        "exit_due_session": "2026-12-16",
+        "sizing": null,
+        "reason_headline": "EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm",
+        "reason_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObzlocDVPWEpicHN5OGcyV1ZhSmRwbDhXRGVsSTREUHhXX1RCTkNjcEw3YW5lX3ZYS0U1MjIzVjNUbHFZMlA1SWczU2RFVXJrNjhZWHdkMUFPQkpGMnowNkl0ZWxQanQydFRkQmlyR2QwekJvU2tMMk1vQ240UHFVenUxcEFaSFF0MVJ3cVdIRHRWaGxaZ0h2UEtPb1N4RDBsa3lpOXAyTVFpYUdWREpaWTFJdnhJZVBUczFfb3J3SXhqZ3VCSUlxZm1NVzBKcVBmWXp5Z0xqQQ?oc=5",
+        "reason_text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       },
       {
         "symbol": "ORCL",
-        "name": "ORCL",
+        "name": "Oracle Corporation",
         "sector": "technology",
         "qty": "91",
         "entry_price": 105.84,
-        "current_price": 109.79,
-        "value": 9990.89,
-        "pct_of_equity": 0.1,
-        "unrealized_pl": 359.45,
-        "pnl_pct": 0.0373,
+        "current_price": 110.0034,
+        "value": 10010.31,
+        "pct_of_equity": 0.1001,
+        "unrealized_pl": 378.87,
+        "pnl_pct": 0.0393,
         "stop_price": 99.4896,
         "target_price": 116.424,
-        "entry_session": null,
-        "held_trading_days": 15,
+        "entry_session": "2026-12-15",
+        "held_trading_days": 2,
         "max_hold": 2,
-        "exit_due_session": "2026-11-27",
-        "reason_headline": null,
-        "reason_url": null,
-        "reason_text": null
+        "exit_due_session": "2026-12-16",
+        "sizing": {
+          "planned_pct": 0.0948,
+          "quote": 104.02,
+          "filled_pct": 0.0964,
+          "note": "Sized at 9.48% of equity on the 104.02 quote, filled at 9.64%; any higher reading is price drift after the fill."
+        },
+        "reason_headline": "Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%",
+        "reason_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkx3SXZIbTEwQUgza2lHTllaNmFKVVBGNEI5TG0wVno0QzNyOHJJb1hLdjFlc1NLQ3MzVjNwUWV5N2VfaklPWlBZSUctZV9rTmFwYjNGN2RIZnMwSFJFNTVTRzd6RTFCdlFoU0dXczZXVE02LUhiandfa2ZTY3UxYkFBZw?oc=5",
+        "reason_text": "Google News: earnings reported: \"Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%\" Event type: Earnings result (bullish), confidence 79.4%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       },
       {
         "symbol": "WM",
-        "name": "WM",
+        "name": "Waste Management",
         "sector": "industrials",
         "qty": "39",
         "entry_price": 239.1574,
@@ -79,13 +86,14 @@
         "pnl_pct": -0.0154,
         "stop_price": 224.808,
         "target_price": 263.0732,
-        "entry_session": null,
-        "held_trading_days": 15,
+        "entry_session": "2026-12-15",
+        "held_trading_days": 2,
         "max_hold": 2,
-        "exit_due_session": "2026-11-27",
-        "reason_headline": null,
-        "reason_url": null,
-        "reason_text": null
+        "exit_due_session": "2026-12-16",
+        "sizing": null,
+        "reason_headline": "Geocycle to acquire Polish waste management company Feniks",
+        "reason_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
+        "reason_text": "Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       }
     ]
   },
@@ -102,8 +110,8 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99935.31,
-      "cash": 71552.73
+      "equity": 99954.03,
+      "cash": 71551.75
     }
   ],
   "daily_returns": [
@@ -121,14 +129,24 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99935.31,
-      "pnl": 50.48,
-      "return_pct": 0.00051
+      "equity": 99954.03,
+      "pnl": 69.2,
+      "return_pct": 0.00069
+    }
+  ],
+  "benchmark_curve": [
+    {
+      "session": "2026-12-14",
+      "value": 98872.9
+    },
+    {
+      "session": "2026-12-15",
+      "value": 97613.95
     }
   ],
   "stats": {
     "completed": 5,
-    "open": 0,
+    "open": 3,
     "wins": 3,
     "losses": 2,
     "win_rate": 0.6,
@@ -139,9 +157,116 @@
     "avg_hold_days": 1,
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
-    "max_drawdown_to": "2026-12-14"
+    "max_drawdown_to": "2026-12-14",
+    "benchmark_return_pct": -0.02386,
+    "excess_return_pct": 0.0234
   },
   "trades": [
+    {
+      "id": "tr-2b5b20d590e52909",
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "qty": 28,
+      "side": "long",
+      "status": "open",
+      "mode": "live",
+      "entry": {
+        "at": "2026-12-15T13:44:46Z",
+        "price": 331.1336,
+        "order_id": "f58d8288-1f74-4910-bad8-830bfc546dfb",
+        "session": "2026-12-15"
+      },
+      "exit": null,
+      "reason": {
+        "event_id": "9059ea12721009c2",
+        "headline": "EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObzlocDVPWEpicHN5OGcyV1ZhSmRwbDhXRGVsSTREUHhXX1RCTkNjcEw3YW5lX3ZYS0U1MjIzVjNUbHFZMlA1SWczU2RFVXJrNjhZWHdkMUFPQkpGMnowNkl0ZWxQanQydFRkQmlyR2QwekJvU2tMMk1vQ240UHFVenUxcEFaSFF0MVJ3cVdIRHRWaGxaZ0h2UEtPb1N4RDBsa3lpOXAyTVFpYUdWREpaWTFJdnhJZVBUczFfb3J3SXhqZ3VCSUlxZm1NVzBKcVBmWXp5Z0xqQQ?oc=5",
+        "source": "google-news-partnership",
+        "source_name": "Google News: partnerships and orders",
+        "event_type": "contract_award",
+        "event_label": "Contract or order win",
+        "direction": "bullish",
+        "confidence": 0.655,
+        "published_at": null,
+        "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+      },
+      "pnl": null,
+      "pnl_pct": null,
+      "hold_days": null,
+      "recorded_by": "Instinct"
+    },
+    {
+      "id": "tr-80ffd770ae5af573",
+      "symbol": "WM",
+      "name": "Waste Management",
+      "qty": 39,
+      "side": "long",
+      "status": "open",
+      "mode": "live",
+      "entry": {
+        "at": "2026-12-15T13:44:46Z",
+        "price": 239.1574,
+        "order_id": "57f0ccb2-6ace-494f-9d7e-f4169cf69fce",
+        "session": "2026-12-15"
+      },
+      "exit": null,
+      "reason": {
+        "event_id": "e6381585ba5a35d7",
+        "headline": "Geocycle to acquire Polish waste management company Feniks",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
+        "source": "google-news-merger",
+        "source_name": "Google News: M&A",
+        "event_type": "merger",
+        "event_label": "Merger or acquisition",
+        "direction": "bullish",
+        "confidence": 0.751,
+        "published_at": null,
+        "text": "Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+      },
+      "pnl": null,
+      "pnl_pct": null,
+      "hold_days": null,
+      "recorded_by": "Instinct"
+    },
+    {
+      "id": "tr-3139dce5441bd85e",
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "qty": 91,
+      "side": "long",
+      "status": "open",
+      "mode": "live",
+      "entry": {
+        "at": "2026-12-15T13:44:46Z",
+        "price": 105.84,
+        "order_id": "60bd59b0-df93-4635-9a2e-577a4fe0f9e7",
+        "session": "2026-12-15"
+      },
+      "exit": null,
+      "reason": {
+        "event_id": "7bae4ea06d0ef93c",
+        "headline": "Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkx3SXZIbTEwQUgza2lHTllaNmFKVVBGNEI5TG0wVno0QzNyOHJJb1hLdjFlc1NLQ3MzVjNwUWV5N2VfaklPWlBZSUctZV9rTmFwYjNGN2RIZnMwSFJFNTVTRzd6RTFCdlFoU0dXczZXVE02LUhiandfa2ZTY3UxYkFBZw?oc=5",
+        "source": "google-news-earnings",
+        "source_name": "Google News: earnings",
+        "event_type": "earnings_surprise",
+        "event_label": "Earnings result",
+        "direction": "bullish",
+        "confidence": 0.794,
+        "published_at": null,
+        "text": "Google News: earnings reported: \"Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%\" Event type: Earnings result (bullish), confidence 79.4%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+      },
+      "pnl": null,
+      "pnl_pct": null,
+      "hold_days": null,
+      "sizing": {
+        "planned_pct": 0.0948,
+        "quote": 104.02,
+        "filled_pct": 0.0964,
+        "note": "Sized at 9.48% of equity on the 104.02 quote, filled at 9.64%; any higher reading is price drift after the fill."
+      },
+      "recorded_by": "Instinct"
+    },
     {
       "id": "tr-4fbc422c75544338",
       "symbol": "BA",
@@ -609,7 +734,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "26 cycles"
+        "note": "27 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -624,7 +749,7 @@
     ]
   },
   "usage": {
-    "cycles": 26,
+    "cycles": 27,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
