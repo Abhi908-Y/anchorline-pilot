@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-15T15:00:21.729Z",
+  "generated_at": "2026-12-16T06:11:07.669Z",
   "mode": "live",
-  "session": "2026-12-15",
+  "session": "2026-12-16",
   "clock": {
-    "is_open": true,
+    "is_open": false,
     "next_open": "2026-12-16T09:30:00-05:00",
-    "next_close": "2026-12-15T16:00:00-05:00"
+    "next_close": "2026-12-16T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
     "end": "2026-12-18",
-    "day_number": 2,
+    "day_number": 3,
     "days_total": 5
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99884.83,
+    "equity": 99944.07,
     "cash": 71552.73,
-    "cash_pct": 0.7164,
-    "invested": 28332.1,
-    "total_pnl": -115.17,
-    "return_pct": -0.00115,
-    "day_pnl": 120.78,
+    "cash_pct": 0.7159,
+    "invested": 28391.34,
+    "total_pnl": -55.93,
+    "return_pct": -0.00056,
+    "day_pnl": 59.24,
     "open_positions": 3,
     "positions": [
       {
@@ -30,17 +30,17 @@
         "sector": "technology",
         "qty": "28",
         "entry_price": 331.1336,
-        "current_price": 330.43,
-        "value": 9252.04,
-        "pct_of_equity": 0.0926,
-        "unrealized_pl": -19.7,
-        "pnl_pct": -0.0021,
+        "current_price": 328.7,
+        "value": 9203.6,
+        "pct_of_equity": 0.0921,
+        "unrealized_pl": -68.14,
+        "pnl_pct": -0.0073,
         "stop_price": 311.2656,
         "target_price": 364.2469,
         "entry_session": null,
         "held_trading_days": 15,
         "max_hold": 2,
-        "exit_due_session": "2026-11-25",
+        "exit_due_session": "2026-11-27",
         "reason_headline": null,
         "reason_url": null,
         "reason_text": null
@@ -51,17 +51,17 @@
         "sector": "technology",
         "qty": "91",
         "entry_price": 105.84,
-        "current_price": 106.725,
-        "value": 9711.98,
-        "pct_of_equity": 0.0972,
-        "unrealized_pl": 80.54,
-        "pnl_pct": 0.0084,
+        "current_price": 109.9,
+        "value": 10000.9,
+        "pct_of_equity": 0.1001,
+        "unrealized_pl": 369.46,
+        "pnl_pct": 0.0384,
         "stop_price": 99.4896,
         "target_price": 116.424,
         "entry_session": null,
         "held_trading_days": 15,
         "max_hold": 2,
-        "exit_due_session": "2026-11-25",
+        "exit_due_session": "2026-11-27",
         "reason_headline": null,
         "reason_url": null,
         "reason_text": null
@@ -72,17 +72,17 @@
         "sector": "industrials",
         "qty": "39",
         "entry_price": 239.1574,
-        "current_price": 240.2,
-        "value": 9367.8,
-        "pct_of_equity": 0.0938,
-        "unrealized_pl": 40.66,
-        "pnl_pct": 0.0044,
+        "current_price": 235.56,
+        "value": 9186.84,
+        "pct_of_equity": 0.0919,
+        "unrealized_pl": -140.3,
+        "pnl_pct": -0.015,
         "stop_price": 224.808,
         "target_price": 263.0732,
         "entry_session": null,
         "held_trading_days": 15,
         "max_hold": 2,
-        "exit_due_session": "2026-11-25",
+        "exit_due_session": "2026-11-27",
         "reason_headline": null,
         "reason_url": null,
         "reason_text": null
@@ -99,6 +99,11 @@
       "session": "2026-12-15",
       "equity": 99884.83,
       "cash": 71552.73
+    },
+    {
+      "session": "2026-12-16",
+      "equity": 99944.07,
+      "cash": 71552.73
     }
   ],
   "daily_returns": [
@@ -113,6 +118,12 @@
       "equity": 99884.83,
       "pnl": 120.78,
       "return_pct": 0.00121
+    },
+    {
+      "session": "2026-12-16",
+      "equity": 99944.07,
+      "pnl": 59.24,
+      "return_pct": 0.00059
     }
   ],
   "stats": {
@@ -598,7 +609,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "21 cycles"
+        "note": "22 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -608,17 +619,17 @@
       {
         "item": "Email",
         "usd": 0,
-        "note": "1 sent"
+        "note": "2 sent"
       }
     ]
   },
   "usage": {
-    "cycles": 21,
+    "cycles": 22,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
-    "emails_sent": 1,
+    "emails_sent": 2,
     "orders": 5,
-    "news_items": 1865,
+    "news_items": 2571,
     "sessions": 0
   },
   "emails": {
@@ -689,34 +700,12 @@
     "share_pct": 0.071429
   },
   "today": {
-    "events_scanned": 14,
+    "events_scanned": 19,
     "decisions": [
       {
-        "symbol": "ORCL",
-        "headline": "Oracle Beats Estimates as Analysts Reassess Price Targets",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yWTR0LVp2cWxQUkdoeF80OGx6V0wyLVQ5bXJSVjZqTnE1dUFPdlpqYmU4anppWnI2bFl2ZldlampydWh6S1c3SmdSeVI0czRDZXRhb0ZoU2c?oc=5",
-        "source": "google-news-earnings",
-        "confidence": 0.794,
-        "event_type": "earnings_surprise",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "already holds this name"
-      },
-      {
-        "symbol": "WM",
-        "headline": "Geocycle to acquire Polish waste management company Feniks",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
-        "source": "google-news-merger",
-        "confidence": 0.751,
-        "event_type": "merger",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "already holds this name"
-      },
-      {
         "symbol": "AAPL",
-        "headline": "Deadline To File Claim In Apple's $250M Settlement Approaches: See Who Is Eligible",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEY1X1ZIX3VRQmNWd2cyVTlnU3c2dUd2dDM4UTY1bVVsU1RhS29lbndqeUU5MVpqMjJGeGtjQ1NvWVlpMF9RMFZKMWpTQmxHQlhuYlVIVk9Oc2p5UjJFUy1XVmtaZWxrMnRSdHVNLV90cTN2UDZqWEF0X2pjRWtJc01OdU5ZM3EwWVM4ZjlyZzdneC1DZlE4a1V3TDB4TmU1Ul9SUWY5cUkwZHg4SElQZk85UdIB0AFBVV95cUxOWU5mMG1UbFYybmJtR3NIZTQ2SmlEMDhRa2xtT3FKZWJXdXlGOV9SazVCdnhybjVtcHRxYURMZ0IxYXNoQUQ3eUliSVRlNlJ4akxSbmxJVzZnTEpJY2lnVHQtWlNWUWQtRXZESHhYREZhUEJZOFZabzIwaVI5Y1psTUdRV2tVdmVvZG1XekFjbkFsTm5wcHFQN0puUVFIMENiSG15YUZ5NlFtVW1Rc195NnZ1Ri13elpwcWg4QzFXeDFJZzZVeWVYSkViOHREdWhH?oc=5",
+        "headline": "You Have Less Than a Week to Collect on Apple’s $250M AI Settlement. See if You’re Eligible",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDJ5T19IaE9JT01sY0FiTGFpaGpYeS16bnpJMzJnUjNMb2x2cU9IZFNVS2JsT3lYM2pMRGV5X1hzR1lWSHBYWWNiY01QSzVQejF1RjZQWnZJM0dJQURCTlN2c29LY2c0d0dUd1BhNS1kcW1uSmlWdWdnb1hkVkp2dFRR?oc=5",
         "source": "google-news-legal",
         "confidence": 0.688,
         "event_type": "legal",
@@ -725,20 +714,42 @@
         "reason": "neutral event, the pilot only takes long positions on positive news"
       },
       {
-        "symbol": "ECL",
-        "headline": "$125K Ecolab Settlement Highlights Hiring Rules",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PdHk3NkY1bGJzZTZMQnJXOVZaWVlEc3BvWDVvTHFta0RNTXpobWZaeEdTSTkwUHhLTkRVQ1B1czREcmlMTXRMdXlQT3lkM1JaSHJSMHlsUHliY080bEU4ZGtaUEVyek1vaDZZWlItUUo0RGk5VW51RWUwUGhfUQ?oc=5",
+        "symbol": "MDT",
+        "headline": "Medtronic Faces Injunction After $382M Antitrust Loss",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqb2hPd0FNNnc5Ym9zQTVtRjZGN2xycUJCbTJSR3JkRl9CbGlxTVVUcFlZVkdCZVhvT0RlOTY3LXhZVVBwdTk4Z3ZKOGJUWlFsZHVZUzFB0gFWQVVfeXFMUGpvaE93QU02dzlib3NBNW1GNkY3bHJxQkJtMlJHcmRGX0JsaXFNVVRwWVlWR0JlWG9PRGU5NjcteFlVUHB1OThndko4YlRaUWxkdVlTMUE?oc=5",
         "source": "google-news-legal",
-        "confidence": 0.619,
-        "event_type": "legal",
-        "direction": "neutral",
+        "confidence": 0.679,
+        "event_type": "regulatory_action",
+        "direction": "bearish",
         "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
+        "reason": "bearish event, the pilot only takes long positions on positive news"
       },
       {
-        "symbol": "META",
-        "headline": "Meta settlement sets two-hour daily limits for Texas teens on Facebook and Instagram",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY2djT20zSDZiY3hfTHVyNUlZT1pUY0JvTmFvXzFvMGhfWXdXNFBXQmZpaTNveVRKZ2VPZlpaNHdwbEh0cW4tMjBlY05ta3BOSzItNUNKUFY4WTM3c1NKSFQzLUN4XzhEdTVwUjNNQ2xXeWJOcFpTRDlKN1lma0hOa1VJV1ZadkR1X3N4XzB1M080T2JZVzJQemtRdm9tZmx6ZTg1dHZfZnBQYUxfbkFlbjEwei1JbjhXUnRyNzdqTzNTWnp6RU1ZNlRvd0FGQ0NlWU9JX2NSVjJlUzVGUHdMNXJYOFMzTTJLSGRfaEZtVzFqbDdhWW8zcmlITGE5ZnBS?oc=5",
+        "symbol": "XOM",
+        "headline": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5",
+        "source": "google-news-contract",
+        "confidence": 0.661,
+        "event_type": "contract_award",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
+      },
+      {
+        "symbol": "JPM",
+        "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
+        "source": "google-news-offering",
+        "confidence": 0.661,
+        "event_type": "offering",
+        "direction": "bearish",
+        "action": "skip",
+        "reason": "bearish event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "XYZ",
+        "headline": "H&R Block settlement to pay restitution to 14,700 Washington residents",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tUWxBWlE1MWlLb0xXbVlITUUtZjNpT0ttcThKbndXdDg1QWh6NndmY19fM1dNajY2dURNQnRKR2FRZFNhWGNqMGhkUzZpejVuTU5sWTZvZ2RaTk5KVW1LZXRLLV9ENzMxWVE?oc=5",
         "source": "google-news-legal",
         "confidence": 0.619,
         "event_type": "legal",
@@ -748,8 +759,8 @@
       },
       {
         "symbol": "CCL",
-        "headline": "What Does Carnival (CCL) Face After A $10.1 Million Clean Water Settlement?",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3dUcmx6Skd4bTZEVWVuQ1hueEZPOW1LbGFKX0dkQUhRSWR5U0tKdk9DU3JwZnNsVjdSVkl0UjF1dlp3bjZqMzRvLV83N2RaSjlxZ3pwcjE5WW9uVTVIQ1lwU1l4cE1oYzFieHNvMEktazROWnlQNkFjc2VoMC1nSkZUS25lYXhvU1dPMmxtbVFsQjVR?oc=5",
+        "headline": "How Clean Water Settlement Will Impact Carnival (CCL) Investors",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVZRSjVrbzZxRGdPNlJtUWZxQ3NBYVVROU56WVhfZVdzV19iVXpUUmxBYTByVFRQc1A2c1RLem40RHJLZUlDQkp2el9ueV9wdkdGQXRSLXQtVlFBWHM2Wmtzclp6WUVqSEhpVUl2ZVBPUE5YNmppWXpBalN4Ti1XQUUteXFXMU5ubWJpX1RDM2l2UzQ5Vi00QXE5TXRqZWExa3h4dzV3?oc=5",
         "source": "google-news-legal",
         "confidence": 0.619,
         "event_type": "legal",
@@ -758,92 +769,147 @@
         "reason": "neutral event, the pilot only takes long positions on positive news"
       },
       {
-        "symbol": "BMY",
-        "headline": "Bristol Myers Squibb’s Milvexian misses primary endpoint in Phase 3 Librexia stroke trial",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbkZDZGotWTZhZDUyNFdNbVhJel9jZ0ZEQ1BEM1FSN1R1dFMyeml5Wk91X1RKUk9XWnpCQjZqQTJFblljd3p3R0RsOXpITjRWMXNXWGVRLXIycUhYbFlBTnJMeXpGRDNubTR4NHlBVE4wQXV0TVhDMUM4TElWNXhXZDg0NEdlbTk5XzY3MVlrbGc1bTBoSEJzdXRVUV9leHBRTnBVclBGdFh5c282MnJUQXVXdUhxQUZHWFN6dHdQNlEycGRCV3A1Q2NRSm8xaTQ2S1h6cXl3dE0wb3fSAeIBQVVfeXFMTTUyUU9VQjFXT0JqYzZ6eFZzbmVpc3NYWEZpZlB5QUNUWjRadE5HX1BPUkI0ZHpTeUdTMjJ1UXF2YkVsOUs5bnpfSERZdzJSS2NfX2E2Sk9hdndfMU5Eem1aNVA5QktVZzNuZjNfLTFlSVFPSVg3NVlDMnh4MW1pNzkwbTBsOHR5bmNRd2JqT3hLaHFTUUtBWU9FQVgzNDdpRmRNaGpfajhhWFNraDBTRXRybU83T09yVVFsWDJKNzFwZGMzTGhDeVkzMmdFY1Z2Z2psOEE0ZXhySk1PYzF1ZlFXQQ?oc=5",
-        "source": "google-news-fda",
-        "confidence": 0.612,
-        "event_type": "clinical_failure",
+        "symbol": "UBER",
+        "headline": "Uber asks judge to toss jury verdict finding company liable for sexual assault",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ09SY0RjWktMYlhMU2dMNDRUWUFNUnRZVUJZTUtvRkk2VlBoSG1aM2NlOC1yT2pZVnNIeGVJUHpJUGItSjVTOG1IU2Q0X0tHMnJHYWFOVmozZTNVRTVmcWRWalRTS1JpWklOZ0dvRVVlMnluZUp3b0hDdlQ0cXE1U2dvT1E1TDJzY3hnaUs3d0owS1Uta0EwdGs2NjFkTnNmVzdJQW1JalpTekNhdC1B?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.619,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "ORCL",
+        "headline": "Oracle Q2 2027 Deep Dive: EPS Beats Estimates, Revenue Up 38%",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmNnRUVNRXd5eEFILVFSdjZ3RGxWNFhON0dzMWVUcVlGTTdTVXFBNERJOW1vcTJ5dzhBTlQwWnhhaEFTQzBjRjUza1hoWDNGZDR0OWZWazJJeDM0MlpRSEgwc2dlUVVPYWFrM0pSdHU2TkxyNXpFUHJqX2ZYdXZ5X3k5ZHBhNUdkaGhWaVJiSUxyQdIBlwFBVV95cUxPZXR0OWhyd0xFZVI2RTdzS0t1cWZvUzQtZ0MwbENWQ042VWhOOHlZdzY3d0laU3dDTENEVG1xSzkyc3dBcmZ1b0R0QVhSOXVmSy1jaVQxT2JETEhNNjNXejRTYVBuektjZjM1RGxqejN6NHNWOTNUSlpEUEFMeW9JRFMyYUI0cjl0NFdDMnM4eEcySXpFeDFV?oc=5",
+        "source": "google-news-earnings",
+        "confidence": 0.597,
+        "event_type": "earnings_surprise",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "already holds this name"
+      },
+      {
+        "symbol": "NDSN",
+        "headline": "Nordson (NDSN) Q4 Beats Estimates, Guides FY2027 Sales and EPS Above Consensus",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3VHTXU0azVqc1lsdGEtcVZzOGlRZHY2TzFfM3pVLVE5VTVwcjJJMU43VUV5V2RfQ05ab0ZzZ1BnbTRUM2JBdU0yRVpmSUhpTC1Pb0lNOWR6dFI3cXhaQ2xfRjZBRmp3RUw0dDAwLWZuY1VNTWZNUDRCM0dTVlFDTkF0S1AxY091ejRDek1GejlaZ2FLS01yNWxhdzFRaE1KOE9TVHpNRUlTa3g3cDdrMFdYSTY?oc=5",
+        "source": "google-news-earnings",
+        "confidence": 0.597,
+        "event_type": "earnings_surprise",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
+      },
+      {
+        "symbol": "PFE",
+        "headline": "Core PPI Exceeds Monthly Forecasts as Pfizer Cuts Outlook",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhRUNJSm5QS3NYSllVWVBlVkpDWmtmYjdOMk1lYVZ6MXFDcEl1dk1JV0IzS3FobjdtWWFYU0J0WFlwUTFvaEtqWjlXTXhkYWxFeEdSanhjVFhxY203Ty1oeg?oc=5",
+        "source": "google-news-guidance",
+        "confidence": 0.591,
+        "event_type": "guidance_cut",
         "direction": "bearish",
         "action": "skip",
         "reason": "bearish event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "ZTS",
+        "headline": "Zoetis Faces Prospect of EU Antitrust Charges Over Canine Pain Drug",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnhnQlBoeE1YV1J0S1JzZzdQSEVNSS1jTVcyZDJXejg2SFdXTDZYTnIxNmxTbUNvZWZSQ2xDUVVZay04dGtxWVNSUlJVa1hYeGsxUjBnNzBTaFRSdGpBMjA2cjFrLWNpbUVvcWtnY05EdjJZRERtaEhVVWdMMmVKT09HSk1jNnMwRjhFOHhoYmQ0QWR3QVVqUUZWYnQ5bUZWU2Y0?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.567,
+        "event_type": "regulatory_action",
+        "direction": "bearish",
+        "action": "skip",
+        "reason": "bearish event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "SKYD",
+        "headline": "Skydance Taps MoFo Antitrust Leader As Litigation Head",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0FRejBXUEg4WGszNGtiOGt4cjJQLU0tVkIzZ0NzWXdoa1FTaDN4UmZLNmVJQ2ZJenU4Wk8tVEVUcHlyamJpSExvNWtXLVhlT0pIcjhUajNoNU9Uck9VbWRLTFJUR0JmYlVUbVFOeUpsVUt3cGluVWp5Y0RqSEF3YWY2RVhVYnI5Z0hMa0VKaFVueGF5cHVOcXBn0gFWQVVfeXFMT0huNlQtYUdNajJoYnB6VHhDd3hHV1BGVndha2F6VTNubm1kNW9CdDY0T0ZSbWtzYzBUR09YLUMtZ2lGbTZ0M3VQbV82UmJ0V2ZlcURzYmc?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.567,
+        "event_type": "regulatory_action",
+        "direction": "bearish",
+        "action": "skip",
+        "reason": "bearish event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "HBAN",
+        "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.565,
+        "event_type": "dividend",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
+      },
+      {
+        "symbol": "COR",
+        "headline": "Cencora data breach settlement checks arriving: What recipients should know",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaW9vSjAwalhjeVg3TVZxM05WZGhCNFJVU1NjRnQ5SHI3alFiam1oY3plODR0WEpFYmtfUEdTUkJOS3ptd2l1V2RXdXQ3Yjk5QTFNVWlSUzBWT3gxZnZJc1MxOEpwUm56YUJtRXNIWGtpVVFIZUpnbExxang0aFdOUkp3WUN1em5meEZEcVF6eGJZaEU4eWdXUnhXTFNpSVZ5Z1paVFd6RWJ4a1E?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.516,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "WM",
+        "headline": "Geocycle to acquire Polish waste management company Feniks",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
+        "source": "google-news-merger",
+        "confidence": 0.503,
+        "event_type": "merger",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 50% is below the 55% gate"
+      },
+      {
+        "symbol": "VTR",
+        "headline": "Ventas (VTR) Declares Quarterly Dividend of $0.52 Per Common Share",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTd4b1FtWXFHNHhKclN5dEJjTVRrSThlZ09wN1FLbzI5OEVMTUFDaWFCMUZ4a1l3SE10bk14SjE3SU5JS05uYUVlQ0lpQzhlYVowWG5oeFFXbTQ5dUpIWjJ3UmFFVEtjMVFER2tDWjVwS3h3V05MMkd6cktacTZ1QlNIcU5jTHZwUXVHa2RndXZWQ0pGMjk4VWVINXRuOXl2d0F5c1ZreXBjV21weFZBcURVaHJYTUNOZmN1U2hZX1FzY3M?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.471,
+        "event_type": "dividend",
+        "direction": "bullish",
+        "action": "skip",
+        "reason": "confidence 47% is below the 55% gate"
+      },
+      {
+        "symbol": "EFX",
+        "headline": "What is the Equifax credit score settlement? Here's who qualifies and how to file by Dec. 28",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUgzMXFydXByVFc3bUxIVWhBR1R6SFhEbUhtVl9NQ3gwYVZkZHkxVmVsY0s2QklHbUtEdUk1NFRQNUFhVGlzVm1YdUNfWXhUdXE2SW5pd2dVOUtOSXhaVTBnSXFPNGdLLTBSUlZnSURIbldPY01YTURnSGcyZWU1SGJIaFplYlp5eTNvdzNMNnFHYWQ3OFlicw?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.413,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
+      },
+      {
+        "symbol": "AMZN",
+        "headline": "Amazon's $309.5 million return settlement: Shoppers get more time to claim their money",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDdXUHR4bFFVVHZSU2lGNEhucmY5clBJb3huV0pKY0x6TnJnc0lldUdwM0hmQ25fajZiYm5OZ2RlWkJZM2M3a21SVndUdFBuQV9BSzNjamRQMjNVLUtkQms1eWdUdzR2YXNQRk1xbWlqTVNNQlB0Z0FLRDBZUURQWnd3dTlJX3AxNmY0a0x4a2d5Wmw0UjE1VzBvRGY0aEt3YVBWaTZBTVNDbVFrZ1ZHUU5YQVhHOUdhcEtvQ2EtVE1nbld5Q0xKSnBNZw?oc=5",
+        "source": "google-news-legal",
+        "confidence": 0.413,
+        "event_type": "legal",
+        "direction": "neutral",
+        "action": "skip",
+        "reason": "neutral event, the pilot only takes long positions on positive news"
       },
       {
         "symbol": "CMI",
         "headline": "Cummins board approves $3B share repurchase program By Investing.com",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFIyTUxWZ2QyemxPQ3FtaDZYZ3dlTTJOeEtIN1dUcE9ERHpGTzFudUFXMVY5UlFQQWIyYURyaXhyVGJPbDhXV1BRZUZkUjlsTnprVTZRME9IVGo1cWNlbURaRTRoV0x1bmlwbXZPdEJDaV8wOEpMM3p2dFBMRHM0bUJtXzJmMmd6UzFUVC1RSmFMNE1fX2RlUmRRVXBtbU5aQzAxNjdjei13NzlyclhZRQ?oc=5",
         "source": "google-news-capital-return",
-        "confidence": 0.522,
+        "confidence": 0.281,
         "event_type": "buyback",
         "direction": "bullish",
         "action": "skip",
-        "reason": "confidence 52% is below the 55% gate"
-      },
-      {
-        "symbol": "HAL",
-        "headline": "Halliburton Fourth Quarter 2026 Earnings Conference Call",
-        "url": "http://www.businesswire.com/news/home/20261214436098/en/Halliburton-Fourth-Quarter-2026-Earnings-Conference-Call/?feedref=JjAwJuNHiystnCoBq_hl-SPFJfID-pbHRL5rJiXBiVXA5iVZRovl-KiT8JIL-Zuae3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_OvEIYE_LbbQPYbHnujfSSg==",
-        "source": "businesswire",
-        "confidence": 0.489,
-        "event_type": "earnings_surprise",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "ZBRA",
-        "headline": "Zebra Technologies Q2 Results: Adj. EPS $6.35 Beats Estimates",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRTVTb05BZlg4T0JlY1JNX253dmVxM2xfeWwzMVR0ZVV2X05KLVQzWjNwa05zR0J5aTJReTJrWmpWNVV4QmFDRjFjUTZVdzdMeHNRcjdjZktqaU5aaXJXd0RnNWlNVHZpU2Z3UzNUOVBXMVFuZmhaM2EtaU5IaWVXUnVBMUpzcXotMXpmZzJYSVVYbDRZUjAzSHVnT3M4a25wTGFSbEhvam1aTGFTay1ZMnpyNEx2Zw?oc=5",
-        "source": "google-news-earnings",
-        "confidence": 0.479,
-        "event_type": "earnings_surprise",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 48% is below the 55% gate"
-      },
-      {
-        "symbol": "T",
-        "headline": "AT&T Declares Quarterly Dividend on Common Stock, Payable on February 1, 2027",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVdEN2hfUnVaWmR5UE14aC05ZmRkSmRjMGNUZllyakVaeEd5b2Y5akU0SHByLWZsOUdSeG1xLWRwdkVUQnU2ZHBqaTFLaGVrb1lTUUhtd2pqMjY2cUxNY29xbGJIZXk5VFhQSTBDRGk2cHZndUd6MjY4MW1VUFNObGZrQ3hhLTVrZDRKQVVtYmN5TVc1X0ZVN3owbTFXdTJfa0FwY3hPV3NUbnhodGl2RTBIc190bHRod2ttbTZTOWcyVGRlTXNj?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.377,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 38% is below the 55% gate"
-      },
-      {
-        "symbol": "PKG",
-        "headline": "Packaging Corporation of America Declares Quarterly Dividend",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjAybWw2VEFkSjhfUE1rbU0wVjM5bWp5NTQ3dWZ4MnhrT3hVNTByLUdJY0M0V0piUEtCblFnRTdqd3h4Vy1jOTBSVEFvamE0cjV2c21RWC1fZl9zT1BTY0lOemoyZkFNTUU0TG9VTnhWUjZUZl8ycXl0SEpmYVRlVkxQd0lTaUctQ1NTS01TanNuZXh0VHhGd09zNGFCQUZCRTVsd3pR?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.377,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 38% is below the 55% gate"
-      },
-      {
-        "symbol": "COST",
-        "headline": "Costco Q1 2027: $13.3B Dividend, $30 Special",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVEJzQnhYWEVRWkRKQlRrNlVGaGVrWnlnLTZBazJ3eEI0WmROelB2TlF2U2ZtZFlERTRCd2pZV3JKeU9ja0drbGJCS0pVS29Oa29mRXZxd2doS0VQZ0NhSXE3U1Rmd0hXUmFHZkpvdFBwTmRQSUJxU2xxd2c0cmEzUFdybjBNc2ktcF93NmFNZm1rZw?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.377,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 38% is below the 55% gate"
-      },
-      {
-        "symbol": "ABBV",
-        "headline": "AbbVie announces Period 1 of Phase 3 Step-Up HS study met primary endpoint",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmJiOGVUUHhUdU9UbGxGNmNpV21jazlVdGd0UVl2enc3VnpzN2l6djJwanRBaHROOThFWVZidlVXcDg2ai0tWm1tdml1UUxKakZvNmw5LWFpSUpGdDg0T2p4OGNlQkNwZzkycE1QYmxwVk5PS0QtNWZ0T3B0dUpHOTg2WWVJQVlWalFULU1sdzNJTTdGaEZUbkMzU05QOFZVakNEQlBjeXpUZzdIdlhLMHcybmZadkVUMjJ2YmdMdE9OQQ?oc=5",
-        "source": "google-news-fda",
-        "confidence": 0.331,
-        "event_type": "fda_approval",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 33% is below the 55% gate"
+        "reason": "confidence 28% is below the 55% gate"
       }
     ]
   },
