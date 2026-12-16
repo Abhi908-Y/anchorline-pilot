@@ -62,7 +62,8 @@
         "published_at": null,
         "text": "MIS-ATTRIBUTED. Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
         "attribution": "mis-attributed",
-        "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted."
+        "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted.",
+        "misattributed": true
       },
       "pnl": null,
       "pnl_pct": null,
