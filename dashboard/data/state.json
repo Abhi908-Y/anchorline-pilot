@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:11:31.297Z",
+  "generated_at": "2026-12-16T07:26:18.872Z",
   "mode": "live",
   "session": "2026-12-16",
   "clock": {
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99911.37,
+    "equity": 99943.36,
     "cash": 71552.73,
-    "cash_pct": 0.7162,
-    "invested": 28358.64,
-    "total_pnl": -88.63,
-    "return_pct": -0.00089,
-    "day_pnl": 26.54,
+    "cash_pct": 0.7159,
+    "invested": 28390.63,
+    "total_pnl": -56.64,
+    "return_pct": -0.00057,
+    "day_pnl": 58.53,
     "open_positions": 3,
     "positions": [
       {
@@ -30,11 +30,11 @@
         "sector": "technology",
         "qty": "28",
         "entry_price": 331.1336,
-        "current_price": 328.73,
-        "value": 9204.44,
+        "current_price": 328.8,
+        "value": 9206.4,
         "pct_of_equity": 0.0921,
-        "unrealized_pl": -67.3,
-        "pnl_pct": -0.0073,
+        "unrealized_pl": -65.34,
+        "pnl_pct": -0.007,
         "stop_price": 311.2656,
         "target_price": 364.2469,
         "entry_session": null,
@@ -51,11 +51,11 @@
         "sector": "technology",
         "qty": "91",
         "entry_price": 105.84,
-        "current_price": 109.57,
-        "value": 9970.87,
-        "pct_of_equity": 0.0998,
-        "unrealized_pl": 339.43,
-        "pnl_pct": 0.0352,
+        "current_price": 109.9,
+        "value": 10000.9,
+        "pct_of_equity": 0.1001,
+        "unrealized_pl": 369.46,
+        "pnl_pct": 0.0384,
         "stop_price": 99.4896,
         "target_price": 116.424,
         "entry_session": null,
@@ -102,7 +102,7 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99911.37,
+      "equity": 99943.36,
       "cash": 71552.73
     }
   ],
@@ -121,9 +121,9 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99911.37,
-      "pnl": 26.54,
-      "return_pct": 0.00027
+      "equity": 99943.36,
+      "pnl": 58.53,
+      "return_pct": 0.00059
     }
   ],
   "stats": {
@@ -609,7 +609,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "24 cycles"
+        "note": "25 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -624,7 +624,7 @@
     ]
   },
   "usage": {
-    "cycles": 24,
+    "cycles": 25,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
@@ -700,7 +700,7 @@
     "share_pct": 0.071429
   },
   "today": {
-    "events_scanned": 17,
+    "events_scanned": 0,
     "decisions": [
       {
         "symbol": "MDT",
