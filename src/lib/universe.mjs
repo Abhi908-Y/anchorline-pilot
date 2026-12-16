@@ -41,7 +41,7 @@ for (const [ticker, name, sector] of UNIVERSE) {
   if (clean.length < 4 || GENERIC.has(clean.toLowerCase())) clean = plain
   const add = (alias) => {
     if (alias && alias.length >= 4 && !NAME_ALIASES.some((a) => a.alias === alias.toLowerCase())) {
-      NAME_ALIASES.push({ ticker, sector, alias: alias.toLowerCase() })
+      NAME_ALIASES.push({ ticker, sector, alias: alias.toLowerCase(), name })
     }
   }
   add(clean)
@@ -64,6 +64,27 @@ export function inUniverse(ticker) {
   return BY_TICKER.has(ticker)
 }
 
+// A company is named, not described. "waste management company Feniks" is a phrase about an industry,
+// not Waste Management Inc., so a name only counts when it is written as a proper noun and is not
+// followed by a descriptor that introduces someone else ("Waste Management Company Feniks").
+const DESCRIPTORS = new Set(['company', 'companies', 'firm', 'firms', 'business', 'businesses', 'industry', 'sector', 'operator', 'operators', 'provider', 'providers'])
+
+/** Index of the first real mention of this company in the text, or -1. `lower` must be the same length as `text`. */
+function findMention(text, lower, { alias, name }) {
+  for (let idx = lower.indexOf(alias); idx !== -1; idx = lower.indexOf(alias, idx + 1)) {
+    const before = idx === 0 ? ' ' : lower[idx - 1]
+    const after = lower[idx + alias.length] || ' '
+    if (/[a-z0-9]/.test(before) || /[a-z0-9]/.test(after)) continue
+    if (!/[A-Z0-9]/.test(text[idx])) continue
+    const next = /^\s+([A-Za-z]+)\s+(\S)/.exec(text.slice(idx + alias.length))
+    if (next && DESCRIPTORS.has(next[1].toLowerCase()) && /[A-Z0-9]/.test(next[2]) && !name.toLowerCase().includes(next[1].toLowerCase())) continue
+    return idx
+  }
+  return -1
+}
+
+const maskExchange = (text) => text.toLowerCase().replace(/\b(nasdaq|nyse|amex|nyse american|otc)\s*:/g, (m) => ' '.repeat(m.length))
+
 const TICKER_RE = /\b(?:NASDAQ|NYSE|NYSE American|AMEX)\s*:\s*([A-Z]{1,5})\b|\$([A-Z]{1,5})\b|\(([A-Z]{1,5})\)/g
 
 /**
@@ -77,15 +98,9 @@ export function findSymbols(text = '', limit = 3) {
     if (t && BY_TICKER.has(t)) hits.set(t, (hits.get(t) || 0) + 3)
   }
   // "(NASDAQ: STI)" is an exchange marker, not the company Nasdaq Inc.
-  const lower = text.toLowerCase().replace(/\b(nasdaq|nyse|amex|nyse american|otc)\s*:/g, ' ')
-  for (const { ticker, alias } of NAME_ALIASES) {
-    const idx = lower.indexOf(alias)
-    if (idx === -1) continue
-    const before = idx === 0 ? ' ' : lower[idx - 1]
-    const after = lower[idx + alias.length] || ' '
-    if (!/[a-z0-9]/.test(before) && !/[a-z0-9]/.test(after)) {
-      hits.set(ticker, (hits.get(ticker) || 0) + 2)
-    }
+  const lower = maskExchange(text)
+  for (const a of NAME_ALIASES) {
+    if (findMention(text, lower, a) !== -1) hits.set(a.ticker, (hits.get(a.ticker) || 0) + 2)
   }
   return [...hits.entries()].sort((a, b) => b[1] - a[1]).slice(0, limit).map(([t]) => t)
 }
@@ -105,14 +120,10 @@ export function findSubject(text = '') {
     if (!raw) continue
     candidates.push({ ticker: raw, index: m.index, explicit: true, inUniverse: BY_TICKER.has(raw) })
   }
-  const lower = text.toLowerCase().replace(/\b(nasdaq|nyse|amex|nyse american|otc)\s*:/g, ' ')
-  for (const { ticker, alias } of NAME_ALIASES) {
-    const idx = lower.indexOf(alias)
-    if (idx === -1) continue
-    const before = idx === 0 ? ' ' : lower[idx - 1]
-    const after = lower[idx + alias.length] || ' '
-    if (/[a-z0-9]/.test(before) || /[a-z0-9]/.test(after)) continue
-    candidates.push({ ticker, index: idx, explicit: false, inUniverse: true })
+  const lower = maskExchange(text)
+  for (const a of NAME_ALIASES) {
+    const idx = findMention(text, lower, a)
+    if (idx !== -1) candidates.push({ ticker: a.ticker, index: idx, explicit: false, inUniverse: true })
   }
   if (!candidates.length) return null
   candidates.sort((a, b) => a.index - b.index || (b.explicit ? 1 : 0) - (a.explicit ? 1 : 0))

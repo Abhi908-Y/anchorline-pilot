@@ -559,6 +559,8 @@ function renderTrades(s) {
           <div class="why" style="max-width:none">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.headline)}</a>` : esc(r.headline || "")}</div>
           <div class="small" style="margin-top:6px">${esc(r.event_label || "")} · confidence ${r.confidence != null ? (r.confidence * 100).toFixed(0) + "%" : "—"} · source: ${esc(r.source_name || r.source || "")}</div>
           ${r.text ? `<div class="small" style="margin-top:6px">${esc(r.text)}</div>` : ""}
+          ${r.attribution === "mis-attributed" ? `<div class="small" style="margin-top:8px;color:var(--neg,#e5736a)"><b>Correction:</b> ${esc(r.correction || "This reason names a different company.")}</div>` : ""}
+          ${r.caveat ? `<div class="small" style="margin-top:8px"><b style="color:var(--ink-2)">Caveat:</b> ${esc(r.caveat)}</div>` : ""}
           ${t.status === "closed" && t.exit?.reason ? `<div class="small" style="margin-top:8px"><b style="color:var(--ink-2)">Exit:</b> ${esc(t.exit.reason)}</div>` : ""}
         </div>
         <div>${plan}</div>

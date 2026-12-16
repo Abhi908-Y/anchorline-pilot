@@ -59,3 +59,11 @@ test('classifier needs the event in the headline', () => {
   assert.equal(classify({ title: 'Apple beats estimates', summary: '' })?.event_type, 'earnings_surprise')
   assert.equal(classify({ title: 'Apple announces new phone', summary: 'the company also said it would raise guidance' }), null)
 })
+
+test('a phrase about an industry never resolves to a company (WM, 15 Dec)', () => {
+  assert.equal(findSubject('Geocycle to acquire Polish waste management company Feniks'), null)
+  assert.equal(findSubject('Geocycle To Acquire Polish Waste Management Company Feniks'), null)
+  assert.equal(findSubject('Waste Management, Inc. to acquire regional hauler for $1.2 billion')?.ticker, 'WM')
+  assert.equal(findSubject('Waste Management Reports Record Quarterly Profit')?.ticker, 'WM')
+  assert.equal(findSubject('The Coca-Cola Company Reports Record Profit')?.ticker, 'KO')
+})

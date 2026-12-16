@@ -10,6 +10,14 @@ function fmtDate(session) {
  * done, why, what happened to earlier trades, and what it cost to run. On a
  * quiet day it says that too, and why nothing met the bar.
  */
+/** A weak or wrong reason is said plainly, never presented as a strong one. */
+function reasonNotes(t) {
+  const out = []
+  if (t.reason?.attribution === 'mis-attributed') out.push(`   CORRECTION: ${t.reason.correction}`)
+  if (t.reason?.caveat) out.push(`   Caveat: ${t.reason.caveat}`)
+  return out
+}
+
 export function composeReport(state, { session, dryRun = false } = {}) {
   const p = state.portfolio
   const closedToday = state.trades.filter((t) => t.status === 'closed' && t.exit?.session === session)
@@ -54,6 +62,7 @@ export function composeReport(state, { session, dryRun = false } = {}) {
     openedToday.forEach((t, i) => {
       lines.push(`${i + 1}. ${t.symbol} (${t.name}): ${t.qty} shares at ${money(t.entry.price)} = ${money(t.qty * t.entry.price)} (${pct((t.qty * t.entry.price) / p.equity)} of equity)`)
       lines.push(`   Why: ${t.reason.text}`)
+      lines.push(...reasonNotes(t))
       lines.push(`   Order: ${t.entry.order_id ? `Alpaca paper order ${t.entry.order_id}` : 'recorded'}, queued for the 9:30 am ET open.`)
       lines.push(`   Source: ${t.reason.url}`)
     })
@@ -65,6 +74,7 @@ export function composeReport(state, { session, dryRun = false } = {}) {
     closedToday.forEach((t, i) => {
       lines.push(`${i + 1}. ${t.symbol}: ${t.qty} shares ${money(t.entry.price)} -> ${money(t.exit.price)} = ${t.pnl >= 0 ? '+' : ''}${money(t.pnl)} (${t.pnl_pct >= 0 ? '+' : ''}${pct(t.pnl_pct)}) after ${t.hold_days ?? '?'} day(s). Exit: ${t.exit.reason}`)
       lines.push(`   Original reason: "${t.reason.headline}" (${t.reason.source_name})`)
+      lines.push(...reasonNotes(t))
     })
     lines.push('')
   }
@@ -73,11 +83,13 @@ export function composeReport(state, { session, dryRun = false } = {}) {
     lines.push('Still open')
     for (const t of openTrades) {
       const pos = p.positions.find((x) => x.symbol === t.symbol)
+      const note = reasonNotes(t)
       if (!pos) {
         lines.push(`- ${t.symbol}: order queued for the open, entry recorded at ${money(t.entry.price)}. The holding clock starts on the session it fills, and the pilot exits on the following session at the latest.`)
       } else {
         lines.push(`- ${t.symbol}: ${pos.pnl_pct >= 0 ? '+' : ''}${pct(pos.pnl_pct)} since entry, session ${pos.held_trading_days ?? '?'} of ${state.conditions.max_hold_trading_days}, exit by ${pos.exit_due_session || 'next session'}.`)
       }
+      lines.push(...note.map((l) => l.replace(/^   /, '  ')))
     }
     lines.push('')
   }

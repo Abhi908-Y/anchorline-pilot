@@ -130,15 +130,16 @@ export function mergerRole(title, ticker) {
   const lower = title.toLowerCase()
   const verb = lower.search(/\b(to acquire|acquires?|acquired|agrees to acquire|merger with|buyout of|takeover of)\b/)
   if (verb === -1) return null
-  const after = lower.slice(verb)
-  const before = lower.slice(0, verb)
+  // original case: a company only counts when it is written as a name (see findMention)
+  const after = title.slice(verb)
+  const before = title.slice(0, verb)
   const inBefore = findSubject(before)?.ticker === ticker
   const inAfter = findSubject(after)?.ticker === ticker
   if (inBefore && !inAfter) return 'acquirer'
   if (inAfter && !inBefore) {
     // Buying a company's jets, or one of its business units, is not a takeover of
     // the company: the seller is not "the target" and the premium story is absent.
-    const head = after.slice(0, 90)
+    const head = lower.slice(verb, verb + 90)
     if (PART_OF_COMPANY.test(head) || ASSET.test(head)) return null
     return 'target'
   }

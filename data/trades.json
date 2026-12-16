@@ -26,7 +26,8 @@
         "direction": "bullish",
         "confidence": 0.655,
         "published_at": null,
-        "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+        "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
+        "caveat": "Weak catalyst: a long-term power supply agreement with EnBW in which Apple is the buyer (offtaker). Apple is the subject of the deal, but it is a supply contract, not an event that moves Apple's business."
       },
       "pnl": null,
       "pnl_pct": null,
@@ -59,7 +60,9 @@
         "direction": "bullish",
         "confidence": 0.751,
         "published_at": null,
-        "text": "Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+        "text": "MIS-ATTRIBUTED. Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
+        "attribution": "mis-attributed",
+        "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted."
       },
       "pnl": null,
       "pnl_pct": null,
@@ -301,5 +304,5 @@
       "excess_pct": -0.02944
     }
   ],
-  "updated_at": "2026-12-16T08:57:50.939Z"
+  "updated_at": "2026-12-16T08:59:46.078Z"
 }
