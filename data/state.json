@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:57:50.982Z",
+  "generated_at": "2026-12-16T09:31:23.502Z",
   "mode": "live",
   "session": "2026-12-16",
   "clock": {
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99954.03,
+    "equity": 99952.74,
     "cash": 71551.75,
-    "cash_pct": 0.7158,
-    "invested": 28402.28,
-    "total_pnl": -45.97,
-    "return_pct": -0.00046,
-    "day_pnl": 69.2,
+    "cash_pct": 0.7159,
+    "invested": 28400.99,
+    "total_pnl": -47.26,
+    "return_pct": -0.00047,
+    "day_pnl": 67.91,
     "open_positions": 3,
     "positions": [
       {
@@ -30,11 +30,11 @@
         "sector": "technology",
         "qty": "28",
         "entry_price": 331.1336,
-        "current_price": 328.88,
-        "value": 9208.64,
-        "pct_of_equity": 0.0921,
-        "unrealized_pl": -63.1,
-        "pnl_pct": -0.0068,
+        "current_price": 329.495,
+        "value": 9225.86,
+        "pct_of_equity": 0.0923,
+        "unrealized_pl": -45.88,
+        "pnl_pct": -0.0049,
         "stop_price": 311.2656,
         "target_price": 364.2469,
         "entry_session": "2026-12-15",
@@ -52,11 +52,11 @@
         "sector": "technology",
         "qty": "91",
         "entry_price": 105.84,
-        "current_price": 110.0034,
-        "value": 10010.31,
-        "pct_of_equity": 0.1001,
-        "unrealized_pl": 378.87,
-        "pnl_pct": 0.0393,
+        "current_price": 109.8,
+        "value": 9991.8,
+        "pct_of_equity": 0.1,
+        "unrealized_pl": 360.36,
+        "pnl_pct": 0.0374,
         "stop_price": 99.4896,
         "target_price": 116.424,
         "entry_session": "2026-12-15",
@@ -93,7 +93,7 @@
         "sizing": null,
         "reason_headline": "Geocycle to acquire Polish waste management company Feniks",
         "reason_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
-        "reason_text": "Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+        "reason_text": "MIS-ATTRIBUTED. Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       }
     ]
   },
@@ -110,7 +110,7 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99954.03,
+      "equity": 99952.74,
       "cash": 71551.75
     }
   ],
@@ -129,9 +129,9 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99954.03,
-      "pnl": 69.2,
-      "return_pct": 0.00069
+      "equity": 99952.74,
+      "pnl": 67.91,
+      "return_pct": 0.00068
     }
   ],
   "benchmark_curve": [
@@ -159,7 +159,7 @@
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
     "benchmark_return_pct": -0.02386,
-    "excess_return_pct": 0.0234
+    "excess_return_pct": 0.02339
   },
   "trades": [
     {
@@ -188,7 +188,8 @@
         "direction": "bullish",
         "confidence": 0.655,
         "published_at": null,
-        "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+        "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
+        "caveat": "Weak catalyst: a long-term power supply agreement with EnBW in which Apple is the buyer (offtaker). Apple is the subject of the deal, but it is a supply contract, not an event that moves Apple's business."
       },
       "pnl": null,
       "pnl_pct": null,
@@ -221,7 +222,9 @@
         "direction": "bullish",
         "confidence": 0.751,
         "published_at": null,
-        "text": "Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
+        "text": "MIS-ATTRIBUTED. Google News: M&A reported: \"Geocycle to acquire Polish waste management company Feniks\" Event type: Merger or acquisition (bullish), confidence 75.1%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
+        "attribution": "mis-attributed",
+        "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted."
       },
       "pnl": null,
       "pnl_pct": null,
@@ -734,7 +737,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "27 cycles"
+        "note": "28 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -749,7 +752,7 @@
     ]
   },
   "usage": {
-    "cycles": 27,
+    "cycles": 28,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
