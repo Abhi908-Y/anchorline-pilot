@@ -1,0 +1,49 @@
+{
+  "sources": {
+    "google-news-merger": {
+      "name": "Google News: M&A",
+      "weight": 0.891,
+      "ewma": -0.242,
+      "trades": 2,
+      "wins": 1,
+      "pnl_sum": -0.02196,
+      "excess_sum": -0.02196,
+      "last_trade": "tr-e9aa8be9bf11f919",
+      "updated_at": "2026-12-16T06:55:23.156Z"
+    },
+    "google-news-fda": {
+      "name": "Google News: FDA and drug approvals",
+      "weight": 1.019,
+      "ewma": 0.0424,
+      "trades": 1,
+      "wins": 1,
+      "pnl_sum": 0.00424,
+      "excess_sum": 0.00424,
+      "last_trade": "tr-5e29d87aa951ed8d",
+      "updated_at": "2026-12-16T06:55:23.148Z"
+    },
+    "google-news-capital-return": {
+      "name": "Google News: buybacks and dividends",
+      "weight": 1.005,
+      "ewma": 0.0119,
+      "trades": 1,
+      "wins": 1,
+      "pnl_sum": 0.00119,
+      "excess_sum": 0.00119,
+      "last_trade": "tr-df253c25f7cdec53",
+      "updated_at": "2026-12-16T06:55:23.151Z"
+    },
+    "google-news-earnings": {
+      "name": "Google News: earnings",
+      "weight": 0.972,
+      "ewma": -0.0631,
+      "trades": 1,
+      "wins": 0,
+      "pnl_sum": -0.00631,
+      "excess_sum": -0.00631,
+      "last_trade": "tr-00755b492367e2a9",
+      "updated_at": "2026-12-16T06:55:23.153Z"
+    }
+  },
+  "updated_at": "2026-12-16T06:55:23.156Z"
+}

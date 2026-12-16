@@ -15,11 +15,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:15.508Z",
-        "price": 150.8525,
+        "at": "2026-12-15T14:33:40Z",
+        "price": 151.9815,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "92fea6269a95d555",
@@ -34,10 +34,10 @@
         "published_at": "2026-12-14T12:26:30.000Z",
         "text": "Google News: M&A reported: \"Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:26:30.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 66.61,
+      "pnl_pct": 0.00748,
+      "hold_days": 1,
+      "excess_pct": 0.00748
     },
     {
       "id": "tr-5e29d87aa951ed8d",
@@ -54,11 +54,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:16.612Z",
-        "price": 44.7207,
+        "at": "2026-12-15T14:35:14Z",
+        "price": 44.9103,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "b3f137bdb8d3efa0",
@@ -73,10 +73,10 @@
         "published_at": "2026-12-14T05:21:00.000Z",
         "text": "Google News: FDA and drug approvals reported: \"S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ\" Event type: FDA or regulatory approval (bullish), confidence 63%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T05:21:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 40.95,
+      "pnl_pct": 0.00424,
+      "hold_days": 1,
+      "excess_pct": 0.00424
     },
     {
       "id": "tr-df253c25f7cdec53",
@@ -93,11 +93,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:17.589Z",
-        "price": 306.1103,
+        "at": "2026-12-15T14:34:53Z",
+        "price": 306.4755,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "a18db3af45b64c43",
@@ -112,10 +112,10 @@
         "published_at": "2026-12-14T11:00:00.000Z",
         "text": "Google News: buybacks and dividends reported: \"Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion\" Event type: Buyback or capital return (bullish), confidence 69%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T11:00:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 11.32,
+      "pnl_pct": 0.00119,
+      "hold_days": 1,
+      "excess_pct": 0.00119
     },
     {
       "id": "tr-00755b492367e2a9",
@@ -132,11 +132,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:18.497Z",
-        "price": 1043.2,
+        "at": "2026-12-15T14:30:17Z",
+        "price": 1036.62,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "bc0b945b9d028e00",
@@ -151,10 +151,10 @@
         "published_at": "2026-12-14T07:19:42.000Z",
         "text": "Google News: earnings reported: \"Costco profit beats estimates with a tariff-refund boost, Bloomberg reports\" Event type: Earnings result (bullish), confidence 72%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T07:19:42.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": -59.22,
+      "pnl_pct": -0.00631,
+      "hold_days": 1,
+      "excess_pct": -0.00631
     },
     {
       "id": "tr-e9aa8be9bf11f919",
@@ -171,11 +171,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:19.999Z",
-        "price": 46.05,
+        "at": "2026-12-15T14:36:00Z",
+        "price": 44.6942,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "df384dcf13d2403f",
@@ -190,11 +190,11 @@
         "published_at": "2026-12-14T12:00:00.000Z",
         "text": "Google News: M&A reported: \"Expro to acquire Baker Hughes’ subsea and flexibles businesses\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:00:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": -276.59,
+      "pnl_pct": -0.02944,
+      "hold_days": 1,
+      "excess_pct": -0.02944
     }
   ],
-  "updated_at": "2026-12-15T15:00:19.999Z"
+  "updated_at": "2026-12-16T06:55:23.159Z"
 }
