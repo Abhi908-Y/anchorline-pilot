@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:56:26.736Z",
+  "generated_at": "2026-12-16T22:43:00.976Z",
   "mode": "live",
   "session": "2026-12-16",
   "clock": {
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 100092.28,
+    "equity": 100109.18,
     "cash": 71111.65,
-    "cash_pct": 0.7105,
-    "invested": 28980.63,
-    "total_pnl": 92.28,
-    "return_pct": 0.00092,
-    "day_pnl": 207.45,
+    "cash_pct": 0.7103,
+    "invested": 28997.53,
+    "total_pnl": 109.18,
+    "return_pct": 0.00109,
+    "day_pnl": 224.35,
     "open_positions": 3,
     "positions": [
       {
@@ -52,11 +52,11 @@
         "sector": "industrials",
         "qty": "13",
         "entry_price": 746.2,
-        "current_price": 768,
-        "value": 9984,
-        "pct_of_equity": 0.0997,
-        "unrealized_pl": 283.4,
-        "pnl_pct": 0.0292,
+        "current_price": 769.3,
+        "value": 10000.9,
+        "pct_of_equity": 0.0999,
+        "unrealized_pl": 300.3,
+        "pnl_pct": 0.031,
         "stop_price": 701.428,
         "target_price": 820.82,
         "entry_session": null,
@@ -105,7 +105,7 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 100092.28,
+      "equity": 100109.18,
       "cash": 71111.65
     }
   ],
@@ -124,9 +124,9 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 100092.28,
-      "pnl": 207.45,
-      "return_pct": 0.00208
+      "equity": 100109.18,
+      "pnl": 224.35,
+      "return_pct": 0.00225
     }
   ],
   "benchmark_curve": [
@@ -158,7 +158,7 @@
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
     "benchmark_return_pct": -0.0131,
-    "excess_return_pct": 0.01402
+    "excess_return_pct": 0.01419
   },
   "trades": [
     {
@@ -758,7 +758,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "29 cycles"
+        "note": "30 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -773,7 +773,7 @@
     ]
   },
   "usage": {
-    "cycles": 29,
+    "cycles": 30,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
