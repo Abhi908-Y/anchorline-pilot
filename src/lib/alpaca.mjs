@@ -24,6 +24,11 @@ export class Alpaca {
     }
   }
 
+  // Instinct's agent owns the account until the close on 18 Dec: this repo reads it and never trades it.
+  assertCanOrder() {
+    if (process.env.ANCHORLINE_ALLOW_ORDERS !== '1') throw new Error('order placement is switched off in this repo (the account is traded by Instinct); set ANCHORLINE_ALLOW_ORDERS=1 to override')
+  }
+
   headers() {
     if (!this.ready) throw new Error('Alpaca keys are not set (ALPACA_API_KEY_ID / ALPACA_API_SECRET_KEY)')
     return { 'APCA-API-KEY-ID': this.keyId, 'APCA-API-SECRET-KEY': this.secret, accept: 'application/json' }
@@ -65,6 +70,7 @@ export class Alpaca {
 
   async submitOrder({ symbol, qty, side, type = 'market', timeInForce = 'day', clientOrderId, limitPrice }) {
     this.assertPaper()
+    this.assertCanOrder()
     const body = {
       symbol,
       qty: String(qty),
@@ -81,6 +87,7 @@ export class Alpaca {
 
   async closePosition(symbol, { qty, clientOrderId } = {}) {
     this.assertPaper()
+    this.assertCanOrder()
     const body = { qty: qty ? String(qty) : undefined, time_in_force: 'day', client_order_id: clientOrderId }
     return this.call(`/v2/positions/${encodeURIComponent(symbol)}`, { method: 'DELETE', body })
   }

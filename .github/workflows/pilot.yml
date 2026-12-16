@@ -1,17 +1,15 @@
 name: anchorline-pilot
 
-# The pilot runs itself. Nobody presses a button: these cron entries are the
-# only scheduler, and each step is idempotent, so a missed or duplicated run
-# cannot double-trade (positions are keyed by symbol and session).
+# Read-only: Instinct's agent trades the Alpaca account and sends the daily report until Friday's close.
+# These runs only reconcile the ledger, read the mailbox and refresh the dashboard. No order is placed
+# from this repo (src/lib/alpaca.mjs refuses unless ANCHORLINE_ALLOW_ORDERS=1, which is never set here).
 on:
   schedule:
-    - cron: '45 13 * * 1-5'   # 19:15 IST, before the US open: inbox, news, entries, report
-    - cron: '15 14 * * 1-5'   # 19:45 IST backup for the 19:15 run (GitHub cron can be late or skipped)
-    - cron: '45 14 * * 1-5'   # 20:15 IST second backup
-    - cron: '30 15 * * 1-5'   # intraday exits
-    - cron: '30 17 * * 1-5'   # intraday exits
-    - cron: '30 19 * * 1-5'   # intraday exits, 30 min before the close
-    - cron: '15 21 * * 1-5'   # after the close: final exits, reconcile, source learning
+    - cron: '45 13 * * 1-5'   # 19:15 IST: inbox, reconcile, refresh the dashboard
+    - cron: '30 15 * * 1-5'   # refresh
+    - cron: '30 17 * * 1-5'   # refresh
+    - cron: '30 19 * * 1-5'   # refresh
+    - cron: '15 21 * * 1-5'   # after the close: reconcile and refresh
   workflow_dispatch:
     inputs:
       mode:
@@ -54,7 +52,7 @@ jobs:
             echo "dry=${{ github.event.inputs.dry_run }}" >> $GITHUB_OUTPUT
           else
             case "${{ github.event.schedule }}" in
-              "45 13 * * 1-5"|"15 14 * * 1-5"|"45 14 * * 1-5") echo "mode=preopen" >> $GITHUB_OUTPUT ;;
+              "45 13 * * 1-5") echo "mode=preopen" >> $GITHUB_OUTPUT ;;
               "15 21 * * 1-5") echo "mode=close" >> $GITHUB_OUTPUT ;;
               *) echo "mode=intraday" >> $GITHUB_OUTPUT ;;
             esac
@@ -78,7 +76,6 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         run: |
           FLAGS="--mode=${{ steps.pick.outputs.mode }}"
-          if [ "${{ steps.pick.outputs.mode }}" = "preopen" ] || [ "${{ steps.pick.outputs.mode }}" = "all" ]; then FLAGS="$FLAGS --send-report"; fi
           if [ "${{ steps.pick.outputs.dry }}" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
           node src/cycle.mjs $FLAGS
 

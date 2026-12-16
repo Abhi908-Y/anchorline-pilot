@@ -429,9 +429,13 @@ async function main() {
     positions = withEntrySession(positions, ledger)
   }
 
+  // read-only unless this is a rehearsal: the live account is traded by Instinct, this repo only reports on it
+  const ordersAllowed = dry || process.env.ANCHORLINE_ALLOW_ORDERS === '1'
+  if (!ordersAllowed) log('cycle', 'read-only: no orders are placed from this repo (the account is traded by Instinct)')
+
   // exits first: freeing cash and honouring the 3-day rule matters more than a new idea
   let exits = []
-  if (['intraday', 'close', 'all', 'preopen'].includes(mode) && (broker.ready || dry)) {
+  if (ordersAllowed && ['intraday', 'close', 'all', 'preopen'].includes(mode) && (broker.ready || dry)) {
     exits = await runExits({ cfg, broker, positions, ledger, today, calendar: sessionDates })
     if (exits.length) {
       ledger = await loadLedger(paths.trades)
@@ -443,7 +447,7 @@ async function main() {
   // new positions
   let events = []
   let decisions = []
-  if (['preopen', 'all'].includes(mode)) {
+  if (ordersAllowed && ['preopen', 'all'].includes(mode)) {
     const news = await fetchAllNews(sources, { sinceHours: 26 })
     await bumpUsage({ news_items: news.items.length })
     events = buildEvents(news.items, { sources, weights, cfg })
