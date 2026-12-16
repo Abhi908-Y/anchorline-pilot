@@ -68,6 +68,12 @@ export class Alpaca {
     return out
   }
 
+  // read-only market data: daily bars for one symbol (used for the S&P 500 benchmark)
+  async bars(symbol, start, end) {
+    const res = await this.call(`/v2/stocks/${encodeURIComponent(symbol)}/bars?timeframe=1Day&start=${start}&end=${end}&adjustment=all&feed=iex&limit=30`, { data: true })
+    return res.bars || []
+  }
+
   async submitOrder({ symbol, qty, side, type = 'market', timeInForce = 'day', clientOrderId, limitPrice }) {
     this.assertPaper()
     this.assertCanOrder()

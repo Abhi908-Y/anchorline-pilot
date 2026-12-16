@@ -50,13 +50,25 @@ export function performanceStats(curve, startingEquity) {
  * secrets: no API keys, no account numbers, no email bodies beyond the
  * instruction lines that changed a condition.
  */
+// The S&P 500 as if the starting capital had been put in the index on the day before the pilot.
+export function benchmarkCurve(closes, baseline, startingEquity) {
+  if (!baseline || !closes?.length) return []
+  return closes.map((c) => ({ session: c.session, value: round(startingEquity * c.close / baseline, 2) }))
+}
+
 export async function buildState({
   mode, cfg, account, positions, ledger, weights, sources, conditionsLog,
-  cost, usage, emails, clock, calendar, today, events, decisions, activity, startingEquity = 100000,
+  cost, usage, emails, clock, calendar, today, events, decisions, activity, startingEquity = 100000, benchmark = null,
 }) {
   const curve = await appendCurve(mode, today, account.equity, account.cash)
   const perf = performanceStats(curve, startingEquity)
-  const s = { ...stats(ledger), max_drawdown_pct: perf.max_drawdown_pct, max_drawdown_from: perf.max_drawdown_from, max_drawdown_to: perf.max_drawdown_to }
+  const benchCurve = benchmark ? benchmarkCurve(benchmark.closes, benchmark.baseline, startingEquity) : []
+  const benchReturn = benchCurve.length ? round(benchCurve[benchCurve.length - 1].value / startingEquity - 1, 5) : null
+  const portfolioReturn = round((account.equity - startingEquity) / startingEquity, 5)
+  const s = {
+    ...stats(ledger), max_drawdown_pct: perf.max_drawdown_pct, max_drawdown_from: perf.max_drawdown_from, max_drawdown_to: perf.max_drawdown_to,
+    benchmark_return_pct: benchReturn, excess_return_pct: benchReturn == null ? null : round(portfolioReturn - benchReturn, 5),
+  }
   const prev = curve.filter((p) => p.session < today).slice(-1)[0]
   const dayPnl = prev ? round(account.equity - prev.equity, 2) : 0
   const sessions = calendar.map((c) => c.date)
@@ -113,6 +125,7 @@ export async function buildState({
     },
     equity_curve: curve,
     daily_returns: perf.daily_returns,
+    benchmark_curve: benchCurve,
     stats: s,
     trades: ledger.trades,
     sources: sources.map((src) => {

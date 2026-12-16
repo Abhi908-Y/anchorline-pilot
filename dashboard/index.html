@@ -159,7 +159,7 @@
         <div class="seg" id="metricSeg"><button data-metric="equity" aria-pressed="true">Equity</button><button data-metric="return" aria-pressed="false">Return %</button></div>
       </div>
       <div id="curve" style="margin-top:10px"></div>
-      <div class="legend"><span><i class="dot" style="background:var(--brand)"></i>end-of-session value</span><span><i class="dot" style="background:var(--muted)"></i>starting capital</span><span id="curveRange"></span></div>
+      <div class="legend"><span><i class="dot" style="background:var(--brand)"></i>end-of-session value</span><span><i class="dot" style="background:var(--muted)"></i>starting capital</span><span id="benchLegend" style="display:none"><i class="dot" style="background:#7aa7e6"></i>S&amp;P 500 (same start)</span><span id="curveRange"></span></div>
       <div class="kpis" id="kpis"></div>
     </section>
 
@@ -300,7 +300,7 @@ function statCard(k, v, s, klass = "") {
   return `<div class="card stat"><div class="k">${esc(k)}</div><div class="v ${klass}">${v}</div><div class="s">${s}</div></div>`;
 }
 
-function curveSVG(points, { width = 760, height = 210, color = "#4cc38a", baseline = null, fmt = (v) => fmtUSD(v, 0) } = {}) {
+function curveSVG(points, { width = 760, height = 210, color = "#4cc38a", baseline = null, fmt = (v) => fmtUSD(v, 0), second = null } = {}) {
   if (!points || points.length === 0) return `<div class="empty">No sessions recorded yet.</div>`;
   if (points.length === 1) {
     const v = points[0].value ?? points[0].equity;
@@ -308,7 +308,8 @@ function curveSVG(points, { width = 760, height = 210, color = "#4cc38a", baseli
       <div class="small">First session recorded (${day(points[0].session || points[0].date)}). The curve fills in as sessions complete.</div></div>`;
   }
   const vals = points.map((p) => p.value ?? p.equity);
-  const all = baseline == null ? vals : vals.concat(baseline);
+  const secondVals = second ? second.filter((v) => v != null) : [];
+  const all = (baseline == null ? vals : vals.concat(baseline)).concat(secondVals);
   let min = Math.min(...all), max = Math.max(...all);
   const span0 = max - min || Math.max(1, Math.abs(max) * 0.002);
   min -= span0 * 0.12; max += span0 * 0.12;
@@ -324,6 +325,7 @@ function curveSVG(points, { width = 760, height = 210, color = "#4cc38a", baseli
     return `<line x1="${padL}" x2="${width - padR}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" stroke="#2c2925" stroke-width="1"/><text class="axis" x="${width - padR}" y="${(y(v) - 3).toFixed(1)}" text-anchor="end">${fmt(v)}</text>`;
   }).join("");
   const base = baseline == null ? "" : `<line x1="${padL}" x2="${width - padR}" y1="${y(baseline).toFixed(1)}" y2="${y(baseline).toFixed(1)}" stroke="#8c867b" stroke-width="1.2" stroke-dasharray="5 5"/>`;
+  const secondLine = secondVals.length > 1 ? second.map((v, i) => (v == null ? null : [x(i), y(v)])).filter(Boolean).map((q, i) => `${i ? "L" : "M"}${q[0].toFixed(1)},${q[1].toFixed(1)}`).join(" ") : "";
   const label = (p) => p.label || day(p.session || p.date);
   return `<svg viewBox="0 0 ${width} ${height}" width="100%" height="${height}" role="img" aria-label="Portfolio value over time">
     <defs><linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1">
@@ -331,6 +333,7 @@ function curveSVG(points, { width = 760, height = 210, color = "#4cc38a", baseli
     </linearGradient></defs>
     ${grid}${base}
     <path d="${area}" fill="url(#${gid})"/>
+    ${secondLine ? `<path d="${secondLine}" fill="none" stroke="#7aa7e6" stroke-width="1.8" stroke-dasharray="6 4" stroke-linejoin="round"/>` : ""}
     <path d="${line}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
     ${points.map((p, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(p.value ?? p.equity).toFixed(1)}" r="3" fill="#1a1816" stroke="${color}" stroke-width="1.8"/>`).join("")}
     <text class="axis" x="${padL}" y="${height - 5}">${esc(label(points[0]))}</text>
@@ -355,10 +358,15 @@ const chartWidth = (id) => Math.max(320, Math.round(document.getElementById(id).
 function renderChart(s) {
   const p = s.portfolio, start = p.starting_equity;
   const pts = [{ label: "Start", value: p.starting_equity }].concat((s.equity_curve || []).map((c) => ({ session: c.session, value: c.equity })));
+  // S&P 500 aligned to the same points; no line when the data is missing
+  const bySession = Object.fromEntries((s.benchmark_curve || []).map((b) => [b.session, b.value]));
+  const bench = (s.benchmark_curve || []).length ? pts.map((x) => (x.label === "Start" ? start : bySession[x.session] ?? null)) : null;
+  const legend = document.getElementById("benchLegend");
+  if (legend) legend.style.display = bench ? "" : "none";
   if (CHART_METRIC === "return") {
-    document.getElementById("curve").innerHTML = curveSVG(pts.map((x) => ({ ...x, value: (x.value / start - 1) * 100 })), { width: chartWidth("curve"), baseline: 0, fmt: (v) => v.toFixed(2) + "%" });
+    document.getElementById("curve").innerHTML = curveSVG(pts.map((x) => ({ ...x, value: (x.value / start - 1) * 100 })), { width: chartWidth("curve"), baseline: 0, fmt: (v) => v.toFixed(2) + "%", second: bench && bench.map((v) => (v == null ? null : (v / start - 1) * 100)) });
   } else {
-    document.getElementById("curve").innerHTML = curveSVG(pts, { width: chartWidth("curve"), baseline: start });
+    document.getElementById("curve").innerHTML = curveSVG(pts, { width: chartWidth("curve"), baseline: start, second: bench });
   }
   document.querySelectorAll("#metricSeg button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.metric === CHART_METRIC)));
   document.getElementById("curveRange").textContent = s.equity_curve?.length ? `${s.equity_curve.length} session${s.equity_curve.length === 1 ? "" : "s"} · day ${s.pilot.day_number} of ${s.pilot.days_total}` : "";
@@ -429,6 +437,10 @@ function renderKarthik(s) {
       ["Profit and loss", fmtUSD(p.total_pnl), cls(p.total_pnl)],
       ["Today", fmtUSD(p.day_pnl), cls(p.day_pnl)],
       ["Realised on closed trades", fmtUSD(st.realized_pnl || 0), cls(st.realized_pnl)],
+      ...(st.benchmark_return_pct == null ? [] : [
+        ["S&P 500 return", fmtPct(st.benchmark_return_pct), cls(st.benchmark_return_pct)],
+        ["vs S&P 500", fmtPct(st.excess_return_pct), cls(st.excess_return_pct)],
+      ]),
     ]) +
     group("Risk", [
       ["Max peak-to-valley drawdown", st.max_drawdown_pct == null ? "—" : (st.max_drawdown_pct * 100).toFixed(2) + "%", st.max_drawdown_pct < 0 ? "neg" : ""],

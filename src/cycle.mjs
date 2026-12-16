@@ -482,8 +482,20 @@ async function main() {
   const conditionsLog = await conditionsHistory()
   const inboxState = (await readJson(paths.inbox, { messages: [] })) || { messages: [] }
 
+  // S&P 500 (SPY) from the day before the pilot; a data failure must never fail the cycle
+  let benchmark = null
+  if (!dry && broker.ready) {
+    try {
+      const bars = await broker.bars('SPY', new Date(Date.parse(cfg.pilot_start) - 7 * 864e5).toISOString().slice(0, 10), today)
+      const day = (b) => b.t.slice(0, 10)
+      const before = bars.filter((b) => day(b) < cfg.pilot_start).pop()
+      if (before) benchmark = { baseline: before.c, closes: bars.filter((b) => day(b) >= cfg.pilot_start).map((b) => ({ session: day(b), close: b.c })) }
+    } catch (e) { log('benchmark', `S&P 500 data unavailable: ${e.message.split('\n')[0]}`) }
+  }
+
   const state = await buildState({
     mode: dry ? 'dry-run' : 'live',
+    benchmark,
     cfg, account, positions, ledger, weights, sources,
     conditionsLog, cost, usage,
     emails: { inbound: (inboxState.messages || []).map(scrub).slice(-8), report_to: cfg.report_to, from: fromAddress(), configured: emailConfigured() },
