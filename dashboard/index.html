@@ -445,10 +445,13 @@ function renderKarthik(s) {
     group("Risk", [
       ["Max peak-to-valley drawdown", st.max_drawdown_pct == null ? "—" : (st.max_drawdown_pct * 100).toFixed(2) + "%", st.max_drawdown_pct < 0 ? "neg" : ""],
       ["Drawdown period", st.max_drawdown_pct < 0 ? `${st.max_drawdown_from ? day(st.max_drawdown_from) : "start"} – ${day(st.max_drawdown_to)}` : "none"],
-      ["Largest holding now", biggest ? `${esc(biggest.symbol)} ${(biggest.pct_of_equity * 100).toFixed(1)}%` : "none"],
+      ["Largest holding now", biggest ? `${esc(biggest.symbol)} ${(biggest.pct_of_equity * 100).toFixed(biggest.sizing ? 2 : 1)}%` : "none"],
       ["Cap on any one stock", (c.max_position_pct * 100).toFixed(1) + "%"],
       ["Cash now / floor", `${(p.cash_pct * 100).toFixed(0)}% / ${(c.min_cash_pct * 100).toFixed(0)}%`],
     ]) +
+    (biggest && biggest.sizing && biggest.pct_of_equity >= c.max_position_pct
+      ? `<p class="small" style="margin:-6px 0 18px">${esc(biggest.symbol)} reads ${(biggest.pct_of_equity * 100).toFixed(2)}% now because its price rose after the buy. ${esc(biggest.sizing.note)} No order breached the cap.</p>`
+      : "") +
     group("Trading", [
       ["Completed trades", `${st.completed || 0} of ${TARGET_TRADES} target`],
       ["Open now", `${p.open_positions} of ${c.max_open_positions}`],

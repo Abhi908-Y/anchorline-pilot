@@ -94,6 +94,7 @@ export async function buildState({
       held_trading_days: Number.isFinite(held) ? held + 1 : null,
       max_hold: cfg.exit_after_trading_days || cfg.max_hold_trading_days,
       exit_due_session: minDate(sessions[Math.max(0, sessions.indexOf(p.entry_session) + (cfg.exit_after_trading_days || cfg.max_hold_trading_days) - 1)] || null, cfg.pilot_end),
+      sizing: trade?.sizing || null,
       reason_headline: trade?.reason?.headline || null,
       reason_url: trade?.reason?.url || null,
       reason_text: trade?.reason?.text || null,
