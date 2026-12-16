@@ -1,18 +1,7 @@
 {
   "session": "2026-12-16",
-  "at": "2026-12-16T06:48:17.902Z",
+  "at": "2026-12-16T07:11:31.268Z",
   "decisions": [
-    {
-      "symbol": "AMZN",
-      "headline": "Amazon faces denial of summary adjudication motions in Calif. antitrust case",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93TXlUMW1OdDAxUHdfNU1USzdHbTl5UXY3eHZBNThPRWxwMWtKSWVYdF9taGNMSWEwOU11Q1Z0MmttcVVhNHU4QzYwUXp3WGhHeGpuWTBNU0VWUdIBWkFVX3lxTE93TXlUMW1OdDAxUHdfNU1USzdHbTl5UXY3eHZBNThPRWxwMWtKSWVYdF9taGNMSWEwOU11Q1Z0MmttcVVhNHU4QzYwUXp3WGhHeGpuWTBNU0VWUQ?oc=5",
-      "source": "google-news-legal",
-      "confidence": 0.679,
-      "event_type": "regulatory_action",
-      "direction": "bearish",
-      "action": "skip",
-      "reason": "bearish event, the pilot only takes long positions on positive news"
-    },
     {
       "symbol": "MDT",
       "headline": "Medtronic Faces Injunction After $382M Antitrust Loss",
@@ -36,15 +25,15 @@
       "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
     },
     {
-      "symbol": "JPM",
-      "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
-      "source": "google-news-offering",
-      "confidence": 0.661,
-      "event_type": "offering",
-      "direction": "bearish",
+      "symbol": "SKYD",
+      "headline": "Skydance Declares Quarterly Dividend of $0.05 a Share",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnVUS3JWQ2kxbms4NFJOZ3RmYkgwU2lZYjhkUFFWSnhJNTA5eDE5YmFDX1RmZGwtOWJwVmVsdmdYY2loTzhpendVUkl0V2xJal9Ha1pDZWt4d3NvTWxhZTRreE0ySExEamlqOHRVS3NLdFVJbjVPZHFoTlo1Z0FVTno3a18yX055SmNjSC1DM3JXTEc1Q2tJ?oc=5",
+      "source": "google-news-capital-return",
+      "confidence": 0.628,
+      "event_type": "dividend",
+      "direction": "bullish",
       "action": "skip",
-      "reason": "bearish event, the pilot only takes long positions on positive news"
+      "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
     },
     {
       "symbol": "XYZ",
@@ -113,26 +102,15 @@
       "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
     },
     {
-      "symbol": "SKYD",
-      "headline": "Skydance Taps MoFo Antitrust Leader As Litigation Head",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0FRejBXUEg4WGszNGtiOGt4cjJQLU0tVkIzZ0NzWXdoa1FTaDN4UmZLNmVJQ2ZJenU4Wk8tVEVUcHlyamJpSExvNWtXLVhlT0pIcjhUajNoNU9Uck9VbWRLTFJUR0JmYlVUbVFOeUpsVUt3cGluVWp5Y0RqSEF3YWY2RVhVYnI5Z0hMa0VKaFVueGF5cHVOcXBn0gFWQVVfeXFMT0huNlQtYUdNajJoYnB6VHhDd3hHV1BGVndha2F6VTNubm1kNW9CdDY0T0ZSbWtzYzBUR09YLUMtZ2lGbTZ0M3VQbV82UmJ0V2ZlcURzYmc?oc=5",
-      "source": "google-news-legal",
-      "confidence": 0.567,
-      "event_type": "regulatory_action",
+      "symbol": "JPM",
+      "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
+      "source": "google-news-offering",
+      "confidence": 0.552,
+      "event_type": "offering",
       "direction": "bearish",
       "action": "skip",
       "reason": "bearish event, the pilot only takes long positions on positive news"
-    },
-    {
-      "symbol": "HBAN",
-      "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
-      "source": "google-news-capital-return",
-      "confidence": 0.565,
-      "event_type": "dividend",
-      "direction": "bullish",
-      "action": "skip",
-      "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
     },
     {
       "symbol": "COR",
@@ -179,9 +157,9 @@
       "reason": "confidence 47% is below the 55% gate"
     },
     {
-      "symbol": "CVS",
-      "headline": "CVS Health declares quarterly dividend of $0.665 per share",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVhkQWpsRXFMV1BqMjZxN2Vpc3RfT1VaRWtmZWhqVS1WS2Q0WThUTDNuTWI1Wm54WWZkZlBaUl9iSmgwRmowYzNnR2J5SmQtd2t5UXRCSlJpWm9TQUNfUU1FYTlNQjBRaHJRX0NQZEpNcEN6QkZmSlBuc05TUk01aFBGTlpQUjExakduVmZ3T3JMdnM4QWFOWWZUWHFUaXVRVllwd05jUW5uQUlKSlNEQlItM1o?oc=5",
+      "symbol": "HBAN",
+      "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
       "source": "google-news-capital-return",
       "confidence": 0.471,
       "event_type": "dividend",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:48:18.022Z",
+  "generated_at": "2026-12-16T07:11:31.297Z",
   "mode": "live",
   "session": "2026-12-16",
   "clock": {
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 99946.51,
+    "equity": 99911.37,
     "cash": 71552.73,
-    "cash_pct": 0.7159,
-    "invested": 28393.78,
-    "total_pnl": -53.49,
-    "return_pct": -0.00053,
-    "day_pnl": 61.68,
+    "cash_pct": 0.7162,
+    "invested": 28358.64,
+    "total_pnl": -88.63,
+    "return_pct": -0.00089,
+    "day_pnl": 26.54,
     "open_positions": 3,
     "positions": [
       {
@@ -30,11 +30,11 @@
         "sector": "technology",
         "qty": "28",
         "entry_price": 331.1336,
-        "current_price": 328.88,
-        "value": 9208.64,
+        "current_price": 328.73,
+        "value": 9204.44,
         "pct_of_equity": 0.0921,
-        "unrealized_pl": -63.1,
-        "pnl_pct": -0.0068,
+        "unrealized_pl": -67.3,
+        "pnl_pct": -0.0073,
         "stop_price": 311.2656,
         "target_price": 364.2469,
         "entry_session": null,
@@ -51,11 +51,11 @@
         "sector": "technology",
         "qty": "91",
         "entry_price": 105.84,
-        "current_price": 109.91,
-        "value": 10001.81,
-        "pct_of_equity": 0.1001,
-        "unrealized_pl": 370.37,
-        "pnl_pct": 0.0385,
+        "current_price": 109.57,
+        "value": 9970.87,
+        "pct_of_equity": 0.0998,
+        "unrealized_pl": 339.43,
+        "pnl_pct": 0.0352,
         "stop_price": 99.4896,
         "target_price": 116.424,
         "entry_session": null,
@@ -102,7 +102,7 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99946.51,
+      "equity": 99911.37,
       "cash": 71552.73
     }
   ],
@@ -121,22 +121,22 @@
     },
     {
       "session": "2026-12-16",
-      "equity": 99946.51,
-      "pnl": 61.68,
-      "return_pct": 0.00062
+      "equity": 99911.37,
+      "pnl": 26.54,
+      "return_pct": 0.00027
     }
   ],
   "stats": {
     "completed": 5,
     "open": 0,
-    "wins": 0,
-    "losses": 5,
-    "win_rate": 0,
-    "realized_pnl": 0,
-    "avg_win": 0,
-    "avg_loss": 0,
-    "profit_factor": null,
-    "avg_hold_days": 0,
+    "wins": 3,
+    "losses": 2,
+    "win_rate": 0.6,
+    "realized_pnl": -216.93,
+    "avg_win": 39.63,
+    "avg_loss": -167.9,
+    "profit_factor": 0.35,
+    "avg_hold_days": 1,
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14"
@@ -157,11 +157,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:15.508Z",
-        "price": 150.8525,
+        "at": "2026-12-15T14:33:40Z",
+        "price": 151.9815,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "92fea6269a95d555",
@@ -176,10 +176,10 @@
         "published_at": "2026-12-14T12:26:30.000Z",
         "text": "Google News: M&A reported: \"Uzbekistan's My Freighter signs deal to acquire five Boeing 777-8F cargo jets\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:26:30.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 66.61,
+      "pnl_pct": 0.00748,
+      "hold_days": 1,
+      "excess_pct": 0.00748
     },
     {
       "id": "tr-5e29d87aa951ed8d",
@@ -196,11 +196,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:16.612Z",
-        "price": 44.7207,
+        "at": "2026-12-15T14:35:14Z",
+        "price": 44.9103,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "b3f137bdb8d3efa0",
@@ -215,10 +215,10 @@
         "published_at": "2026-12-14T05:21:00.000Z",
         "text": "Google News: FDA and drug approvals reported: \"S&P 500 Stock in Focus: Boston Scientific (NYSE:BSX) Wins FDA Approval for SEISMIQ\" Event type: FDA or regulatory approval (bullish), confidence 63%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T05:21:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 40.95,
+      "pnl_pct": 0.00424,
+      "hold_days": 1,
+      "excess_pct": 0.00424
     },
     {
       "id": "tr-df253c25f7cdec53",
@@ -235,11 +235,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:17.589Z",
-        "price": 306.1103,
+        "at": "2026-12-15T14:34:53Z",
+        "price": 306.4755,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "a18db3af45b64c43",
@@ -254,10 +254,10 @@
         "published_at": "2026-12-14T11:00:00.000Z",
         "text": "Google News: buybacks and dividends reported: \"Weekly Recap: Dell adds $25 billion buyback and revenue reaches record $54.9 billion\" Event type: Buyback or capital return (bullish), confidence 69%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T11:00:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": 11.32,
+      "pnl_pct": 0.00119,
+      "hold_days": 1,
+      "excess_pct": 0.00119
     },
     {
       "id": "tr-00755b492367e2a9",
@@ -274,11 +274,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:18.497Z",
-        "price": 1043.2,
+        "at": "2026-12-15T14:30:17Z",
+        "price": 1036.62,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "bc0b945b9d028e00",
@@ -293,10 +293,10 @@
         "published_at": "2026-12-14T07:19:42.000Z",
         "text": "Google News: earnings reported: \"Costco profit beats estimates with a tariff-refund boost, Bloomberg reports\" Event type: Earnings result (bullish), confidence 72%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T07:19:42.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": -59.22,
+      "pnl_pct": -0.00631,
+      "hold_days": 1,
+      "excess_pct": -0.00631
     },
     {
       "id": "tr-e9aa8be9bf11f919",
@@ -313,11 +313,11 @@
         "session": "2026-12-14"
       },
       "exit": {
-        "at": "2026-12-15T15:00:19.999Z",
-        "price": 46.05,
+        "at": "2026-12-15T14:36:00Z",
+        "price": 44.6942,
         "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "session": "2026-12-15",
+        "reason": "scheduled exit (sell filled at Alpaca; price is the average fill from the account, order id not recorded)"
       },
       "reason": {
         "event_id": "df384dcf13d2403f",
@@ -332,10 +332,10 @@
         "published_at": "2026-12-14T12:00:00.000Z",
         "text": "Google News: M&A reported: \"Expro to acquire Baker Hughes’ subsea and flexibles businesses\" Event type: Merger or acquisition (bullish), confidence 83%. Source weight at entry 1.00 (trust prior 0.6). Published 2026-12-14T12:00:00.000Z."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
-      "excess_pct": 0
+      "pnl": -276.59,
+      "pnl_pct": -0.02944,
+      "hold_days": 1,
+      "excess_pct": -0.02944
     }
   ],
   "sources": [
@@ -465,10 +465,10 @@
       "name": "Google News: FDA and drug approvals",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 1,
-      "trades": 0,
-      "wins": 0,
-      "avg_excess": null,
+      "weight": 1.019,
+      "trades": 1,
+      "wins": 1,
+      "avg_excess": 0.0042,
       "status": "neutral"
     },
     {
@@ -476,11 +476,11 @@
       "name": "Google News: M&A",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 1,
-      "trades": 0,
-      "wins": 0,
-      "avg_excess": null,
-      "status": "neutral"
+      "weight": 0.891,
+      "trades": 2,
+      "wins": 1,
+      "avg_excess": -0.011,
+      "status": "down-weighted"
     },
     {
       "id": "google-news-guidance",
@@ -498,10 +498,10 @@
       "name": "Google News: earnings",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 1,
-      "trades": 0,
+      "weight": 0.972,
+      "trades": 1,
       "wins": 0,
-      "avg_excess": null,
+      "avg_excess": -0.0063,
       "status": "neutral"
     },
     {
@@ -531,10 +531,10 @@
       "name": "Google News: buybacks and dividends",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 1,
-      "trades": 0,
-      "wins": 0,
-      "avg_excess": null,
+      "weight": 1.005,
+      "trades": 1,
+      "wins": 1,
+      "avg_excess": 0.0012,
       "status": "neutral"
     },
     {
@@ -609,7 +609,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "23 cycles"
+        "note": "24 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -624,12 +624,12 @@
     ]
   },
   "usage": {
-    "cycles": 23,
+    "cycles": 24,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
     "orders": 5,
-    "news_items": 3266,
+    "news_items": 3963,
     "sessions": 0
   },
   "emails": {
@@ -700,19 +700,8 @@
     "share_pct": 0.071429
   },
   "today": {
-    "events_scanned": 19,
+    "events_scanned": 17,
     "decisions": [
-      {
-        "symbol": "AMZN",
-        "headline": "Amazon faces denial of summary adjudication motions in Calif. antitrust case",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93TXlUMW1OdDAxUHdfNU1USzdHbTl5UXY3eHZBNThPRWxwMWtKSWVYdF9taGNMSWEwOU11Q1Z0MmttcVVhNHU4QzYwUXp3WGhHeGpuWTBNU0VWUdIBWkFVX3lxTE93TXlUMW1OdDAxUHdfNU1USzdHbTl5UXY3eHZBNThPRWxwMWtKSWVYdF9taGNMSWEwOU11Q1Z0MmttcVVhNHU4QzYwUXp3WGhHeGpuWTBNU0VWUQ?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.679,
-        "event_type": "regulatory_action",
-        "direction": "bearish",
-        "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
       {
         "symbol": "MDT",
         "headline": "Medtronic Faces Injunction After $382M Antitrust Loss",
@@ -736,15 +725,15 @@
         "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
       },
       {
-        "symbol": "JPM",
-        "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
-        "source": "google-news-offering",
-        "confidence": 0.661,
-        "event_type": "offering",
-        "direction": "bearish",
+        "symbol": "SKYD",
+        "headline": "Skydance Declares Quarterly Dividend of $0.05 a Share",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnVUS3JWQ2kxbms4NFJOZ3RmYkgwU2lZYjhkUFFWSnhJNTA5eDE5YmFDX1RmZGwtOWJwVmVsdmdYY2loTzhpendVUkl0V2xJal9Ha1pDZWt4d3NvTWxhZTRreE0ySExEamlqOHRVS3NLdFVJbjVPZHFoTlo1Z0FVTno3a18yX055SmNjSC1DM3JXTEc1Q2tJ?oc=5",
+        "source": "google-news-capital-return",
+        "confidence": 0.628,
+        "event_type": "dividend",
+        "direction": "bullish",
         "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
+        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
       },
       {
         "symbol": "XYZ",
@@ -813,26 +802,15 @@
         "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
       },
       {
-        "symbol": "SKYD",
-        "headline": "Skydance Taps MoFo Antitrust Leader As Litigation Head",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0FRejBXUEg4WGszNGtiOGt4cjJQLU0tVkIzZ0NzWXdoa1FTaDN4UmZLNmVJQ2ZJenU4Wk8tVEVUcHlyamJpSExvNWtXLVhlT0pIcjhUajNoNU9Uck9VbWRLTFJUR0JmYlVUbVFOeUpsVUt3cGluVWp5Y0RqSEF3YWY2RVhVYnI5Z0hMa0VKaFVueGF5cHVOcXBn0gFWQVVfeXFMT0huNlQtYUdNajJoYnB6VHhDd3hHV1BGVndha2F6VTNubm1kNW9CdDY0T0ZSbWtzYzBUR09YLUMtZ2lGbTZ0M3VQbV82UmJ0V2ZlcURzYmc?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.567,
-        "event_type": "regulatory_action",
+        "symbol": "JPM",
+        "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
+        "source": "google-news-offering",
+        "confidence": 0.552,
+        "event_type": "offering",
         "direction": "bearish",
         "action": "skip",
         "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "HBAN",
-        "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.565,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
       },
       {
         "symbol": "COR",
@@ -879,9 +857,9 @@
         "reason": "confidence 47% is below the 55% gate"
       },
       {
-        "symbol": "CVS",
-        "headline": "CVS Health declares quarterly dividend of $0.665 per share",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVhkQWpsRXFMV1BqMjZxN2Vpc3RfT1VaRWtmZWhqVS1WS2Q0WThUTDNuTWI1Wm54WWZkZlBaUl9iSmgwRmowYzNnR2J5SmQtd2t5UXRCSlJpWm9TQUNfUU1FYTlNQjBRaHJRX0NQZEpNcEN6QkZmSlBuc05TUk01aFBGTlpQUjExakduVmZ3T3JMdnM4QWFOWWZUWHFUaXVRVllwd05jUW5uQUlKSlNEQlItM1o?oc=5",
+        "symbol": "HBAN",
+        "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
         "source": "google-news-capital-return",
         "confidence": 0.471,
         "event_type": "dividend",
