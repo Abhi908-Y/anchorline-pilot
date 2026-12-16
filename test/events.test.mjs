@@ -67,3 +67,8 @@ test('a phrase about an industry never resolves to a company (WM, 15 Dec)', () =
   assert.equal(findSubject('Waste Management Reports Record Quarterly Profit')?.ticker, 'WM')
   assert.equal(findSubject('The Coca-Cola Company Reports Record Profit')?.ticker, 'KO')
 })
+
+test('brand-style names such as eBay match, and a Title Case descriptor still does not', () => {
+  assert.equal(findSubject('eBay Inc. reports record sales')?.ticker, 'EBAY')
+  assert.equal(findSubject('Geocycle To Acquire Polish Waste Management Company Feniks'), null)
+})

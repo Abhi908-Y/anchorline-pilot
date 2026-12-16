@@ -75,7 +75,9 @@ function findMention(text, lower, { alias, name }) {
     const before = idx === 0 ? ' ' : lower[idx - 1]
     const after = lower[idx + alias.length] || ' '
     if (/[a-z0-9]/.test(before) || /[a-z0-9]/.test(after)) continue
-    if (!/[A-Z0-9]/.test(text[idx])) continue
+    const written = text.slice(idx, idx + alias.length)
+    // a proper noun starts with a capital or digit, or is a brand form such as eBay
+    if (!/[A-Z0-9]/.test(written[0]) && !/^[a-z]+[A-Z]/.test(written)) continue
     const next = /^\s+([A-Za-z]+)\s+(\S)/.exec(text.slice(idx + alias.length))
     if (next && DESCRIPTORS.has(next[1].toLowerCase()) && /[A-Z0-9]/.test(next[2]) && !name.toLowerCase().includes(next[1].toLowerCase())) continue
     return idx
