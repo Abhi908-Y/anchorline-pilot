@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-17T01:47:50.441Z",
+  "generated_at": "2026-12-17T18:40:11.700Z",
   "mode": "live",
-  "session": "2026-12-16",
+  "session": "2026-12-17",
   "clock": {
-    "is_open": false,
-    "next_open": "2026-12-17T09:30:00-05:00",
+    "is_open": true,
+    "next_open": "2026-12-18T09:30:00-05:00",
     "next_close": "2026-12-17T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
     "end": "2026-12-18",
-    "day_number": 3,
+    "day_number": 4,
     "days_total": 5
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 100074.58,
-    "cash": 71111.65,
-    "cash_pct": 0.7106,
-    "invested": 28962.93,
-    "total_pnl": 74.58,
-    "return_pct": 0.00075,
-    "day_pnl": 189.75,
+    "equity": 100645.88,
+    "cash": 72024.11,
+    "cash_pct": 0.7156,
+    "invested": 28621.77,
+    "total_pnl": 645.88,
+    "return_pct": 0.00646,
+    "day_pnl": 571.3,
     "open_positions": 3,
     "positions": [
       {
-        "symbol": "CVX",
-        "name": "CVX",
-        "sector": "energy",
-        "qty": "49",
-        "entry_price": 192.9014,
-        "current_price": 192.75,
-        "value": 9444.75,
-        "pct_of_equity": 0.0944,
-        "unrealized_pl": -7.42,
-        "pnl_pct": -0.0008,
-        "stop_price": 181.3273,
-        "target_price": 212.1916,
+        "symbol": "ACN",
+        "name": "ACN",
+        "sector": "technology",
+        "qty": "42",
+        "entry_price": 220.8976,
+        "current_price": 212.79,
+        "value": 8937.18,
+        "pct_of_equity": 0.0888,
+        "unrealized_pl": -340.52,
+        "pnl_pct": -0.0367,
+        "stop_price": 207.6438,
+        "target_price": 242.9874,
         "entry_session": null,
-        "held_trading_days": 15,
+        "held_trading_days": 16,
         "max_hold": 2,
         "exit_due_session": "2026-11-27",
         "sizing": null,
@@ -47,20 +47,20 @@
         "reason_text": null
       },
       {
-        "symbol": "GEV",
-        "name": "GEV",
-        "sector": "industrials",
-        "qty": "13",
-        "entry_price": 746.2,
-        "current_price": 769.7597,
-        "value": 10006.88,
-        "pct_of_equity": 0.1,
-        "unrealized_pl": 306.28,
-        "pnl_pct": 0.0316,
-        "stop_price": 701.428,
-        "target_price": 820.82,
+        "symbol": "JBL",
+        "name": "JBL",
+        "sector": "technology",
+        "qty": "33",
+        "entry_price": 295.6094,
+        "current_price": 304.09,
+        "value": 10034.97,
+        "pct_of_equity": 0.0997,
+        "unrealized_pl": 279.86,
+        "pnl_pct": 0.0287,
+        "stop_price": 277.8728,
+        "target_price": 325.1703,
         "entry_session": null,
-        "held_trading_days": 15,
+        "held_trading_days": 16,
         "max_hold": 2,
         "exit_due_session": "2026-11-27",
         "sizing": null,
@@ -69,20 +69,20 @@
         "reason_text": null
       },
       {
-        "symbol": "SLB",
-        "name": "SLB",
-        "sector": "energy",
-        "qty": "227",
-        "entry_price": 42.417,
-        "current_price": 41.9,
-        "value": 9511.3,
-        "pct_of_equity": 0.095,
-        "unrealized_pl": -117.36,
-        "pnl_pct": -0.0122,
-        "stop_price": 39.872,
-        "target_price": 46.6587,
+        "symbol": "XYZ",
+        "name": "XYZ",
+        "sector": "financials",
+        "qty": "131",
+        "entry_price": 73.5544,
+        "current_price": 73.65,
+        "value": 9648.15,
+        "pct_of_equity": 0.0959,
+        "unrealized_pl": 12.53,
+        "pnl_pct": 0.0013,
+        "stop_price": 69.1411,
+        "target_price": 80.9098,
         "entry_session": null,
-        "held_trading_days": 15,
+        "held_trading_days": 16,
         "max_hold": 2,
         "exit_due_session": "2026-11-27",
         "sizing": null,
@@ -107,6 +107,11 @@
       "session": "2026-12-16",
       "equity": 100074.58,
       "cash": 71111.65
+    },
+    {
+      "session": "2026-12-17",
+      "equity": 100645.88,
+      "cash": 72024.11
     }
   ],
   "daily_returns": [
@@ -127,6 +132,12 @@
       "equity": 100074.58,
       "pnl": 189.75,
       "return_pct": 0.0019
+    },
+    {
+      "session": "2026-12-17",
+      "equity": 100645.88,
+      "pnl": 571.3,
+      "return_pct": 0.00571
     }
   ],
   "benchmark_curve": [
@@ -141,24 +152,28 @@
     {
       "session": "2026-12-16",
       "value": 98690.01
+    },
+    {
+      "session": "2026-12-17",
+      "value": 101659.46
     }
   ],
   "stats": {
     "completed": 8,
     "open": 0,
-    "wins": 3,
-    "losses": 5,
-    "win_rate": 0.375,
-    "realized_pnl": -216.93,
-    "avg_win": 39.63,
-    "avg_loss": -67.16,
-    "profit_factor": 0.35,
-    "avg_hold_days": 0.63,
+    "wins": 4,
+    "losses": 4,
+    "win_rate": 0.5,
+    "realized_pnl": -105.92,
+    "avg_win": 183.06,
+    "avg_loss": -209.54,
+    "profit_factor": 0.87,
+    "avg_hold_days": 1,
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": -0.0131,
-    "excess_return_pct": 0.01385
+    "benchmark_return_pct": 0.01659,
+    "excess_return_pct": -0.01013
   },
   "trades": [
     {
@@ -176,11 +191,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.695Z",
-        "price": 331.1336,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 324.365,
+        "order_id": "c375d7eb-8ebf-4f32-b875-de6889e2b6ce",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "9059ea12721009c2",
@@ -196,11 +211,11 @@
         "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
         "caveat": "Weak catalyst: a long-term power supply agreement with EnBW in which Apple is the buyer (offtaker). Apple is the subject of the deal, but it is a supply contract, not an event that moves Apple's business."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": -189.52,
+      "pnl_pct": -0.02044,
+      "hold_days": 1,
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": -0.02044
     },
     {
       "id": "tr-80ffd770ae5af573",
@@ -217,11 +232,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.706Z",
-        "price": 239.1574,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 231.1367,
+        "order_id": "a8dbd0fc-46de-475b-9735-5b02f2375b00",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "e6381585ba5a35d7",
@@ -239,11 +254,11 @@
         "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted.",
         "misattributed": true
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": -312.81,
+      "pnl_pct": -0.03354,
+      "hold_days": 1,
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": -0.03354
     },
     {
       "id": "tr-3139dce5441bd85e",
@@ -260,11 +275,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.716Z",
-        "price": 105.84,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 112.58,
+        "order_id": "2b428f68-a8ac-45e3-9ce9-533fdfe1a1d6",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "7bae4ea06d0ef93c",
@@ -279,9 +294,9 @@
         "published_at": null,
         "text": "Google News: earnings reported: \"Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%\" Event type: Earnings result (bullish), confidence 79.4%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": 613.34,
+      "pnl_pct": 0.06368,
+      "hold_days": 1,
       "sizing": {
         "planned_pct": 0.0948,
         "quote": 104.02,
@@ -289,7 +304,7 @@
         "note": "Sized at 9.48% of equity on the 104.02 quote, filled at 9.64%; any higher reading is price drift after the fill."
       },
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": 0.06368
     },
     {
       "id": "tr-4fbc422c75544338",
@@ -647,11 +662,11 @@
       "name": "Google News: earnings",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 0.972,
-      "trades": 1,
-      "wins": 0,
-      "avg_excess": -0.0063,
-      "status": "neutral"
+      "weight": 1.115,
+      "trades": 2,
+      "wins": 1,
+      "avg_excess": 0.0287,
+      "status": "up-weighted"
     },
     {
       "id": "google-news-contract",
@@ -691,10 +706,10 @@
       "name": "Google News: partnerships and orders",
       "category": "aggregator",
       "trust_prior": 0.6,
-      "weight": 1,
-      "trades": 0,
+      "weight": 0.908,
+      "trades": 1,
       "wins": 0,
-      "avg_excess": null,
+      "avg_excess": -0.0204,
       "status": "neutral"
     },
     {
@@ -758,7 +773,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "33 cycles"
+        "note": "34 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -773,7 +788,7 @@
     ]
   },
   "usage": {
-    "cycles": 33,
+    "cycles": 34,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
@@ -850,195 +865,7 @@
   },
   "today": {
     "events_scanned": 0,
-    "decisions": [
-      {
-        "symbol": "MDT",
-        "headline": "Medtronic Faces Injunction After $382M Antitrust Loss",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqb2hPd0FNNnc5Ym9zQTVtRjZGN2xycUJCbTJSR3JkRl9CbGlxTVVUcFlZVkdCZVhvT0RlOTY3LXhZVVBwdTk4Z3ZKOGJUWlFsZHVZUzFB0gFWQVVfeXFMUGpvaE93QU02dzlib3NBNW1GNkY3bHJxQkJtMlJHcmRGX0JsaXFNVVRwWVlWR0JlWG9PRGU5NjcteFlVUHB1OThndko4YlRaUWxkdVlTMUE?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.679,
-        "event_type": "regulatory_action",
-        "direction": "bearish",
-        "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "XOM",
-        "headline": "SLB OneSubsea wins contract for ExxonMobil’s latest Guyana project",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVmtJMm11VVA5VWlNcXVIQ3F3WG9IU1JYM1BuR19OOU9LUnY5RHRFOVdCQVRBeHRpeHBxRXJzVkhjMk03YjdHZWlBR09qOTNhdUlRaWdtSEVIY3JnMU1ZUXB5a3NHYjZiMXBEWV8waklsMWQ5bHlVam9xbkxWLWtjaWkzdG9MaUpHRTZfV05ITnUtTnBoXzZaUUZoN0NxVG5vSVJwVjNVM1J2blRpT3llX0F3N2V3NEM4dE9sdVFrb3N2dXhZVUE?oc=5",
-        "source": "google-news-contract",
-        "confidence": 0.661,
-        "event_type": "contract_award",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
-      },
-      {
-        "symbol": "SKYD",
-        "headline": "Skydance Declares Quarterly Dividend of $0.05 a Share",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnVUS3JWQ2kxbms4NFJOZ3RmYkgwU2lZYjhkUFFWSnhJNTA5eDE5YmFDX1RmZGwtOWJwVmVsdmdYY2loTzhpendVUkl0V2xJal9Ha1pDZWt4d3NvTWxhZTRreE0ySExEamlqOHRVS3NLdFVJbjVPZHFoTlo1Z0FVTno3a18yX055SmNjSC1DM3JXTEc1Q2tJ?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.628,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
-      },
-      {
-        "symbol": "XYZ",
-        "headline": "H&R Block settlement to pay restitution to 14,700 Washington residents",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tUWxBWlE1MWlLb0xXbVlITUUtZjNpT0ttcThKbndXdDg1QWh6NndmY19fM1dNajY2dURNQnRKR2FRZFNhWGNqMGhkUzZpejVuTU5sWTZvZ2RaTk5KVW1LZXRLLV9ENzMxWVE?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.619,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "AAPL",
-        "headline": "You Have Less Than a Week to Collect on Apple’s $250M AI Settlement. See if You’re Eligible",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeDJ5T19IaE9JT01sY0FiTGFpaGpYeS16bnpJMzJnUjNMb2x2cU9IZFNVS2JsT3lYM2pMRGV5X1hzR1lWSHBYWWNiY01QSzVQejF1RjZQWnZJM0dJQURCTlN2c29LY2c0d0dUd1BhNS1kcW1uSmlWdWdnb1hkVkp2dFRR?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.619,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "CCL",
-        "headline": "How Clean Water Settlement Will Impact Carnival (CCL) Investors",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVZRSjVrbzZxRGdPNlJtUWZxQ3NBYVVROU56WVhfZVdzV19iVXpUUmxBYTByVFRQc1A2c1RLem40RHJLZUlDQkp2el9ueV9wdkdGQXRSLXQtVlFBWHM2Wmtzclp6WUVqSEhpVUl2ZVBPUE5YNmppWXpBalN4Ti1XQUUteXFXMU5ubWJpX1RDM2l2UzQ5Vi00QXE5TXRqZWExa3h4dzV3?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.619,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "UBER",
-        "headline": "Uber asks judge to toss jury verdict finding company liable for sexual assault",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW01V09pTzNMWG8xTXZoelZMLWUwUEp2cm5ZeW1vdVFHVUFha3pxb20wNlRLYm1TRUtQUXVjLXFvTDhtNWlKYWFwWm1rY2RaSWd5cUNrV1dhS2NleC16bklfYlZ2NkZiSVdQWGoydU1oN2o1NEZsaDhuU0RiVWh4dHFrZi0wV2RaTDRLMkNqOUJSdEtYSTNFN0lSaWhsX3Q1Z1d0UU1ncUkydUFHQXc?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.619,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "ORCL",
-        "headline": "Oracle Q2 2027 Deep Dive: EPS Beats Estimates, Revenue Up 38%",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmNnRUVNRXd5eEFILVFSdjZ3RGxWNFhON0dzMWVUcVlGTTdTVXFBNERJOW1vcTJ5dzhBTlQwWnhhaEFTQzBjRjUza1hoWDNGZDR0OWZWazJJeDM0MlpRSEgwc2dlUVVPYWFrM0pSdHU2TkxyNXpFUHJqX2ZYdXZ5X3k5ZHBhNUdkaGhWaVJiSUxyQdIBlwFBVV95cUxPZXR0OWhyd0xFZVI2RTdzS0t1cWZvUzQtZ0MwbENWQ042VWhOOHlZdzY3d0laU3dDTENEVG1xSzkyc3dBcmZ1b0R0QVhSOXVmSy1jaVQxT2JETEhNNjNXejRTYVBuektjZjM1RGxqejN6NHNWOTNUSlpEUEFMeW9JRFMyYUI0cjl0NFdDMnM4eEcySXpFeDFV?oc=5",
-        "source": "google-news-earnings",
-        "confidence": 0.597,
-        "event_type": "earnings_surprise",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "already holds this name"
-      },
-      {
-        "symbol": "NDSN",
-        "headline": "Nordson (NDSN) Q4 Beats Estimates, Guides FY2027 Sales and EPS Above Consensus",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3VHTXU0azVqc1lsdGEtcVZzOGlRZHY2TzFfM3pVLVE5VTVwcjJJMU43VUV5V2RfQ05ab0ZzZ1BnbTRUM2JBdU0yRVpmSUhpTC1Pb0lNOWR6dFI3cXhaQ2xfRjZBRmp3RUw0dDAwLWZuY1VNTWZNUDRCM0dTVlFDTkF0S1AxY091ejRDek1GejlaZ2FLS01yNWxhdzFRaE1KOE9TVHpNRUlTa3g3cDdrMFdYSTY?oc=5",
-        "source": "google-news-earnings",
-        "confidence": 0.597,
-        "event_type": "earnings_surprise",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "ORCL is 10.0% of equity, above the 9.5% cap"
-      },
-      {
-        "symbol": "JPM",
-        "headline": "JPMorgan Chase & Co. closed a public offering of $3,000,000,000 aggregate principal amount of Fixed-to-Floating Rate Subordinated Notes due 2037",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDhsTlJyeVVCVE13WEFPQnNad25JenZaUms0WUZ5cml2Vmh5c3dJRDdxS1FEUmdkajg5dFJOTUxtU0k3VERFTEM0ZUZrNkxManF4ek8tUFpRN0J5cWlzNXI0bmUwYmdDRmFyVUNKMFdzbi0zR3ZhampLV1lORlFxaU1BLUd6bUFpQWdTRzVnYVdZa1pSamxCZXJlWEMyVnJqeWl5a0JnVGJHclFvSzF3YUFranVaRjQ?oc=5",
-        "source": "google-news-offering",
-        "confidence": 0.552,
-        "event_type": "offering",
-        "direction": "bearish",
-        "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "COR",
-        "headline": "Cencora data breach settlement checks arriving: What recipients should know",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaW9vSjAwalhjeVg3TVZxM05WZGhCNFJVU1NjRnQ5SHI3alFiam1oY3plODR0WEpFYmtfUEdTUkJOS3ptd2l1V2RXdXQ3Yjk5QTFNVWlSUzBWT3gxZnZJc1MxOEpwUm56YUJtRXNIWGtpVVFIZUpnbExxang0aFdOUkp3WUN1em5meEZEcVF6eGJZaEU4eWdXUnhXTFNpSVZ5Z1paVFd6RWJ4a1E?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.516,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "WM",
-        "headline": "Geocycle to acquire Polish waste management company Feniks",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSjhEbVBDRkZwRmozTWxKbEFLSWNZSnNPN3l4Zkdvd01kcFowOEFNQTlwSEdNWkNlazloOFVxUm04VF9sNzBETlhPTk9EOERITFY4bm1OVkN0TmZma2h2QWctXzhPb3BnMUxoY01sZU9felMzM1g1R0dTaGpKVEhRYjdsZFNoUDZSQXNzYldyNl9BbkYtY2NDZ1EtSDU1dlNhaUpLVzdjSEJDM1JYVGlDVHRB?oc=5",
-        "source": "google-news-merger",
-        "confidence": 0.503,
-        "event_type": "merger",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 50% is below the 55% gate"
-      },
-      {
-        "symbol": "PFE",
-        "headline": "Core PPI Exceeds Monthly Forecasts as Pfizer Cuts Outlook",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhRUNJSm5QS3NYSllVWVBlVkpDWmtmYjdOMk1lYVZ6MXFDcEl1dk1JV0IzS3FobjdtWWFYU0J0WFlwUTFvaEtqWjlXTXhkYWxFeEdSanhjVFhxY203Ty1oeg?oc=5",
-        "source": "google-news-guidance",
-        "confidence": 0.473,
-        "event_type": "guidance_cut",
-        "direction": "bearish",
-        "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "VTR",
-        "headline": "Ventas (VTR) Declares Quarterly Dividend of $0.52 Per Common Share",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTd4b1FtWXFHNHhKclN5dEJjTVRrSThlZ09wN1FLbzI5OEVMTUFDaWFCMUZ4a1l3SE10bk14SjE3SU5JS05uYUVlQ0lpQzhlYVowWG5oeFFXbTQ5dUpIWjJ3UmFFVEtjMVFER2tDWjVwS3h3V05MMkd6cktacTZ1QlNIcU5jTHZwUXVHa2RndXZWQ0pGMjk4VWVINXRuOXl2d0F5c1ZreXBjV21weFZBcURVaHJYTUNOZmN1U2hZX1FzY3M?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.471,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 47% is below the 55% gate"
-      },
-      {
-        "symbol": "HBAN",
-        "headline": "Huntington Bancshares (HBAN) Declares Quarterly Dividend on Series I Preferred Stock",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObnNFSDNWX1dvMTJWcWtsUlk1alBUSXlxVTlQV1VkamVIa3h1NmJoUEdnV1pneUlRalNfcWJvR2plSnlBMW5jbmVYcDlDZW1jYmNLM2xmOV81a0Z0TkdhUXROakJDaDJ6Tl9ndkUzdTJOeU1JaUVpb1FzUy1tbkJaeTlSWGZFT3dUbi1ROHpLazNUcXRGbll0c1BBamh5ckhHZ1pJYWNLLTl0WGxTc1lORjdnb21Uc05iS0lZbUFB?oc=5",
-        "source": "google-news-capital-return",
-        "confidence": 0.471,
-        "event_type": "dividend",
-        "direction": "bullish",
-        "action": "skip",
-        "reason": "confidence 47% is below the 55% gate"
-      },
-      {
-        "symbol": "ZTS",
-        "headline": "EXCLUSIVE: Zoetis set to be hit with EU antitrust charges over rival dog pain medicine, sources say",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOXzQzZEc1Y2pJVmtSVGVvaWZQYVVVYmxkb3JMZEZtR0Y1MVhxTlFnanZBZnhWVDZmaGJRTks5dkFwdUdMQWc1UGIyVEdYOFc2QXRiME5vSWVTVkZMRHd3OEV5Zl9OUXVzQXduSVd1dmE2UjVGMDIzYm1yMVp0cm00WHFKZUJKdnV6RTZWUlFIbW5XRTliWlczay0wYk5aRUloWGRXQ0h1QnV0VEs5RUc4d3RhaXNueGlDY3Noci0yMlhPdmhjQnpIdXh2V3h2Zw?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.455,
-        "event_type": "regulatory_action",
-        "direction": "bearish",
-        "action": "skip",
-        "reason": "bearish event, the pilot only takes long positions on positive news"
-      },
-      {
-        "symbol": "EFX",
-        "headline": "What is the Equifax credit score settlement? Here's who qualifies and how to file by Dec. 28",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUgzMXFydXByVFc3bUxIVWhBR1R6SFhEbUhtVl9NQ3gwYVZkZHkxVmVsY0s2QklHbUtEdUk1NFRQNUFhVGlzVm1YdUNfWXhUdXE2SW5pd2dVOUtOSXhaVTBnSXFPNGdLLTBSUlZnSURIbldPY01YTURnSGcyZWU1SGJIaFplYlp5eTNvdzNMNnFHYWQ3OFlicw?oc=5",
-        "source": "google-news-legal",
-        "confidence": 0.413,
-        "event_type": "legal",
-        "direction": "neutral",
-        "action": "skip",
-        "reason": "neutral event, the pilot only takes long positions on positive news"
-      }
-    ]
+    "decisions": []
   },
   "activity": []
 }
