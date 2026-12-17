@@ -35,15 +35,26 @@
     },
     "google-news-earnings": {
       "name": "Google News: earnings",
-      "weight": 0.972,
-      "ewma": -0.0631,
+      "weight": 1.115,
+      "ewma": 0.2558,
+      "trades": 2,
+      "wins": 1,
+      "pnl_sum": 0.05737,
+      "excess_sum": 0.05737,
+      "last_trade": "tr-3139dce5441bd85e",
+      "updated_at": "2026-12-17T12:23:43.727Z"
+    },
+    "google-news-partnership": {
+      "name": "Google News: partnerships and orders",
+      "weight": 0.908,
+      "ewma": -0.2044,
       "trades": 1,
       "wins": 0,
-      "pnl_sum": -0.00631,
-      "excess_sum": -0.00631,
-      "last_trade": "tr-00755b492367e2a9",
-      "updated_at": "2026-12-16T06:55:23.153Z"
+      "pnl_sum": -0.02044,
+      "excess_sum": -0.02044,
+      "last_trade": "tr-2b5b20d590e52909",
+      "updated_at": "2026-12-17T12:23:43.712Z"
     }
   },
-  "updated_at": "2026-12-16T06:55:23.156Z"
+  "updated_at": "2026-12-17T12:23:43.727Z"
 }

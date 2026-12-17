@@ -15,11 +15,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.695Z",
-        "price": 331.1336,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 324.365,
+        "order_id": "c375d7eb-8ebf-4f32-b875-de6889e2b6ce",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "9059ea12721009c2",
@@ -35,11 +35,11 @@
         "text": "Google News: partnerships and orders reported: \"EnBW Signs Long-Term Power Supply Agreement with Apple for He Dreiht Offshore Wind Farm\" Event type: Contract or order win (bullish), confidence 65.5%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied.",
         "caveat": "Weak catalyst: a long-term power supply agreement with EnBW in which Apple is the buyer (offtaker). Apple is the subject of the deal, but it is a supply contract, not an event that moves Apple's business."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": -189.52,
+      "pnl_pct": -0.02044,
+      "hold_days": 1,
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": -0.02044
     },
     {
       "id": "tr-80ffd770ae5af573",
@@ -56,11 +56,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.706Z",
-        "price": 239.1574,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 231.1367,
+        "order_id": "a8dbd0fc-46de-475b-9735-5b02f2375b00",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "e6381585ba5a35d7",
@@ -78,11 +78,11 @@
         "correction": "The headline is about Geocycle, a business line of Holcim, acquiring the Polish company Feniks. Waste Management Inc. is not a party to the deal. The matcher keyed on the phrase \"waste management company\" in the headline, so this entry reason is wrong. The trade is kept in the ledger and flagged rather than deleted.",
         "misattributed": true
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": -312.81,
+      "pnl_pct": -0.03354,
+      "hold_days": 1,
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": -0.03354
     },
     {
       "id": "tr-3139dce5441bd85e",
@@ -99,11 +99,11 @@
         "session": "2026-12-15"
       },
       "exit": {
-        "at": "2026-12-16T21:56:26.716Z",
-        "price": 105.84,
-        "order_id": null,
-        "session": null,
-        "reason": "broker no longer reports this position; closed at last known price"
+        "at": "2026-12-16T14:30:00Z",
+        "price": 112.58,
+        "order_id": "2b428f68-a8ac-45e3-9ce9-533fdfe1a1d6",
+        "session": "2026-12-16",
+        "reason": "held 2 of 2 trading days (sell filled at the 16 Dec open, between 20:01 and 20:05 IST; price is the Alpaca average fill as read by Instinct)"
       },
       "reason": {
         "event_id": "7bae4ea06d0ef93c",
@@ -118,9 +118,9 @@
         "published_at": null,
         "text": "Google News: earnings reported: \"Oracle Beats Estimates on AI Cloud, but Stock Is Still Down 49.6%\" Event type: Earnings result (bullish), confidence 79.4%. Record supplied by Instinct from the account and its ledger on 16 Dec; the published time and source weight were not supplied."
       },
-      "pnl": 0,
-      "pnl_pct": 0,
-      "hold_days": null,
+      "pnl": 613.34,
+      "pnl_pct": 0.06368,
+      "hold_days": 1,
       "sizing": {
         "planned_pct": 0.0948,
         "quote": 104.02,
@@ -128,7 +128,7 @@
         "note": "Sized at 9.48% of equity on the 104.02 quote, filled at 9.64%; any higher reading is price drift after the fill."
       },
       "recorded_by": "Instinct",
-      "excess_pct": 0
+      "excess_pct": 0.06368
     },
     {
       "id": "tr-4fbc422c75544338",
@@ -326,5 +326,5 @@
       "excess_pct": -0.02944
     }
   ],
-  "updated_at": "2026-12-16T21:56:26.716Z"
+  "updated_at": "2026-12-17T12:23:43.733Z"
 }
