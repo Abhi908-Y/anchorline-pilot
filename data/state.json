@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T19:51:24.661Z",
+  "generated_at": "2026-12-17T21:25:09.644Z",
   "mode": "live",
   "session": "2026-12-17",
   "clock": {
-    "is_open": true,
+    "is_open": false,
     "next_open": "2026-12-18T09:30:00-05:00",
-    "next_close": "2026-12-17T16:00:00-05:00"
+    "next_close": "2026-12-18T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
@@ -15,13 +15,13 @@
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 100933.34,
+    "equity": 100705.77,
     "cash": 72024.11,
-    "cash_pct": 0.7136,
-    "invested": 28909.23,
-    "total_pnl": 933.34,
-    "return_pct": 0.00933,
-    "day_pnl": 858.76,
+    "cash_pct": 0.7152,
+    "invested": 28681.66,
+    "total_pnl": 705.77,
+    "return_pct": 0.00706,
+    "day_pnl": 631.19,
     "open_positions": 3,
     "positions": [
       {
@@ -30,11 +30,11 @@
         "sector": "technology",
         "qty": "42",
         "entry_price": 220.8976,
-        "current_price": 215.325,
-        "value": 9043.65,
-        "pct_of_equity": 0.0896,
-        "unrealized_pl": -234.05,
-        "pnl_pct": -0.0252,
+        "current_price": 214.1,
+        "value": 8992.2,
+        "pct_of_equity": 0.0893,
+        "unrealized_pl": -285.5,
+        "pnl_pct": -0.0308,
         "stop_price": 207.6438,
         "target_price": 242.9874,
         "entry_session": null,
@@ -52,11 +52,11 @@
         "sector": "technology",
         "qty": "33",
         "entry_price": 295.6094,
-        "current_price": 309.5,
-        "value": 10213.5,
-        "pct_of_equity": 0.1012,
-        "unrealized_pl": 458.39,
-        "pnl_pct": 0.047,
+        "current_price": 304.7188,
+        "value": 10055.72,
+        "pct_of_equity": 0.0999,
+        "unrealized_pl": 300.61,
+        "pnl_pct": 0.0308,
         "stop_price": 277.8728,
         "target_price": 325.1703,
         "entry_session": null,
@@ -74,11 +74,11 @@
         "sector": "financials",
         "qty": "131",
         "entry_price": 73.5544,
-        "current_price": 73.68,
-        "value": 9652.08,
-        "pct_of_equity": 0.0956,
-        "unrealized_pl": 16.46,
-        "pnl_pct": 0.0017,
+        "current_price": 73.54,
+        "value": 9633.74,
+        "pct_of_equity": 0.0957,
+        "unrealized_pl": -1.88,
+        "pnl_pct": -0.0002,
         "stop_price": 69.1411,
         "target_price": 80.9098,
         "entry_session": null,
@@ -110,7 +110,7 @@
     },
     {
       "session": "2026-12-17",
-      "equity": 100933.34,
+      "equity": 100705.77,
       "cash": 72024.11
     }
   ],
@@ -135,9 +135,9 @@
     },
     {
       "session": "2026-12-17",
-      "equity": 100933.34,
-      "pnl": 858.76,
-      "return_pct": 0.00858
+      "equity": 100705.77,
+      "pnl": 631.19,
+      "return_pct": 0.00631
     }
   ],
   "benchmark_curve": [
@@ -155,7 +155,7 @@
     },
     {
       "session": "2026-12-17",
-      "value": 101704.83
+      "value": 101945.13
     }
   ],
   "stats": {
@@ -172,8 +172,8 @@
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": 0.01705,
-    "excess_return_pct": -0.00772
+    "benchmark_return_pct": 0.01945,
+    "excess_return_pct": -0.01239
   },
   "trades": [
     {
@@ -773,7 +773,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "35 cycles"
+        "note": "36 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -788,7 +788,7 @@
     ]
   },
   "usage": {
-    "cycles": 35,
+    "cycles": 36,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
