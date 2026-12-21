@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-19T00:32:46.388Z",
+  "generated_at": "2026-12-21T21:51:54.643Z",
   "mode": "live",
-  "session": "2026-12-18",
+  "session": "2026-12-21",
   "clock": {
     "is_open": false,
-    "next_open": "2026-12-21T09:30:00-05:00",
-    "next_close": "2026-12-21T16:00:00-05:00"
+    "next_open": "2026-12-22T09:30:00-05:00",
+    "next_close": "2026-12-22T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
     "end": "2026-12-18",
-    "day_number": 5,
+    "day_number": 6,
     "days_total": 5
   },
   "portfolio": {
     "starting_equity": 100000,
-    "equity": 101171.8,
-    "cash": 101171.8,
+    "equity": 101170.79,
+    "cash": 101170.79,
     "cash_pct": 1,
     "invested": 0,
-    "total_pnl": 1171.8,
-    "return_pct": 0.01172,
-    "day_pnl": 641.42,
+    "total_pnl": 1170.79,
+    "return_pct": 0.01171,
+    "day_pnl": -1.01,
     "open_positions": 0,
     "positions": []
   },
@@ -50,6 +50,11 @@
       "session": "2026-12-18",
       "equity": 101171.8,
       "cash": 101171.8
+    },
+    {
+      "session": "2026-12-21",
+      "equity": 101170.79,
+      "cash": 101170.79
     }
   ],
   "daily_returns": [
@@ -82,6 +87,12 @@
       "equity": 101171.8,
       "pnl": 641.42,
       "return_pct": 0.00638
+    },
+    {
+      "session": "2026-12-21",
+      "equity": 101170.79,
+      "pnl": -1.01,
+      "return_pct": -0.00001
     }
   ],
   "benchmark_curve": [
@@ -104,6 +115,10 @@
     {
       "session": "2026-12-18",
       "value": 103449.21
+    },
+    {
+      "session": "2026-12-21",
+      "value": 104052.29
     }
   ],
   "stats": {
@@ -120,8 +135,8 @@
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": 0.03449,
-    "excess_return_pct": -0.02277
+    "benchmark_return_pct": 0.04052,
+    "excess_return_pct": -0.02881
   },
   "trades": [
     {
@@ -721,7 +736,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "43 cycles"
+        "note": "44 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -736,7 +751,7 @@
     ]
   },
   "usage": {
-    "cycles": 43,
+    "cycles": 44,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
