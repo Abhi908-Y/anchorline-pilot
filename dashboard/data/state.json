@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T02:41:31.271Z",
+  "generated_at": "2026-12-22T20:02:25.862Z",
   "mode": "live",
-  "session": "2026-12-21",
+  "session": "2026-12-22",
   "clock": {
-    "is_open": false,
-    "next_open": "2026-12-22T09:30:00-05:00",
+    "is_open": true,
+    "next_open": "2026-12-23T09:30:00-05:00",
     "next_close": "2026-12-22T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
     "end": "2026-12-18",
-    "day_number": 6,
+    "day_number": 7,
     "days_total": 5
   },
   "portfolio": {
@@ -21,7 +21,7 @@
     "invested": 0,
     "total_pnl": 1170.79,
     "return_pct": 0.01171,
-    "day_pnl": -1.01,
+    "day_pnl": 0,
     "open_positions": 0,
     "positions": []
   },
@@ -53,6 +53,11 @@
     },
     {
       "session": "2026-12-21",
+      "equity": 101170.79,
+      "cash": 101170.79
+    },
+    {
+      "session": "2026-12-22",
       "equity": 101170.79,
       "cash": 101170.79
     }
@@ -93,6 +98,12 @@
       "equity": 101170.79,
       "pnl": -1.01,
       "return_pct": -0.00001
+    },
+    {
+      "session": "2026-12-22",
+      "equity": 101170.79,
+      "pnl": 0,
+      "return_pct": 0
     }
   ],
   "benchmark_curve": [
@@ -119,6 +130,10 @@
     {
       "session": "2026-12-21",
       "value": 104052.29
+    },
+    {
+      "session": "2026-12-22",
+      "value": 103457.74
     }
   ],
   "stats": {
@@ -135,8 +150,8 @@
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": 0.04052,
-    "excess_return_pct": -0.02881
+    "benchmark_return_pct": 0.03458,
+    "excess_return_pct": -0.02287
   },
   "trades": [
     {
@@ -736,7 +751,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "48 cycles"
+        "note": "49 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -751,7 +766,7 @@
     ]
   },
   "usage": {
-    "cycles": 48,
+    "cycles": 49,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
