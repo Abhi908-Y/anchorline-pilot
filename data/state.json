@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T20:49:10.638Z",
+  "generated_at": "2026-12-23T22:01:49.569Z",
   "mode": "live",
   "session": "2026-12-23",
   "clock": {
-    "is_open": true,
+    "is_open": false,
     "next_open": "2026-12-24T09:30:00-05:00",
-    "next_close": "2026-12-23T16:00:00-05:00"
+    "next_close": "2026-12-24T13:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
@@ -148,7 +148,7 @@
     },
     {
       "session": "2026-12-23",
-      "value": 104372.32
+      "value": 104469.04
     }
   ],
   "stats": {
@@ -165,8 +165,8 @@
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": 0.04372,
-    "excess_return_pct": -0.03201
+    "benchmark_return_pct": 0.04469,
+    "excess_return_pct": -0.03298
   },
   "trades": [
     {
@@ -766,7 +766,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "55 cycles"
+        "note": "56 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -781,7 +781,7 @@
     ]
   },
   "usage": {
-    "cycles": 55,
+    "cycles": 56,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
