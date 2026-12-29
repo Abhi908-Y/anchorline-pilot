@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T03:43:12.986Z",
+  "generated_at": "2026-12-29T20:58:15.961Z",
   "mode": "live",
-  "session": "2026-12-28",
+  "session": "2026-12-29",
   "clock": {
-    "is_open": false,
-    "next_open": "2026-12-29T09:30:00-05:00",
+    "is_open": true,
+    "next_open": "2026-12-30T09:30:00-05:00",
     "next_close": "2026-12-29T16:00:00-05:00"
   },
   "pilot": {
     "start": "2026-12-14",
     "end": "2026-12-18",
-    "day_number": 10,
+    "day_number": 11,
     "days_total": 5
   },
   "portfolio": {
@@ -78,6 +78,11 @@
     },
     {
       "session": "2026-12-28",
+      "equity": 101170.79,
+      "cash": 101170.79
+    },
+    {
+      "session": "2026-12-29",
       "equity": 101170.79,
       "cash": 101170.79
     }
@@ -148,6 +153,12 @@
       "equity": 101170.79,
       "pnl": 0,
       "return_pct": 0
+    },
+    {
+      "session": "2026-12-29",
+      "equity": 101170.79,
+      "pnl": 0,
+      "return_pct": 0
     }
   ],
   "benchmark_curve": [
@@ -190,6 +201,10 @@
     {
       "session": "2026-12-28",
       "value": 105059.31
+    },
+    {
+      "session": "2026-12-29",
+      "value": 104719.37
     }
   ],
   "stats": {
@@ -206,8 +221,8 @@
     "max_drawdown_pct": -0.00236,
     "max_drawdown_from": null,
     "max_drawdown_to": "2026-12-14",
-    "benchmark_return_pct": 0.05059,
-    "excess_return_pct": -0.03888
+    "benchmark_return_pct": 0.04719,
+    "excess_return_pct": -0.03548
   },
   "trades": [
     {
@@ -807,7 +822,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "73 cycles"
+        "note": "74 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -822,7 +837,7 @@
     ]
   },
   "usage": {
-    "cycles": 73,
+    "cycles": 74,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
