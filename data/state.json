@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T01:55:56.165Z",
+  "generated_at": "2027-01-01T21:01:38.269Z",
   "mode": "live",
-  "session": "2026-12-31",
+  "session": "2027-01-01",
   "clock": {
     "is_open": false,
     "next_open": "2027-01-04T09:30:00-05:00",
@@ -95,6 +95,11 @@
       "session": "2026-12-31",
       "equity": 101170.79,
       "cash": 101170.79
+    },
+    {
+      "session": "2027-01-01",
+      "equity": 101170.79,
+      "cash": 101170.79
     }
   ],
   "daily_returns": [
@@ -178,6 +183,12 @@
     },
     {
       "session": "2026-12-31",
+      "equity": 101170.79,
+      "pnl": 0,
+      "return_pct": 0
+    },
+    {
+      "session": "2027-01-01",
       "equity": 101170.79,
       "pnl": 0,
       "return_pct": 0
@@ -852,7 +863,7 @@
       {
         "item": "Compute",
         "usd": 0,
-        "note": "88 cycles"
+        "note": "89 cycles"
       },
       {
         "item": "Dashboard hosting",
@@ -867,7 +878,7 @@
     ]
   },
   "usage": {
-    "cycles": 88,
+    "cycles": 89,
     "llm_input_tokens": 0,
     "llm_output_tokens": 0,
     "emails_sent": 3,
